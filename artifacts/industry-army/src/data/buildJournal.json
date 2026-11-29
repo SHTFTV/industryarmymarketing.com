@@ -6,6 +6,388 @@
     "plural": "businesses",
     "video": null,
     "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Colin Hamilton",
+    "contactBusiness": "iam",
+    "campaignSite": "industryarmymarketing.com",
+    "slug": "local-seo-for-strata-service-companies",
+    "title": "Local SEO for Strata Service Companies: Reaching Councils and Managers",
+    "cardTitle": "Local SEO for Strata Service Companies: Reaching Councils and Managers",
+    "excerpt": "Strata councils and property managers search differently from homeowners. Here is how to build a site and profile that answers their questions.",
+    "metaDescription": "How strata service companies in BC can get found by councils and property managers: content, Business Profile setup, reviews and procurement pages.",
+    "campaignLabel": "Local SEO for Strata Service Companies",
+    "image": "/journal/2026-11-29/local-seo-for-strata-service-companies.png",
+    "ogImage": "/journal/2026-11-29/local-seo-for-strata-service-companies.png",
+    "imageAlt": "Editorial illustration of a property manager reviewing building maintenance information on a laptop. Industry Army Marketing branding.",
+    "ogImageAlt": "Editorial illustration of a property manager reviewing building maintenance information on a laptop. Industry Army Marketing branding.",
+    "publishedAt": "2026-11-29T14:00:00+00:00",
+    "date": "November 29, 2026",
+    "faqs": [
+      {
+        "a": "Only if you serve customers at that address during your stated hours. Google's guidelines say businesses that travel to customers should hide the address and list a service area instead.",
+        "q": "Should a strata service company show its address on Google?"
+      },
+      {
+        "a": "Usually the property manager or a council member who hired you. Ask everyone you complete work for, not only satisfied clients, and never offer incentives, which Google's policy prohibits.",
+        "q": "Who should review a strata service company?"
+      },
+      {
+        "a": "BC now requires stratas with five or more lots to get a depreciation report every five years. Those reports create project lists and questions, and content that answers them reaches councils and managers at the planning stage.",
+        "q": "Why write about depreciation reports?"
+      },
+      {
+        "a": "No. Google decides rankings based on relevance, distance and prominence. Good content and an accurate profile improve your chances, but no one can guarantee a position.",
+        "q": "Can local SEO guarantee my strata business ranks first?"
+      },
+      {
+        "q": "What should a strata service enquiry form ask for?",
+        "a": "Ask for a business contact, municipality, service category, broad scope and preferred contact method. Do not require resident names, access codes or complete private council records for an initial enquiry; arrange an appropriate private channel if additional documents are needed."
+      },
+      {
+        "q": "Should a strata contractor create a separate page for every municipality?",
+        "a": "Only where the page provides genuinely useful, accurate information about service coverage and buyer questions. Avoid near-identical pages that simply swap city names, and do not imply that a service area is a local office."
+      }
+    ],
+    "richContent": {
+      "intro": "Strata service companies get found by councils and property managers when their website answers the questions those buyers actually face: who is responsible for what under the Strata Property Act and bylaws, how work fits a depreciation report, how to schedule building-wide service, and what paperwork a manager needs before hiring. Pair that content with a correctly set-up service-area Business Profile, honest reviews from real clients, and pages that make procurement easy. Nobody can promise rankings, but this approach gives Google and your buyers a clear, accurate picture of what you do and where.",
+      "sections": [
+        {
+          "heading": "Your buyer is a committee, not a homeowner",
+          "paragraphs": [
+            "A homeowner with a leaking fireplace searches once and calls someone. A strata purchase moves through people: an owner reports a problem, the property manager researches and gathers quotes, and council approves spending, sometimes at a meeting weeks away. Each of them may search, and they search for different things.",
+            "- **Owners** search problems: \"fireplace smells like smoke condo.\"\n- **Managers** search for vendors and process: \"strata fireplace servicing Burnaby,\" \"who maintains gas fireplaces in strata.\"\n- **Council members** search for rules and money: \"strata depreciation report fireplaces,\" \"can strata ban wood burning.\"",
+            "A site that only has a services page and a phone number speaks to the first group. To reach the other two, you need content that explains responsibility, timing and cost planning."
+          ]
+        },
+        {
+          "heading": "Write for the depreciation report cycle",
+          "paragraphs": [
+            "BC changed the rules in 2024. According to the Province, all strata corporations with five or more lots must now get a depreciation report every five years and can no longer defer it with an annual three-quarter vote. Stratas in Metro Vancouver, the Fraser Valley and the Capital Region that had no report, or only one from before 2021, had until July 1, 2026 to get one; the rest of BC has until July 1, 2027.",
+            "Those reports list components, their expected service life over 30 years, and the projected cost to repair or replace them. When a report lands on a council's table, it creates a list of future projects and a lot of questions. Content that helps councils read and act on that list is exactly what managers forward to each other.",
+            "Our network site [stratapropertyservices.com](https://stratapropertyservices.com/) is built around this idea for fireplaces and chimneys. Its posts cover who pays for chimney repairs in a BC strata, how councils should schedule building-wide fireplace servicing, and what to do when an owner will not allow an inspection. Those topics come straight from the decisions councils make, which is why they suit this audience better than generic \"fireplace tips.\""
+          ]
+        },
+        {
+          "heading": "Set up your Business Profile the way Google expects",
+          "paragraphs": [
+            "Google says local results are based mainly on relevance, distance and prominence. For strata service companies, most of which travel to buildings, three settings matter:",
+            "- **Service-area setup.** Google's guidelines say that if you don't serve customers at your business address, you should hide the address and list a service area instead. You can add up to 20 service areas, and Google says the overall area shouldn't extend beyond about two hours of driving from your base.\n- **Categories and services.** Choose the category that describes your core trade, then list the specific services councils buy, such as building-wide inspections or annual servicing programs.\n- **Accurate, consistent details.** Your name should match your signage, invoices and website. Don't add city names or keywords to the business name."
+          ]
+        },
+        {
+          "heading": "Earn reviews from the people who hire you",
+          "paragraphs": [
+            "Prominence includes reviews, and Google states that more reviews and positive ratings can help local ranking. In strata work, the person best placed to review you is often the property manager or a council member, not each owner.",
+            "Stay inside Google's rules. Its Maps content policy prohibits reviews offered in exchange for incentives and prohibits selectively asking only happy customers. A simple, compliant habit: after each completed building, send the manager a short thank-you with a review link, and reply professionally to every review, including the critical ones."
+          ]
+        },
+        {
+          "heading": "Pages that make procurement easy",
+          "paragraphs": [
+            "Property managers juggle many buildings. Make their job easier and you become the vendor they recommend to council. Useful pages include:",
+            "| Page | Why managers want it |\n|---|---|\n| Insurance and safety | Proof of liability coverage and WorkSafeBC clearance, ready for the vendor file |\n| How we schedule a building | Notices, unit access, what owners need to do |\n| Sample scope of work | Helps managers compare quotes fairly |\n| Responsibility explainer | Common property vs owner items, with links to the Act or bylaws |\n| Service area | The municipalities you actually cover |\n| Contact for managers | A direct route for quotes and emergencies |",
+            "Keep claims factual. Describe what you do and how, and let the documents speak. Don't publish client results or testimonials you can't verify."
+          ]
+        },
+        {
+          "heading": "Use content to answer, not to stuff",
+          "paragraphs": [
+            "Google's guidance on helpful, people-first content asks whether your content would be useful to your audience if they came to you directly, rather than being made mainly to attract search visits. For strata work, that means fewer near-identical city pages and more pages that answer a real council question well.",
+            "Good topics come from your own inbox. Every question a manager asks you by email is a potential article. Gas work in multi-unit buildings, for example, raises questions about inspections and responsibility for piping; the strata posts on [gasfitters.ca](https://gasfitters.ca/) show how that kind of question can be answered for councils without turning it into a sales pitch."
+          ]
+        },
+        {
+          "heading": "A simple 90-day plan",
+          "paragraphs": [
+            "1. **Weeks 1 to 2:** Audit your Business Profile. Fix the address setting, service areas, categories and services.\n2. **Weeks 3 to 6:** Publish the procurement pages above.\n3. **Weeks 7 to 10:** Write four articles that answer real council questions, linked from your service pages.\n4. **Weeks 11 to 13:** Start a review request habit with every completed building, and add internal links between related articles."
+          ]
+        },
+        {
+          "heading": "What to measure",
+          "paragraphs": [
+            "Track calls and form fills from managers, quote requests by municipality, and which articles people read before contacting you. Those numbers tell you more than rankings for one keyword. For a working example of how strata-focused content is organized, browse the article list on [stratapropertyservices.com](https://stratapropertyservices.com/) and note how each post maps to a decision a council has to make."
+          ]
+        },
+        {
+          "heading": "Build a council-ready decision page",
+          "paragraphs": [
+            "A manager needs something useful to circulate before a meeting. Build a service page that can be understood without a sales call: identify the work you offer, who normally requests it, the information needed to prepare a scope, and what remains subject to inspection. Explain which documents are available on request. Make the contact route visible beside that explanation. This is an editorial recommendation, not a claim that a particular council must follow your purchasing process.",
+            "Separate the service description from the responsibility question. A contractor can explain what it inspects without deciding which owner or corporation pays. Invite the manager to provide the relevant bylaws, strata plan and existing maintenance agreement through an appropriate private channel. Explain that an answer depends on those records and the circumstances. A public article should help the reader ask a better question rather than pronounce every balcony, fireplace or pipe common property.",
+            "For a hypothetical annual servicing enquiry, the public page might explain that a useful request identifies the building, approximate number of affected units, requested scope, access constraints and decision deadline. The response can then distinguish a preliminary discussion from an accepted work order. No invented unit count, project photograph or claim of previous work is needed to demonstrate that the company understands building-wide coordination."
+          ]
+        },
+        {
+          "heading": "Give every municipality a genuine reason to have a page",
+          "paragraphs": [
+            "A Burnaby page and a Vancouver page should differ because the business can explain relevant service coverage and buyer questions, not because an automated template swaps the city name. Start with confirmed operating areas, actual scheduling arrangements and relevant official authority links. If the company has no meaningful additional information for a municipality, a clear regional coverage page may serve readers better than another thin location page.",
+            "Avoid suggesting that listing a city creates an office there. Label the real service base accurately, describe travel coverage honestly, and keep it consistent with the Business Profile. Google's service-area guidance allows named service areas; it does not promise that adding more areas improves rankings in each one. A manager should be able to tell whether the contractor genuinely accepts enquiries for that location without mistaking a marketing page for a local storefront.",
+            "Where a completed project would clarify the service, request permission before publishing its address or photographs. Explain the actual work and limits of the example. If there is no approved case study, use a clearly labelled hypothetical scenario or an original process diagram instead. Never turn an illustration into a claim that the company serviced a particular strata, received council approval or solved a documented problem."
+          ]
+        },
+        {
+          "heading": "Separate budgeting information from promises about price",
+          "paragraphs": [
+            "Councils comparing proposals benefit from scope explanations even when a supplier cannot publish a defensible price range. Describe the factors that change the proposal: number of items included, access arrangements, the requested reporting format, optional follow-up work and whether the request concerns investigation or a defined maintenance task. State that the eventual written proposal identifies inclusions and exclusions. Do not advertise a conveniently small number that omits unavoidable charges.",
+            "Consider a hypothetical manager comparing two proposals. One covers an initial inspection and a summary; another includes additional reporting and a separately arranged return visit. A marketing article can explain how to ask both vendors for comparable scopes. It should not imply that either proposal is overpriced or that all inspections include repairs. This helps the council make a more informed comparison while avoiding fabricated market averages or private competitor information.",
+            "Keep depreciation planning distinct from immediate authorization. A projected replacement in a report is useful context for a future enquiry, but it is not proof that a specific contractor has been selected or that money has been approved for its quotation. Ask what decision the reader is preparing for. A budgeting conversation, a request for investigation and a request to schedule approved work need different next steps on the website."
+          ]
+        },
+        {
+          "heading": "Make the enquiry form useful without collecting a building's private records",
+          "paragraphs": [
+            "A public form can ask for a business contact, municipality, service category, broad scope and preferred contact method. Give the manager a place to state a deadline without promising an immediate appointment. Explain how the company will respond and which additional information it may request. Only describe a response commitment if the business actually supports it; a prominently displayed emergency number needs a real receiving process.",
+            "Do not require owner names, access codes, resident medical information or a complete council package just to request contact. Those details do not belong in a public marketing example. If documents are necessary later, arrange an appropriate private transfer and explain who will review them. Photographs may contain residents, unit numbers or vehicle plates, so ask the sender to avoid unnecessary personal information and arrange permission before reusing anything publicly.",
+            "Design the form so that a manager on a phone can complete it without searching for technical measurements. An unknown answer should be accepted as unknown. The point is to open an accurate conversation, not to force an unqualified person to diagnose equipment or guess quantities. Test the confirmation screen and notification path using a clearly identified test enquiry before promising that the form reliably reaches the office."
+          ]
+        },
+        {
+          "heading": "Write a short answer that can stand on its own",
+          "paragraphs": [
+            "For each important question, put a direct, qualified answer before the detail. A heading such as “Can a manager request an estimate before council approval?” can explain the company's actual enquiry policy, then distinguish that estimate from authorization to proceed. A responsibility question should immediately identify the need to examine applicable records. This helps hurried readers and produces clearer passages for search systems to interpret, without guaranteeing inclusion in an AI answer.",
+            "Use descriptive link text and a visible source near material regulatory claims. Give the reader the Province's depreciation-report guidance rather than an unexplained link labelled “click here.” Name an actual author or reviewer only with their agreement and accurate role. A review date should record a real check. An automatically changing date that nobody verified makes it harder to determine whether a rule was checked after an amendment.",
+            "Keep structured information consistent with visible content. If a page contains a question and answer, any corresponding FAQ data should reflect that same wording and qualification. Do not add invisible promises about service coverage, prices or credentials simply to attract search features. A useful answer remains useful when the manager copies it into a meeting email without the surrounding sales language."
+          ]
+        },
+        {
+          "heading": "Review the journey after the first enquiries",
+          "paragraphs": [
+            "Use a small editorial log to record which page prompted an enquiry, the service requested, whether the location is served and whether the request contains enough information to respond. These observations can reveal confusing copy without publishing private customer details. For example, repeated requests for work the company does not offer suggest that the service page needs clearer boundaries, not simply more traffic.",
+            "Review changes against an explicit baseline. A rise in form submissions may include duplicates or irrelevant requests; a fall may coincide with seasonality or a broken form. Keep marketing observations separate from claims of cause. The practical goal is a site that helps suitable managers reach an actual person with a clear request, and helps unsuitable enquiries understand the limits before spending time on a proposal."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "href": "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/repairs-and-maintenance/depreciation-reports/depreciation-report-requirements",
+          "label": "Province of BC: Strata depreciation report requirements"
+        },
+        {
+          "href": "https://support.google.com/business/answer/7091?hl=en",
+          "label": "Google Business Profile Help: How to improve your local ranking on Google"
+        },
+        {
+          "href": "https://support.google.com/business/answer/9157481?hl=en",
+          "label": "Google Business Profile Help: Manage your service areas for service-area and hybrid businesses"
+        },
+        {
+          "href": "https://support.google.com/business/answer/3038177?hl=en",
+          "label": "Google Business Profile Help: Guidelines for representing your business on Google"
+        },
+        {
+          "href": "https://support.google.com/contributionpolicy/answer/7400114?hl=en",
+          "label": "Google Maps: Prohibited and restricted content (fake engagement)"
+        },
+        {
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "label": "Google Search Central: Creating helpful, reliable, people-first content"
+        }
+      ]
+    },
+    "imageCaption": "AI-assisted editorial illustration from the owner-supplied scheduled batch, branded for Industry Army Marketing. It does not document a customer project or a verified location."
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "industry publishing",
+    "plural": "businesses",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Colin Hamilton",
+    "contactBusiness": "iam",
+    "campaignSite": "industryarmymarketing.com",
+    "slug": "heavy-equipment-safety-content-how-mining-and-construction-suppliers-build-trust-online",
+    "title": "Heavy Equipment Safety Content: How Suppliers Build Trust Online",
+    "cardTitle": "Heavy Equipment Safety Content: How Suppliers Build Trust Online",
+    "excerpt": "How heavy equipment dealers and suppliers in Canada can publish safety content that earns trust: cite real rules, back every claim, and show real equipment.",
+    "metaDescription": "Mining and construction equipment suppliers build trust online with accurate safety content: cite the rules, test claims, and show real setups.",
+    "campaignLabel": "Heavy Equipment Safety Content",
+    "image": "/journal/2026-11-29/heavy-equipment-safety-content-how-mining-and-construction-suppliers-build-trust-online.png",
+    "ogImage": "/journal/2026-11-29/heavy-equipment-safety-content-how-mining-and-construction-suppliers-build-trust-online.png",
+    "imageAlt": "Editorial illustration of two hardhat-wearing staff reviewing a laptop beside heavy equipment. Industry Army Marketing branding.",
+    "ogImageAlt": "Editorial illustration of two hardhat-wearing staff reviewing a laptop beside heavy equipment. Industry Army Marketing branding.",
+    "publishedAt": "2026-11-29T14:00:00+00:00",
+    "date": "November 29, 2026",
+    "faqs": [
+      {
+        "a": "Publish accurate safety content that links to the regulator's own rules, back every performance or safety claim with prior testing, show real equipment and staff instead of stock images, and name who reviewed each page.",
+        "q": "How can a heavy equipment dealer build trust online?"
+      },
+      {
+        "a": "They're in Part 16 of WorkSafeBC's Occupational Health and Safety Regulation, which covers pre-use inspection, seat belts, visibility, maintenance records, ROPS and specific machine types. The current Part 16 took effect September 1, 2021.",
+        "q": "What are the WorkSafeBC rules for mobile equipment in BC?"
+      },
+      {
+        "a": "The amendment took effect March 31, 2025, but section 16.21.1 applies to its specified ROPS-equipped prime movers manufactured on or after March 31, 2027, excluding the defined worker transportation vehicles. Applicability depends on the equipment and work context; it does not impose a blanket retrofit requirement on all older equipment.",
+        "q": "When did BC require three-point seat belts on heavy equipment?"
+      },
+      {
+        "a": "Only with evidence. The Competition Act requires performance claims to be based on adequate and proper testing done before the claim is made, and the standard may be higher for safety claims.",
+        "q": "Can equipment suppliers say their machines are the safest?"
+      },
+      {
+        "a": "There is no guarantee. Google says it gives extra weight to trustworthy, expert content on topics that affect people's safety, so accurate, well-sourced safety pages fit what it says it wants to show.",
+        "q": "Does safety content help equipment companies rank on Google?"
+      },
+      {
+        "a": "Province-specific regulation explainers, pre-shift inspection guides, retrofit options for older units, operator orientation, and winter operating checks, each linked to the regulator and manufacturer sources.",
+        "q": "What safety topics should a mining equipment supplier write about?"
+      }
+    ],
+    "richContent": {
+      "intro": "Mining and construction equipment suppliers build trust online by publishing safety content that is accurate, specific and checkable: explain the rules that apply to the machine (in BC, WorkSafeBC's Part 16 on mobile equipment), back every performance or safety claim with real testing, and show real units, real inspections and real operators.\n\nSafety content can be useful to heavy equipment buyers, but inaccurate claims can mislead them. A buyer comparing loaders, rock trucks, attachments or upfit packages is responsible for the people who will run them. They notice vague safety language immediately, and they notice when a supplier clearly knows the regulations their crews work under.\n\nThis post is for dealers, rental houses, attachment makers and service shops that sell into mining, aggregate, road building and general construction across Canada. It covers what to publish, how to keep it accurate, and why it matters for search visibility as well as sales.",
+      "sections": [
+        {
+          "heading": "Why safety content carries more weight than other marketing",
+          "paragraphs": [
+            "Google's Search Central documentation on helpful content explains that its systems give extra weight to content that aligns with strong experience, expertise, authoritativeness and trust (E-E-A-T) for topics that could significantly affect people's health, financial stability, safety or the welfare of society. It also states that trust is the most important of those four. Equipment safety falls squarely inside that category.",
+            "That doesn't mean there's a hidden \"safety score.\" Google's documentation is clear that E-E-A-T isn't a single ranking factor. What it does mean is that thin, generic or exaggerated safety pages are unlikely to serve your business well, and well-sourced pages written by people who actually inspect and service machines are the kind of content Google says it wants to surface.",
+            "There's a sales reason too. Fleet managers and safety officers have to justify purchases. Content that saves them research time, by explaining which rules apply and how a machine meets them, makes the supplier part of their decision process."
+          ]
+        },
+        {
+          "heading": "Start with the rules your buyers work under",
+          "paragraphs": [
+            "The most useful thing a supplier can publish is a clear, current explanation of the regulations that govern the equipment you sell, in the provinces you serve. Always link to the regulator's own page.",
+            "### British Columbia example: WorkSafeBC Part 16",
+            "In BC, WorkSafeBC's Occupational Health and Safety Regulation Part 16 covers mobile equipment. The current Part 16 was enacted by B.C. Reg. 139/2021 and took effect September 1, 2021, replacing the earlier version. Its sections cover pre-operational inspection, seat belt use, obstructed views and pedestrians, maintenance records, high-voltage contact, rollover protective structures (ROPS) and specific rules for earth-movers and lift trucks.",
+            "A more recent change needs careful explanation. The amendment took effect March 31, 2025, but section 16.21.1 applies to specified ROPS-equipped prime movers manufactured on or after March 31, 2027, with a worker-transportation-vehicle exclusion. Its scope includes haul trucks and specified forestry, forest-fire-related and steep-slope land-clearing uses. It is not a blanket requirement for all older equipment. Read the current regulation for the precise categories and applicable restraint standards.",
+            "A supplier can explain the distinction between the amendment date and the March 31, 2027 manufacture-date condition, with links to WorkSafeBC. A model-specific statement needs verified documentation. Do not infer that an older loader or dozer needs a retrofit merely from the amendment date.",
+            "### Other provinces and mining",
+            "Mining sites often fall under separate provincial mining codes rather than, or in addition to, general workplace rules. Before publishing, confirm which body regulates the site type you're writing about, and link to that source. If you serve Alberta, Ontario or Quebec, write separate pages for each province instead of one generic \"Canadian safety\" page. Rules differ, and buyers search for their own.",
+            "| Content type | What it answers | Source to cite |\n|---|---|---|\n| Regulation explainer | Which rules apply to this machine class here | Provincial regulator (e.g. WorkSafeBC Part 16) |\n| Compliance spec sheet | Which models meet a specific requirement | Manufacturer documentation, certification labels |\n| Inspection guide | What to check before each shift | Regulation text plus manufacturer manual |\n| Retrofit page | How to bring older units up to current rules | Regulator, manufacturer, your service records |\n| Operator training page | What your training covers and doesn't | Your program outline, regulator requirements |\n| Incident-prevention article | Common hazards and controls | Regulator guidance and published data |"
+          ]
+        },
+        {
+          "heading": "Back every safety and performance claim",
+          "paragraphs": [
+            "Safety marketing tempts people into big claims: \"safest in class,\" \"eliminates rollover risk,\" \"reduces incidents by half.\" In Canada, these claims carry legal weight.",
+            "The Competition Bureau explains that under paragraph 74.01(1)(b) of the Competition Act, a business can't make a claim about a product's performance, effectiveness or length of life unless it's based on an adequate and proper test, and that test must happen before the claim is made. According to the Bureau, testing should be done under controlled circumstances and should minimize subjectivity. The Canadian Marketing Association, summarizing the Bureau's views, notes that the standard may be even higher when claims relate to health or safety.",
+            "Practical rules for safety copy:",
+            "- **Describe features, not outcomes, unless you have test data.** \"Ships with a certified ROPS and three-point seat belt\" is a verifiable fact. \"Keeps operators safe\" is an outcome claim.\n- **Attribute manufacturer data.** If a manufacturer publishes test results, say so and link to them. Don't restate them as your own claims.\n- **Avoid comparatives you can't prove.** \"Safer than Brand X\" needs a fair, documented comparison.\n- **Keep dates on pages.** Rules change; a \"last reviewed\" date tells buyers the information is current.",
+            "This isn't legal advice. When in doubt, have counsel review safety claims before they go live."
+          ]
+        },
+        {
+          "heading": "Show real equipment, real inspections and real people",
+          "paragraphs": [
+            "Stock images of gleaming machines in empty quarries say nothing about you. Original visuals do.",
+            "### What to film and photograph",
+            "1. **Pre-delivery inspections.** A technician walking through a checklist on a real unit, with the ROPS certification label clearly shown.\n2. **Seat belt and cab features.** Close-ups that show what the buyer is getting, not a marketing render.\n3. **Retrofit work in your shop.** Before and after, with the date and what was changed.\n4. **Operator orientation.** With permission, show how you hand over a machine: walkaround, controls, emergency exit.\n5. **Winter readiness.** Late November is when Canadian buyers think about cold starts, lighting and visibility in short days. Show your winterization checklist on a real machine.",
+            "Google's Business Profile guidance asks for photos that represent reality, in focus and without heavy filtering. The same standard works for your website.",
+            "### Name the people behind the content",
+            "Raters and buyers both look for who wrote a page. Add a short author line to safety content: the name and role of the service manager or trainer who reviewed it, and their relevant certifications if they agree to share them. Never invent credentials."
+          ]
+        },
+        {
+          "heading": "Turn questions from the shop floor into pages",
+          "paragraphs": [
+            "Your service writers, parts counter staff and trainers hear the same questions every week. Those questions are your content plan. Examples:",
+            "- Which seat-belt provisions apply to this exact machine, manufacture date and work context?\n- What should an operator check before starting a loader in cold weather?\n- Can I add a cab guard to a skid steer without voiding the warranty?\n- How often does a ROPS need inspection after a rollover?\n- What records do I need to keep for mobile equipment maintenance?",
+            "Answer each one on its own page or in a structured FAQ, with the direct answer in the first sentence and a link to the regulator. This also helps AI search tools, which tend to quote clear, specific answers from sources that cite their evidence."
+          ]
+        },
+        {
+          "heading": "Keep safety pages current",
+          "paragraphs": [
+            "Safety content ages faster than most marketing. Regulations get amended, manufacturers issue service bulletins, and certification standards are revised. A page that was accurate when published can quietly become misleading.",
+            "A simple maintenance routine prevents that:",
+            "1. **Track the sources you cite.** WorkSafeBC publishes regulation amendments and board decisions on its website. Assign one person to check the regulators you reference on a set schedule, and record what they checked.\n2. **Tie pages to models and years.** When a manufacturer changes a cab, belt or guard design, update the spec pages for those model years rather than editing history.\n3. **Show the review date.** Put a visible \"last reviewed\" line near the top of each safety page, and update it only when someone has actually checked the content.\n4. **Retire what no longer applies.** If a rule is replaced, keep the old page only if it clearly explains what changed and links to the current requirement.\n5. **Log customer questions.** When a buyer asks something your pages don't answer, that's your next update.",
+            "In our view, a short, dated, accurate page beats a long one that nobody has checked since it went live."
+          ]
+        },
+        {
+          "heading": "A safety content checklist for equipment suppliers",
+          "paragraphs": [
+            "- [ ] Each safety page links to the regulator's own text for the province it covers.\n- [ ] Every performance or safety claim has test evidence on file, dated before publication.\n- [ ] Manufacturer data is attributed and linked, not restated as your own.\n- [ ] Photos and video show real units, real labels and real staff, with permission.\n- [ ] Each page shows an author or reviewer with a real role.\n- [ ] Each page has a \"last reviewed\" date and a schedule for re-checking.\n- [ ] Separate pages exist for each province you serve where rules differ.\n- [ ] FAQ sections answer questions in the first sentence.\n- [ ] Nothing promises zero risk or guaranteed outcomes.\n- [ ] Contact paths lead to a person who can answer technical questions."
+          ]
+        },
+        {
+          "heading": "How this fits a wider marketing system",
+          "paragraphs": [
+            "Safety content works best alongside the basics: an accurate Google Business Profile, fast pages, and genuine reviews. Suppliers who also sell truck-mounted equipment can learn from adjacent trades. [plowinstallations.com](https://plowinstallations.com/) publishes practical guidance for truck owners mounting plows and spreaders, which is a useful model for equipment content that's specific without overselling. Contractors who run winter fleets will also find relevant operating context on [snowplow.tv](https://snowplow.tv/).",
+            "**Opinion:** the suppliers who win long-term trust aren't the ones with the most dramatic safety slogans. They're the ones whose pages a safety officer would happily forward to a supervisor."
+          ]
+        },
+        {
+          "heading": "Key Data Points",
+          "paragraphs": [
+            "- WorkSafeBC's current Part 16 (Mobile Equipment) took effect **September 1, 2021**, under B.C. Reg. **139/2021** (WorkSafeBC).\n- Section 16.21.1 was enacted effective **March 31, 2025**, but its specified equipment scope applies to manufacture on or after **March 31, 2027**; it is not a blanket older-equipment retrofit rule (WorkSafeBC).\n- The amended rule references **SAE J2292 (2016)** and **UN/ECE Regulation No. 16** for seat belt assemblies (BC Gazette).\n- Under paragraph **74.01(1)(b)** of the Competition Act, performance claims must rest on an adequate and proper test done **before** the claim is made (Competition Bureau).\n- Google says **trust** is the most important element of E-E-A-T, with extra weight on topics that affect safety (Google Search Central).\n- Industry-wide data on how buyers weigh supplier safety content is **not publicly available**."
+          ]
+        },
+        {
+          "heading": "The bottom line",
+          "paragraphs": [
+            "Heavy equipment buyers are responsible for people's safety, and they read supplier content with that in mind. Publish clear explainers of the rules that apply where they work, keep every claim backed by evidence, show real machines and real people, and date and review your pages. It won't guarantee rankings or sales, but it's the kind of content both buyers and search engines are looking for."
+          ]
+        },
+        {
+          "heading": "Turn a regulation claim into a traceable editorial record",
+          "paragraphs": [
+            "Create a simple evidence record before publishing a machine-specific page. Record the exact claim, the intended province and work context, the manufacturer's model designation, the applicable manufacture date where relevant, and the document supporting each statement. Store a review date and a responsible reviewer. This is a publishing process, not an instruction for operating, modifying or inspecting equipment. A sales writer should escalate an unresolved applicability question rather than infer compliance from a photograph.",
+            "For a hypothetical used-equipment listing, a three-point belt visible in the cab does not establish that every relevant requirement is satisfied. Equally, the absence of that feature in an older photograph does not establish that a future-manufacture provision applies to the unit. Ask the technical reviewer to verify the unit's documentation and the actual regulatory scope. Publish only the supportable description and direct unresolved questions to the responsible qualified person.",
+            "When explaining section 16.21.1, keep its amendment date separate from its manufacture-date condition. A buyer researching an older unit needs that distinction more than a dramatic headline about a universal retrofit deadline. Link directly to the current regulation and describe any model list as the supplier's verified information. Do not imply that the regulator approved the supplier's advertisement, equipment or retrofit package unless there is specific evidence for that claim."
+          ]
+        },
+        {
+          "heading": "Give buyers a useful next step without giving operating instructions",
+          "paragraphs": [
+            "A strong call to action asks the buyer for the equipment identity and the question they need answered. It can offer access to the correct manufacturer documentation or a discussion with the service department. Avoid asking someone to perform a test, remove a guard or make a modification to complete a lead form. Marketing content should not turn a prospective customer into an untrained inspector.",
+            "Track corrections as carefully as new content. If a manufacture-date condition was omitted, correct the main explanation, the summary and every matching FAQ together. Record why the change was made and check social snippets that repeat the original claim. Keep the correction factual rather than replacing it with a different unsupported promise. This makes a supplier's information easier to verify and reduces the chance that an outdated excerpt continues circulating independently of the repaired page.",
+            "Distinguish a useful enquiry from proof of commercial success. A page can receive visits without generating qualified requests, and a buyer may consult several sources before contacting the business. Report observed page visits and enquiries accurately. Do not attribute incident reductions, regulatory compliance or increased sales to an article unless evidence supports that specific conclusion."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "href": "https://www.worksafebc.com/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-16-mobile-equipment",
+          "label": "WorkSafeBC: OHS Regulation Part 16 – Mobile Equipment"
+        },
+        {
+          "href": "https://www.worksafebc.com/law-policy/occupational-health-safety/searchable-ohs-regulation/updates-decisions/2025/March/regulations_250331",
+          "label": "WorkSafeBC: Three-point seat belts on mobile equipment (March 31, 2025)"
+        },
+        {
+          "href": "https://free.bcpublications.ca/civix/document/id/lc/bcgaz2/v67n18_283-2024",
+          "label": "BC Gazette: B.C. Reg. 283/2024"
+        },
+        {
+          "href": "https://competition-bureau.canada.ca/en/node/47",
+          "label": "Competition Bureau: Performance claims and adequate and proper testing"
+        },
+        {
+          "href": "https://www.thecma.ca/topic/articles/2021/01/13/performance-claims-insights-for-marketers-from-the-competition-bureau",
+          "label": "Canadian Marketing Association: Performance claims insights from the Competition Bureau"
+        },
+        {
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "label": "Google Search Central: Creating helpful, reliable, people-first content"
+        },
+        {
+          "href": "https://support.google.com/business/answer/6103862?hl=en",
+          "label": "Google Business Profile Help: Manage your Business Profile photos and videos"
+        }
+      ]
+    },
+    "imageCaption": "AI-assisted editorial illustration from the owner-supplied scheduled batch, branded for Industry Army Marketing. It does not document a customer project or a verified location."
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "industry publishing",
+    "plural": "businesses",
+    "video": null,
+    "imageKey": "build-journal",
     "city": "Vancouver",
     "province": "BC",
     "category": "Build Journal",
@@ -500,8 +882,8 @@
     "plural": "businesses",
     "video": null,
     "imageKey": "build-journal",
-    "city": "Canada",
-    "province": "BC",
+    "city": "Montreal",
+    "province": "QC",
     "category": "Build Journal",
     "pain": "",
     "detail": "",
@@ -512,70 +894,201 @@
     "slug": "iam-realtor-marketing-in-montreal-video-walkthrough-standards",
     "title": "Realtor Marketing in Montreal: Video Walkthrough Standards",
     "cardTitle": "Realtor Marketing in Montreal: Video Walkthrough Standards",
-    "excerpt": "A Montreal listing video is usable when a buyer can tell which room they are in and a colleague can publish it without cutting around a song. Set a simple standard and keep it.",
-    "metaDescription": "A simple standard for Montreal listing video: one path through the home, readable rooms, and captions that match the listing language.",
-    "campaignLabel": "Montreal listing video",
-    "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/iam-realtor-marketing-in-montreal-video-walkthrough-standards.png",
-    "ogImage": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/iam-realtor-marketing-in-montreal-video-walkthrough-standards.png",
-    "imageAlt": "A plain room-by-room listing walkthrough of a Montreal home, filmed to be usable rather than as a music montage",
-    "ogImageAlt": "A plain room-by-room listing walkthrough of a Montreal home, filmed to be usable rather than as a music montage",
+    "excerpt": "A practical standard for Montreal listing walkthrough videos: OACIQ advertising rules, French-first text, drone rules, and video SEO that Google can read.",
+    "metaDescription": "Montreal realtors need walkthrough videos that follow OACIQ ad rules, put French first, use legal drone shots and give Google indexable watch pages.",
+    "campaignLabel": "Realtor Marketing in Montreal",
+    "image": "/journal/2026-11-29/iam-realtor-marketing-in-montreal-video-walkthrough-standards.png",
+    "ogImage": "/journal/2026-11-29/iam-realtor-marketing-in-montreal-video-walkthrough-standards.png",
+    "imageAlt": "Editorial illustration of a camera operator filming an interior property walkthrough. Industry Army Marketing branding.",
+    "ogImageAlt": "Editorial illustration of a camera operator filming an interior property walkthrough. Industry Army Marketing branding.",
     "publishedAt": "2026-11-25T16:14:00-08:00",
     "date": "November 25, 2026",
     "faqs": [
       {
-        "q": "What makes a listing video usable?",
-        "a": "One path through the home, rooms a viewer can identify with the sound off, and a file that does not depend on a music montage. A separate social cut can carry the mood."
+        "a": "Listing videos are advertising, so the OACIQ guideline applies. The listing broker's identity must be clear, and ads must carry mandatory statements such as the broker's licensed name, licence designation and, where applicable, the agency name and designation.",
+        "q": "What does OACIQ require in a real estate listing video in Quebec?"
       },
       {
-        "q": "Which language should on-screen text use in Montreal?",
-        "a": "The language of the listing. If the listing is in both French and English, label rooms in both or leave text off. Do not let a soundtrack decide it."
+        "a": "OQLF’s social-media guide says commercial publications for the Quebec market, including videos, must be in French. If another-language version is also published, the French version must be at least equivalent and accessible under conditions at least as favourable. Public-signage rules are a separate context; confirm the actual format and any applicable exception with OQLF or counsel.",
+        "q": "Does a Montreal listing video have to be in French?"
       },
       {
-        "q": "Do you need a drone for every listing?",
-        "a": "No. Film the rooms first. Add an exterior or drone view only when it explains the property and you are allowed to shoot it."
+        "a": "Requirements depend on the aircraft and operation. Confirm the relevant certificate, registration, aircraft safety assurances and permissions with the operator. In controlled airspace, Transport Canada requires air-traffic-control permission; an Advanced certificate alone is not flight authorization. Microdrones still have safety obligations.",
+        "q": "Do I need a drone licence to film a house in Montreal?"
+      },
+      {
+        "a": "According to the OACIQ, a broker may not promote a listing that is not their own without the listing broker's permission, and any shared listing must clearly identify the seller's broker. Sharing the listing sheet link is recommended.",
+        "q": "Can I share another broker's listing video on my social media in Quebec?"
+      },
+      {
+        "a": "Publish it on its own watch page with a unique title and description, add VideoObject structured data with a thumbnail, include the page in a video sitemap, and mark key moments with timestamps or Clip markup, as Google Search Central recommends.",
+        "q": "How do I get my listing video to show up on Google?"
+      },
+      {
+        "a": "A logical route through the home, steady shots of kitchens and bathrooms, honest views of storage, common areas only with permission, French-first captions and labels, and an end card with the broker's mandatory OACIQ statements.",
+        "q": "What should a real estate walkthrough video include?"
       }
     ],
     "richContent": {
-      "intro": "A listing video is usable when a buyer can tell which room they are in and a colleague can put it on the listing without cutting around a music montage. A simple standard for Montreal walkthroughs keeps the footage plain enough to reuse. The song, the drone, and the title sequence are optional. The path through the home is not.",
+      "intro": "A good Montreal listing walkthrough video follows four standards: it meets OACIQ advertising rules (broker name, licence designation, agency), puts French first in any on-screen text, uses drone footage only within Transport Canada rules, and lives on its own indexable watch page with structured data so Google can find it.\n\nThat is the short version. This post turns it into a working standard a Montreal broker, team or agency can hand to a videographer before the next shoot. It covers what the rules actually say, what a clean shot list looks like in late fall, and how to publish the finished video so it supports search instead of disappearing into a social feed. If you sell homes elsewhere in the network, our sister site [loveourlistings.com](https://loveourlistings.com) covers listing presentation from the seller's side.",
       "sections": [
         {
-          "heading": "Walk one path through the home",
+          "heading": "Why Montreal needs its own video standard",
           "paragraphs": [
-            "Start at the entrance a buyer would use, then move in an order a person can follow: living spaces, kitchen, bedrooms, bathrooms, and the outdoor space if it is part of the listing. Do not jump from a detail of a faucet to a rooftop and back to a bedroom. If you must cut, cut on a doorway so the viewer knows they changed rooms.",
-            "Say the room in the frame or in a lower-third the listing allows. A buyer on a phone, with the sound off, should still know they are looking at the second bedroom and not the den. Hold long enough to see the windows and the far wall. A two-second glimpse is a teaser, not a walkthrough."
+            "Most walkthrough advice is written for a generic North American market. Montreal is different in three ways that change how a video should be planned.",
+            "First, real estate brokerage in Quebec is supervised by the Organisme d'autoregulation du courtage immobilier du Quebec (OACIQ), and its advertising guideline applies to online and social media content, not just print. Second, Quebec's Charter of the French Language governs commercial advertising, and the rules tightened on June 1, 2025. Third, any listing that includes shared hallways, stairwells or common areas raises property-specific permission questions about what may be filmed and published.",
+            "None of that makes video harder to do well. It just means the checklist has to be written before the camera comes out, not after the edit."
           ]
         },
         {
-          "heading": "Set light, sound, and length",
+          "heading": "Standard 1: OACIQ advertising rules apply to video too",
           "paragraphs": [
-            "Turn on the lights you are allowed to use, open the blinds, and do not film into a window so the room becomes a silhouette. If the listing is brighter in the afternoon, book the afternoon. Say so in your internal standard so agents stop sending dusk clips and asking for a miracle.",
-            "Record clean sound or record no narration. A murmuring conversation with the seller, a television, and a song at the same time make the clip useless in an office. If there is narration, write it from the listing facts, not from adjectives. Keep the video as long as the path needs and no longer. A short, complete walk is easier to reuse than a four-minute montage."
+            "A walkthrough video is advertising. According to the OACIQ's advertising guideline, any listing posted on the internet or on social media must be clear and must not create confusion about the identity of the listing broker. If a broker shares a listing that is not their own, the OACIQ says the seller's broker must be clearly identified, and the broker may not promote another broker's listing without that broker's permission.",
+            "The OACIQ also sets out mandatory statements for advertising. According to its representation guideline, these include the broker's name as it appears on the licence, the designation that matches the licence (for example \"Residential real estate broker\"), and, for a broker working for an agency, the agency name and its licence designation.",
+            "For a video, the practical translation is simple:",
+            "- Put the broker's licensed name and designation in the end card, and in the description wherever the video is published.\n- Name the agency where required.\n- If the video is shared on a team or partner channel, make the listing broker obvious in the first lines of the description.\n- Keep the agency in the loop. The OACIQ guideline says agencies are responsible for supervising compliance with advertising rules.",
+            "The OACIQ also reminds brokers that if the seller agrees to use an information listing service such as Centris, the property must be listed there when marketing begins. In our opinion, the cleanest habit is to publish the video only after the listing is live, and link the video description to the listing sheet. The OACIQ itself recommends sharing the link to the listing sheet when promoting a listing."
           ]
         },
         {
-          "heading": "Write captions that match the listing",
+          "heading": "Standard 2: French first, on screen and in text",
           "paragraphs": [
-            "On-screen text should come from facts on the listing: the room name, the floor, a feature that is actually there. Do not add a renovation claim, a school claim, or a price claim that the listing does not carry. If the text and the listing disagree, the video is the thing that will be screenshotted.",
-            "Montreal listings are often in French, in English, or in both. Match the on-screen language to the listing you are publishing. If the listing is bilingual, the room labels should be too, or you should leave text off and let the listing page carry the words. Do not assume a song removes the need for that decision."
+            "Video adds language in places a production brief can overlook: title cards, room labels, captions, thumbnails and the published description. Identify each version and platform before the edit is approved.",
+            "OQLF’s primary social-media guide says commercial publications for the Quebec market, including videos and text within images, must be in French. Where another-language version is also published, the French version must be at least equivalent and accessible under conditions at least as favourable. Do not make the viewer change account or device settings to find the French version.",
+            "Public-signage rules and their markedly-predominant-French requirements are a different context. Do not turn a signage space or visibility rule into a universal claim that every online caption, video description or bilingual clip must use text twice as large. Ask the brokerage to confirm the applicable format and any relevant exception with current OQLF guidance or counsel.",
+            "As an editorial workflow, prepare and check the French version from the start, review terminology and make the corresponding version easy to access. This is a practical production standard, not a complete legal-compliance test. A French-first title alone does not establish that the full commercial publication meets every applicable requirement."
           ]
         },
         {
-          "heading": "Leave the montage for another cut",
+          "heading": "Standard 3: drones only within Transport Canada rules",
           "paragraphs": [
-            "If the agent wants a mood piece for social, export a second file. Do not make the mood piece the only file. The walkthrough file has no letterboxing that hides the room, no fast zoom on a light fixture, and no intro card longer than the kitchen. Name the files so the person uploading can tell them apart.",
-            "Skip the drone unless the lot cannot be understood from the ground and you are allowed to fly. A rooftop view that does not show the rooms will not help a buyer who asked what the apartment feels like. Interior coverage first."
+            "Aerial footage must be planned for the actual aircraft, operation and location. Do not promise it simply because a production company owns a drone or holds a pilot certificate.",
+            "Transport Canada distinguishes microdrones, Basic, Advanced and other operation categories. Its current Advanced guidance covers qualifying small and medium drones and requires operation-specific safety assurances. Controlled-airspace operations also require permission from air traffic control; a certificate and declaration alone are not flight authorization. The operator must assess the actual flight and restrictions at the address.",
+            "The brokerage can ask the operator to identify the proposed aircraft, certificate where required, registration and the permissions relevant to the flight. The familiar 250 g to 25 kg band describes the small-drone category, not the upper limit of every Advanced operation: current guidance also covers medium drones above 25 kg up to 150 kg under specified conditions. Microdrone operators still have safety obligations even when registration and certification are not required.",
+            "Use an alternative ground-based shot when the proposed aerial cannot be established as permissible and appropriate. The production brief should identify what happens if that optional shot is unavailable, rather than encouraging an operator to improvise around unresolved airspace or operating requirements."
           ]
         },
         {
-          "heading": "Give the listing team a checklist",
+          "heading": "Standard 4: a shot list built for late November",
           "paragraphs": [
-            "Before anyone travels, confirm access, occupied-tenant permission, and whether faces of occupants or neighbours will be in frame. After the shoot, watch the file once with the sound off and once with the sound on. If you cannot name every room, reshoot or recut. Publish the walkthrough on the listing, and keep the social cut in its own place.",
-            "A standard is a marketing tool because every listing starts faster. It does not guarantee views. It means the video you paid for can be used by a buyer, a colleague, and the next agent who inherits the file."
+            "Late November in Montreal means short days and early dusk. Sunset falls in the afternoon, so most interiors are shot in flat grey light and exteriors can lose the light before a shoot is done. Plan for it.",
+            "| Shot | Purpose | November tip | Rule to check |\n|---|---|---|---|\n| Street approach and facade | Context and curb appeal | Shoot early in the afternoon, before dusk | Avoid identifying neighbours' faces and plates |\n| Entry and main living area | First impression | Lights on, blinds open, steady pace | None specific |\n| Kitchen and bathrooms | Highest-interest rooms | Hold each shot long enough to read finishes | French-first room labels |\n| Bedrooms and storage | Practical layout | Show closets and storage honestly | Seller consent for personal items |\n| Common areas (condo, plex) | Shared spaces buyers ask about | Ask permission from the syndicate or co-owners | Co-ownership rules, building permission |\n| Aerial | Neighbourhood, lot, roof | Only in daylight, calm wind | Transport Canada certificate and airspace |\n| End card | Compliance | Clear, readable for 5 seconds | OACIQ mandatory statements |",
+            "The OACIQ notes that signs require checking municipal by-laws and co-ownership rules. In our opinion, the same caution makes sense for filming common areas in a divided co-ownership building: ask first, and keep the footage to what the building allows."
+          ]
+        },
+        {
+          "heading": "Standard 5: publish it so Google can find it",
+          "paragraphs": [
+            "A walkthrough uploaded only to a social feed rarely helps a brokerage website. Google's video documentation explains what does.",
+            "According to Google Search Central's video SEO best practices, Google can find videos through structured data, video sitemaps and the Open Graph protocol. Google recommends that each watch page has a title and description unique to that video. If the video is embedded from a third-party player, Google still recommends structured data on your own watch page, and says those pages can be included in video sitemaps.",
+            "Google's video structured data documentation adds that videos can appear on the main results page, in Video mode, in Google Images and in Discover, and that key moments can be set either with Clip structured data or with timestamps in a YouTube description. Google also says the thumbnail matters: without a valid thumbnail image, the video may not be indexed.",
+            "Here is how that translates into a listing workflow:",
+            "1. Create one page per listing on the brokerage site, with the video embedded near the top.\n2. Write a French-first page title and description unique to that property.\n3. Add `VideoObject` structured data with name, description, thumbnail URL, upload date and duration.\n4. Add chapter timestamps (Cuisine, Salon, Chambres, Cour) in the YouTube description, or Clip markup on the page.\n5. Include the page in the site's video sitemap.\n6. When the property sells, update or remove the page and video as your agency's policy and the OACIQ guideline on completed transactions require.",
+            "Our sister site [videographers.io](https://videographers.io) covers the production side of real estate video in more depth if your team shoots in-house."
+          ]
+        },
+        {
+          "heading": "Video walkthrough checklist for Montreal listings",
+          "paragraphs": [
+            "Use this before every shoot and again before publishing:",
+            "- [ ] Brokerage contract signed and listing live on the information listing service (if the seller chose one)\n- [ ] Seller consent to film, including any personal items in frame\n- [ ] Permission to film common areas, if any\n- [ ] Videographer's drone certificate and drone registration checked (if 250 g or more)\n- [ ] Airspace checked for the address\n- [ ] Shot list approved, with a daylight window for exteriors\n- [ ] French commercial version checked and any other-language version assessed under the applicable format rules\n- [ ] French captions uploaded or burned in\n- [ ] End card shows broker's licensed name, licence designation and agency\n- [ ] Description links to the listing sheet\n- [ ] Watch page has a unique title, description and VideoObject markup\n- [ ] Thumbnail uploaded and consistent across all metadata\n- [ ] Plan for updating or removing the video after the sale"
+          ]
+        },
+        {
+          "heading": "Common mistakes we see in walkthrough videos",
+          "paragraphs": [
+            "These are editorial judgments about the viewing experience, not survey findings or measured IAM client results.",
+            "**Music over everything.** Buyers want to hear the space, or at least a calm voice explaining it. Loud stock music hides the narration and makes captions do all the work.",
+            "**Too fast.** Gimbal speed that looks cinematic on a phone in a hallway feels rushed to a buyer trying to read the layout. Slow down in kitchens and bathrooms.",
+            "**No floor-plan logic.** Walk the home in the order a buyer would. Jumping from the basement to the roof deck and back to the entry confuses people.",
+            "**Missing French publication.** Check the applicable French-language requirements for the actual commercial format; do not assume that adding a French title repairs an otherwise untranslated publication.",
+            "**Video only on social.** If the video never lives on a page you control, it can't build the brokerage site's visibility. Social posts can still link back to that page.",
+            "**Unclear who the broker is.** When a team shares a listing on a personal channel, the listing broker's identity has to stay obvious, as the OACIQ guideline requires."
+          ]
+        },
+        {
+          "heading": "Key Data Points",
+          "paragraphs": [
+            "- **June 1, 2025**: new French-language requirements for public signs and commercial advertising took effect in Quebec (DLA Piper; Global News).\n- For commercial social-media publications, OQLF requires French and describes equivalent French versions accessible under at least equally favourable conditions; do not substitute a blanket signage-style **2x** rule for online formats (OQLF).\n- **250 g**: drones at or above this weight must be registered and flown by a certified pilot; lighter microdrones are exempt from registration and certification (Transport Canada).\n- **25 kg** is the small-drone category boundary; current Advanced guidance also includes medium drones above 25 kg up to **150 kg**, with operation-specific conditions (Transport Canada).\n- **14 and 16**: minimum ages for Basic and Advanced drone pilot certificates (Transport Canada).\n- **400 feet**: maximum altitude above ground without authorization (Osler, 2025).\n- **135,465** Basic and **21,472** Advanced drone pilot certificates had been issued in Canada as of Transport Canada's May 2026 Drone Zone update.\n- Data on how many Montreal listings include walkthrough video is **not publicly available**."
+          ]
+        },
+        {
+          "heading": "The bottom line",
+          "paragraphs": [
+            "Montreal listing video does not need a big budget. It needs a standard: OACIQ statements on every version, French first in every line of text, drones only with the right certificate, and one indexable watch page per property. Write that standard down once, hand it to every videographer you hire, and each shoot gets easier and safer than the last."
+          ]
+        },
+        {
+          "heading": "Worked example: approve each publication, not only the master file",
+          "paragraphs": [
+            "Consider a fictional Montreal listing with a main walkthrough, a short social clip and a still thumbnail. This is a teaching example, not an IAM customer campaign. Before filming, the brokerage identifies the property information approved for publication and the areas the team has permission to record. The videographer notes which shots are essential to explaining the home and which are optional. An unconfirmed aerial shot should not be the only way the finished story can make sense.",
+            "After editing, review the actual deliverables separately. A correct broker identity on the long film does not ensure that a cropped social version still displays it. A French version in a private folder does not establish that viewers can access it under the relevant publication conditions. Check the clip, thumbnail, published description and destination together, with the appropriate brokerage reviewer confirming the requirements for each format. Do not treat a generic end-card template as proof that every export complies.",
+            "Keep the approved version and its permission record linked internally. If a shot includes a shared area, retain the relevant authorization; if a collaborator supplied footage, record the permitted use and credit. Remove unnecessary personal information from the public scene rather than publishing it simply because the camera captured it. A production agreement should distinguish permission to record from permission to reuse a particular edit elsewhere.",
+            "Finally, test the watch page on a phone and desktop: play the actual video, inspect readable captions and confirm that the displayed title, thumbnail and structured data describe the same film. A page being technically indexable does not guarantee a search result. Record the verified publishing checks as checks, and measure later enquiries separately. The example improves the handoff without inventing a sale, a ranking increase or a universal legal formula for every bilingual video."
           ]
         }
       ],
-      "sources": []
-    }
+      "sources": [
+        {
+          "href": "https://www.oaciq.com/en/broker/guidelines/guideline-representation-solicitation-promotion-and-advertising/advertising/",
+          "label": "OACIQ: Advertising (guideline on representation, solicitation, promotion and advertising)"
+        },
+        {
+          "href": "https://www.oaciq.com/en/broker/guidelines/guideline-representation-solicitation-promotion-and-advertising/representation/",
+          "label": "OACIQ: Representation and mandatory statements"
+        },
+        {
+          "href": "https://secure.oaciq.com/en/articles/advertising",
+          "label": "OACIQ: Advertising article (listing services and signs)"
+        },
+        {
+          "href": "https://www.dlapiper.com/en/insights/publications/2025/06/quebecs-language-laws-changed-this-week",
+          "label": "DLA Piper: Quebec's language laws changed this week (June 2025)"
+        },
+        {
+          "href": "https://globalnews.ca/news/11208228/bill-96-quebec-explainer",
+          "label": "Global News: 5 things about Quebec's new language rules for businesses"
+        },
+        {
+          "href": "https://educaloi.qc.ca/en/legal-news/language-rights-new-rules-for-enterprises-in-quebec/",
+          "label": "Educaloi: Language rights, new rules for enterprises in Quebec"
+        },
+        {
+          "href": "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/flying-your-drone-safely-legally",
+          "label": "Transport Canada: Flying your drone safely and legally"
+        },
+        {
+          "href": "https://tc.canada.ca/en/aviation/drone-safety/learn-rules-you-fly-your-drone/drone-operation-categories-pilot-certificates/advanced-operations",
+          "label": "Transport Canada: Advanced operations pilot certificate"
+        },
+        {
+          "href": "https://tc.canada.ca/en/aviation/drone-safety/drone-zone/drone-zone-issue-7-may-2026",
+          "label": "Transport Canada: Drone Zone, May 2026"
+        },
+        {
+          "href": "https://www.osler.com/en/insights/updates/drone-law-in-canada-new-rules-and-current-regulatory-environment/",
+          "label": "Osler: Drone law in Canada, new rules and current regulatory environment"
+        },
+        {
+          "href": "https://developers.google.com/search/docs/appearance/video",
+          "label": "Google Search Central: Video SEO best practices"
+        },
+        {
+          "href": "https://developers.google.com/search/docs/appearance/structured-data/video",
+          "label": "Google Search Central: Video structured data"
+        },
+        {
+          "href": "https://www.oqlf.gouv.qc.ca/francisation/entreprises/Guide_Medias-sociaux_2025.pdf",
+          "label": "OQLF: primary commercial social-media publications guide"
+        },
+        {
+          "href": "https://www.oqlf.gouv.qc.ca/francisation/entreprises/affichage-marques-noms.html",
+          "label": "OQLF: public-signage context and markedly predominant French"
+        }
+      ]
+    },
+    "updatedAt": "2026-11-29T20:25:29.102Z",
+    "imageCaption": "AI-assisted editorial illustration from the owner-supplied scheduled batch, branded for Industry Army Marketing. It does not document a customer project or a verified location."
   },
   {
     "brand": "Industry Army Marketing",
@@ -596,70 +1109,207 @@
     "slug": "iam-roofing-marketing-in-canada-explaining-material-costs-honestly",
     "title": "Roofing Marketing in Canada: Explaining Material Costs Honestly",
     "cardTitle": "Roofing Marketing in Canada: Explaining Material Costs Honestly",
-    "excerpt": "Homeowners ask what a roof costs because the materials look simple from the street. Explain what moves the price of shingles, metal, and labour without publishing a fake price list.",
-    "metaDescription": "How Canadian roofers explain shingle, metal, and labour costs honestly, including what changes a price, without a fake national price list.",
-    "campaignLabel": "Roofing material costs",
-    "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/iam-roofing-marketing-in-canada-explaining-material-costs-honestly.png",
-    "ogImage": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/iam-roofing-marketing-in-canada-explaining-material-costs-honestly.png",
-    "imageAlt": "Asphalt shingles, metal roofing panels, and a labour note laid out to explain roofing cost without a fake price list",
-    "ogImageAlt": "Asphalt shingles, metal roofing panels, and a labour note laid out to explain roofing cost without a fake price list",
+    "excerpt": "How Canadian roofing companies can talk about material costs on their websites without hiding fees, inventing numbers or scaring off good customers.",
+    "metaDescription": "Roofers in Canada can market honestly on cost by publishing what drives price, showing all-in figures, avoiding drip pricing and dating every number.",
+    "campaignLabel": "Roofing Marketing in Canada",
+    "image": "/journal/2026-11-29/iam-roofing-marketing-in-canada-explaining-material-costs-honestly.png",
+    "ogImage": "/journal/2026-11-29/iam-roofing-marketing-in-canada-explaining-material-costs-honestly.png",
+    "imageAlt": "Editorial illustration of roofers working on a residential roof. Industry Army Marketing branding.",
+    "ogImageAlt": "Editorial illustration of roofers working on a residential roof. Industry Army Marketing branding.",
     "publishedAt": "2026-11-25T16:13:00-08:00",
     "date": "November 25, 2026",
     "faqs": [
       {
-        "q": "Should a roofer publish a price per square?",
-        "a": "Only if it is your price, for a scope you describe, with the variables that void it. A single national price per square ignores deck, access, flashing, and labour. Most companies are more honest with a list of what changes the quote."
+        "a": "Statistics Canada reports residential building construction costs rose in each quarter of 2026, with builders citing skilled labour shortages and retaliatory steel tariffs that raised prices for metal-related products. These are broad building indexes, not roofing-specific quotes.",
+        "q": "Why are roofing costs going up in Canada in 2026?"
       },
       {
-        "q": "How do you compare shingles and metal without fake numbers?",
-        "a": "Compare the products you actually install, the maintenance, and the look. Explain that both still depend on the deck and the details. Leave the dollars to a written quote."
+        "a": "Since June 2022 the Competition Act expressly treats drip pricing, advertising a price that can't be paid because mandatory fees are added later, as false or misleading unless the added charge is government-imposed, like sales tax.",
+        "q": "Is it legal to advertise a roof price and add fees later in Canada?"
       },
       {
-        "q": "Why not offer an instant online price?",
-        "a": "Square footage leaves out the reasons a roof price changes. An instant number becomes the argument. A clear process and a written scope become the quote."
+        "a": "They can, if every mandatory fee is included and the range is dated and reviewed regularly. Many roofers instead explain what drives price and how quotes are structured, which helps customers without publishing numbers that age quickly.",
+        "q": "Should roofing companies put prices on their website?"
+      },
+      {
+        "a": "A clear quote usually separates materials, labour, tear-off and disposal, and permits or fees, and states in advance how rotten decking will be priced if it is found once the old roof is removed.",
+        "q": "What should a roofing quote include in Canada?"
+      },
+      {
+        "a": "Only make specific claims your supplier confirms. Statistics Canada links tariff pressure mainly to metal-related products, so blaming tariffs for every line on a shingle quote isn't supported by that data.",
+        "q": "How do I explain tariffs to roofing customers?"
+      },
+      {
+        "a": "Google says its systems aim to reward helpful, people-first content. A cost page that explains price drivers, shows who wrote it and links to real data is the kind of content Google's guidance describes, though no page is guaranteed to rank.",
+        "q": "Does a roofing cost page help with Google search?"
       }
     ],
     "richContent": {
-      "intro": "Homeowners ask what a roof costs because the materials look simple from the curb. Shingles, metal, and labour do not collapse into one number that is true for every house in Canada. You can explain what moves the price without publishing a price list you invented. The explanation is the marketing. A fake menu is how the phone call starts with an argument.",
+      "intro": "Canadian roofing companies market material costs honestly by explaining what drives the price instead of advertising a teaser number: show all-in figures that include mandatory fees, date every price you publish, separate material from labour and disposal, and link to the public data behind any trend you mention. That builds trust and keeps you clear of drip-pricing rules.\n\nThis post is about the marketing side of that job: what to put on your website, in your quotes and in your ads when customers ask \"why does a roof cost so much?\" Our sister site roofers.io has a companion guide on the materials themselves, [roofing material costs in Canada and what to tell customers](https://roofers.io/blog/roofing-material-costs-in-canada-what-contractors-should-tell-customers). Read that one for the product details. This one is about how you say it.",
       "sections": [
         {
-          "heading": "Separate material from labour",
+          "heading": "Why cost content matters more in late 2026",
           "paragraphs": [
-            "Say, early, that a roof price is materials, the labour to install them, and the work that is neither: tear-off, disposal, deck repairs you cannot see yet, flashing, ventilation, and access. A homeowner comparing a bundle price at a lumber yard to your quote is missing most of the job. Your page can say that without mocking them for asking.",
-            "Keep labour visible. If your quote format hides labour inside a single 'system' price, explain on the page what the labour includes: the crew days, the flashing, the cleanup. You still do not have to post your payroll."
+            "Customers are seeing construction prices climb, and they arrive suspicious. According to Statistics Canada's building construction price index, residential building construction costs rose **0.5%** in the second quarter of 2026 after a **0.7%** rise in the first quarter. The Nova Scotia government's summary of Statistics Canada's third-quarter release reported residential costs up **2.7%** year over year across Canada.",
+            "Statistics Canada has also pointed to specific pressures. Its first-quarter 2026 release said builders reported skilled labour shortages as their main market challenge, and that retaliatory tariffs on steel and steel-related products, introduced in March 2025 and expanded in December, contributed to higher prices for metal-related products. In the second quarter, Statistics Canada reported the metal fabrications division had the largest quarterly increase in residential construction costs, at **2.1%**.",
+            "Note what these numbers are: broad building construction indexes, not roofing quotes. They are useful context for a customer, and honest to cite as such. They are not a basis for telling a homeowner their roof will cost a specific amount more this year."
           ]
         },
         {
-          "heading": "Explain what changes a shingle price",
+          "heading": "The legal line: drip pricing and misleading price claims",
           "paragraphs": [
-            "Architectural and three-tab are different products. So are the underlayment, the starter, the ridge, and the warranty the manufacturer actually offers versus the workmanship warranty you offer. Pitch, height, layers already on the roof, a deck that needs board, and how far the crew carries material all change the job. Chimneys and skylights change it again.",
-            "You can say that these items move the price up or down without stating a national dollar figure. If you publish a range, label it as your recent quotes for a described house, in a described region, and date it. A range with no house attached is a billboard, not an explanation."
+            "Price marketing has a clear legal boundary in Canada. According to the Competition Bureau, amendments to the Competition Act in June 2022 expressly recognized drip pricing as a harmful practice. The Bureau describes drip pricing as advertising a price that can't actually be paid because extra mandatory fees are added later, and says it raises concerns under the Act unless the added charges are government-imposed, such as sales tax.",
+            "This is not a theoretical risk. Law firm Davies reported in 2025 that the Competition Bureau had obtained a record **C$38.9 million** penalty in the first fully contested drip pricing case in Canada, involving Cineplex. That case involved movie tickets, not roofs, but the principle applies to any advertised price.",
+            "For a roofing company, the common risk points are:",
+            "- An ad that says \"roofs from\" a low price when a mandatory disposal, permit or fuel charge is always added\n- A website price that excludes tear-off when tear-off is required on most jobs\n- A \"per square\" number that leaves out mandatory underlayment or flashing",
+            "The Bureau's guidance also notes that variable fees, which depend on the job, are treated differently from fixed mandatory fees. That is a nuance for your lawyer, not your web designer. The safe marketing habit is simple: if a charge applies to every job, put it in the advertised number."
           ]
         },
         {
-          "heading": "Explain what changes a metal price",
+          "heading": "What honest cost content looks like",
           "paragraphs": [
-            "Metal is not one product. Panel profile, gauge, coating, colour, and whether the roof is standing seam or an exposed-fastener system are different quotes. So is the skill to flash a wall properly, which is where cheap metal jobs fail. Say which systems you install and which you do not.",
-            "Say what metal does not automatically do. It does not make a bad deck acceptable. It does not remove the need for ventilation. It does not have one price from Halifax to Victoria. If your page compares metal to shingles, compare the maintenance and the look in words, and send the dollars back to a site visit."
+            "Honest pricing content doesn't mean publishing a full price list. It means giving customers enough to understand a quote when they get one.",
+            "### Explain what drives the price",
+            "A good cost page lists the factors that move a roofing quote, in plain language:",
+            "- Roof size and pitch\n- Number of layers to tear off\n- Deck condition once the old roof is off\n- Material choice\n- Flashing, vents, skylights and chimneys\n- Access, height and safety setup\n- Disposal\n- Season and scheduling",
+            "### Separate the parts of the quote",
+            "Customers trust a quote they can read. In our opinion, the best roofing quotes split material, labour, tear-off and disposal, and permits or fees into separate lines, with a clear note on what happens if rotten decking is found.",
+            "### Date every number",
+            "If you publish any price range on your site, put the date beside it and update it. A range from two years ago is worse than no range, because the customer feels misled when the quote arrives.",
+            "### Source every trend",
+            "If you tell customers \"costs are up,\" link to the Statistics Canada release you are relying on. It shows you aren't inventing pressure to justify a price."
           ]
         },
         {
-          "heading": "Talk about a range without a menu",
+          "heading": "A quote-and-website comparison",
           "paragraphs": [
-            "A honest sentence is: 'We price after we see the roof, because layers, deck, access, and flashing change the number.' Then list those variables. If you want to give a planning band, tie it to a scope you define, say it is not a quote, and say how long that band is valid. Take it down rather than leave last year's band up.",
-            "Do not publish a calculator that outputs a price from square footage alone. Square footage ignores the reasons the price moves. A calculator that asks for pitch, layers, and storeys and still pretends the output is a quote has the same problem with more fields."
+            "Here is how the same information reads when it is handled well and badly. These are illustrative patterns, not real company examples.",
+            "| Situation | Weak approach | Honest approach |\n|---|---|---|\n| Advertised price | \"Roofs from\" a low number, fees added later | All mandatory fees included, or no number at all |\n| Price trend | \"Prices are skyrocketing, book now\" | Cite the latest Statistics Canada release and what it covers |\n| Tariffs | Vague blame on \"tariffs\" for every line | Name the product category affected, if your supplier confirms it |\n| Rotten decking | Surprise charge after tear-off | Stated per-sheet replacement rate in the quote before work starts |\n| Material choice | One option pushed hard | Two or three options with trade-offs explained |\n| Old prices | Range from a past season still online | Every price range dated and reviewed each season |"
           ]
         },
         {
-          "heading": "Put the explanation next to the estimate process",
+          "heading": "How this helps search, not just sales",
           "paragraphs": [
-            "Tell them what happens after they read the page: photos they can send, what those photos can and cannot prove, and when you need to be on the roof. Say that a written quote names the product line, the flashing, and what is excluded. Encourage them to compare quotes on those lines, not on the largest number in the headline.",
-            "This approach will not capture every caller who wanted a number in thirty seconds. It will make the calls you do take shorter and more serious. You do not need a statistic to know which of those you can actually schedule."
+            "Google says its ranking systems aim to prioritize helpful, reliable information created to benefit people, not content made to manipulate rankings. According to Google Search Central's guide to people-first content, one of the self-assessment questions is whether your content would be useful to an audience that came to you directly.",
+            "A roofing cost page that explains drivers, separates quote lines and links to real data passes that test. A thin page stuffed with \"cheap roof replacement\" phrases does not. Google's guidance also highlights clearly showing who created the content, so put a real name and role on your cost page, such as the estimator or owner who wrote it.",
+            "A cost page can help a visitor who is comparing quotes. That is a useful audience to write for. A page that helps them read any quote, including a competitor's, builds more trust than a page that just asks for their phone number."
+          ]
+        },
+        {
+          "heading": "Writing about insurance-claim roofs",
+          "paragraphs": [
+            "Many Canadian roofs are replaced after storm or hail damage. Customers often arrive confused about what the insurer will pay, and that confusion can turn into anger at the roofer.",
+            "The honest marketing approach is to explain your role clearly: you quote the work, and the insurer and policy decide what is covered. Our sister site insurancebrokers.io explains [replacement cost versus actual cash value](https://insurancebrokers.io/blog/replacement-cost-vs-actual-cash-value-the-difference-in-a-claim), which is often the root of the confusion. Linking to plain-language explanations like that is more credible than making promises about what a claim will pay.",
+            "Never suggest you can make an insurer pay more, and never offer to cover a deductible in ways that misrepresent the claim. Those are compliance questions for the homeowner and their broker, not marketing angles."
+          ]
+        },
+        {
+          "heading": "Where cost information should live",
+          "paragraphs": [
+            "Cost content works best when the same honest message shows up everywhere a customer meets your company. Here is how we suggest spreading it.",
+            "**Your website cost page.** This is the anchor: the drivers, the quote structure, any dated ranges and the sources behind trends. Every other channel can link back to it.",
+            "**Your service pages.** Each main service page, such as re-roofing, repairs or flat roofs, can carry a short paragraph on what affects price for that service and a link to the full cost page.",
+            "**Your Google Business Profile.** Business Profile posts and the services section are good places for a short, plain explanation of how you quote. Keep any numbers consistent with the website.",
+            "**Your ads.** If an ad mentions price, it needs to be the all-in number. If you can't fit an honest all-in price into the ad, talk about something else, such as free inspections or written itemized quotes.",
+            "**Your written quotes.** The quote should use the same categories your website explains, so customers recognize the structure when it arrives.",
+            "**Your follow-up emails.** After an estimate visit, a short email that links to the cost page helps the customer explain the quote to a spouse, a strata council or a property manager."
+          ]
+        },
+        {
+          "heading": "Talking about cost in late fall and winter",
+          "paragraphs": [
+            "Late November changes the conversation in much of Canada. Some customers are rushing to finish before deep winter. Others are planning spring work and shopping quotes early.",
+            "In our opinion, the honest message for this season covers three points. First, explain which work your crews do in cold weather and which they schedule for spring, and why, in plain language from your own practice and your manufacturers' installation instructions. Second, tell customers how long a quote stays valid, because a winter quote for spring work may need updating. Third, if you offer emergency repairs or tarping in winter, describe how those are priced separately from a full replacement.",
+            "None of this needs dramatic claims. Customers planning ahead are exactly the people a clear cost page serves well."
+          ]
+        },
+        {
+          "heading": "Training your team to answer \"why so much?\"",
+          "paragraphs": [
+            "The website is only half the job. The person answering the phone and the estimator on the roof also need a consistent answer.",
+            "A simple approach: write a short internal script based on your cost page. It should explain the price drivers in the same order, name the same quote categories, and point to the same public sources. When the office, the estimator and the website all say the same thing, customers hear a company that knows its numbers, not one that is making them up as it goes."
+          ]
+        },
+        {
+          "heading": "Checklist: an honest roofing cost page",
+          "paragraphs": [
+            "Use this before publishing or updating a cost page:",
+            "- [ ] The page answers \"what affects the price of a roof?\" in the first paragraph\n- [ ] Every mandatory fee is included in any advertised price\n- [ ] Any price range has a visible date\n- [ ] Material, labour, tear-off, disposal and permits are explained separately\n- [ ] Rotten decking is explained, with how it will be priced\n- [ ] Any cost trend links to its public source, such as Statistics Canada\n- [ ] Tariff claims are specific and confirmed with suppliers, or left out\n- [ ] Two or three material options are compared fairly\n- [ ] The author's name and role appear on the page\n- [ ] The page is reviewed at least once per season"
+          ]
+        },
+        {
+          "heading": "Common mistakes on roofing cost pages",
+          "paragraphs": [
+            "These are opinions based on reviewing contractor websites, not survey results.",
+            "**The teaser price.** A low \"from\" number brings calls, then loses them at the quote. It also creates drip-pricing risk.",
+            "**Fear marketing.** \"Prices go up next month, sign now\" is pressure, not information, and customers can tell.",
+            "**Blaming tariffs for everything.** Statistics Canada links tariff pressure to metal-related products. Blaming tariffs for every line on a shingle quote isn't supported by that data.",
+            "**No date.** Undated numbers age badly and make the whole site look stale.",
+            "**Hiding the decking question.** It is the most common surprise on a re-roof. Explaining it up front prevents disputes."
+          ]
+        },
+        {
+          "heading": "Key Data Points",
+          "paragraphs": [
+            "- **0.5%**: rise in Canadian residential building construction costs in Q2 2026, after **0.7%** in Q1 (Statistics Canada).\n- **2.7%**: year-over-year rise in residential building construction costs across Canada in Q3 2026 (Nova Scotia Finance summary of Statistics Canada data).\n- **2.1%**: Q2 2026 quarterly increase in the metal fabrications division, the largest residential division increase (Statistics Canada).\n- **March 2025**: retaliatory tariffs on steel and steel-related products introduced, later expanded in December (Statistics Canada).\n- **June 2022**: Competition Act amendments expressly recognized drip pricing as harmful (Competition Bureau).\n- **C$38.9 million**: record penalty in Canada's first fully contested drip pricing case (Davies, 2025).\n- The cited Statistics Canada building indexes do **not supply a national residential re-roof quote**; they measure broad building costs rather than an individual roofing scope."
+          ]
+        },
+        {
+          "heading": "The bottom line",
+          "paragraphs": [
+            "Honest cost marketing is a competitive advantage for roofers because so few do it well. Put the real number in the ad or leave the number out, date what you publish, explain the parts of a quote, and link to real data when you talk about trends. Customers who understand a price are far easier to sell to than customers who feel tricked by one."
+          ]
+        },
+        {
+          "heading": "Worked example: compare the scope before comparing totals",
+          "paragraphs": [
+            "Consider two fictional quotations for the same proposed roof replacement. This is a teaching example, not an IAM customer or a statement about Canadian market prices. The first quotation identifies material, labour, tear-off and disposal in a stated scope. The second advertises a lower starting figure but leaves disposal and delivery to be resolved later. A useful cost page helps the homeowner ask whether the two totals describe the same proposed work before deciding that one contractor is cheaper.",
+            "Separate confirmed inclusions from genuinely unresolved conditions. A contractor can explain how concealed decking damage will be assessed and authorized without pretending the quantity is known before inspection. The customer should be able to identify who approves additional work and how the revised charge will be documented. That is different from quietly adding a fixed fee which was unavoidable from the start; the Competition Bureau's guidance warns against unattainable advertised prices and notes that variable charges can still raise legal concerns.",
+            "Before publishing a price example, label its purpose, scope and date. Have the responsible estimator confirm that the words describe the offer the office can actually discuss. Then test the path from the advertised claim to the written quotation: a clear website explanation is of little help if the enquiry reply uses different categories or implies an inclusion that the proposed contract excludes. No invented average price or customer result is needed to make this comparison useful."
           ]
         }
       ],
-      "sources": []
-    }
+      "sources": [
+        {
+          "href": "https://www150.statcan.gc.ca/n1/daily-quotidien/260724/dq260724b-eng.htm",
+          "label": "Statistics Canada: Building construction price indexes, second quarter 2026"
+        },
+        {
+          "href": "https://www150.statcan.gc.ca/daily-quotidien/260428/dq260428b-eng.htm",
+          "label": "Statistics Canada: Building construction price indexes, first quarter 2026"
+        },
+        {
+          "href": "https://novascotia.ca/finance/statistics/news.asp?id=22454",
+          "label": "Nova Scotia Finance: Building Construction Price Index, Q3 2026"
+        },
+        {
+          "href": "https://competition-bureau.canada.ca/en/node/662",
+          "label": "Competition Bureau Canada: Drip pricing"
+        },
+        {
+          "href": "https://www.canada.ca/en/competition-bureau/news/2024/05/the-ambush-of-hidden-fees.html",
+          "label": "Competition Bureau Canada: The ambush of hidden fees"
+        },
+        {
+          "href": "https://www.dwpv.com/insights/2025/roller-coaster-canadian-drip-pricing-enforcement",
+          "label": "Davies: Challenge to amusement park price promotions adds to Canadian drip pricing enforcement"
+        },
+        {
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "label": "Google Search Central: Creating helpful, reliable, people-first content"
+        },
+        {
+          "href": "https://roofers.io/blog/roofing-material-costs-in-canada-what-contractors-should-tell-customers",
+          "label": "roofers.io: Roofing material costs in Canada, what contractors should tell customers"
+        },
+        {
+          "href": "https://competition-bureau.canada.ca/en/deceptive-marketing-practices/drip-pricing",
+          "label": "Competition Bureau: current primary drip-pricing guidance"
+        }
+      ]
+    },
+    "updatedAt": "2026-11-29T20:25:29.102Z",
+    "imageCaption": "AI-assisted editorial illustration from the owner-supplied scheduled batch, branded for Industry Army Marketing. It does not document a customer project or a verified location."
   },
   {
     "brand": "Industry Army Marketing",
@@ -836,8 +1486,8 @@
     "plural": "businesses",
     "video": null,
     "imageKey": "build-journal",
-    "city": "Canada",
-    "province": "BC",
+    "city": "Ottawa",
+    "province": "ON",
     "category": "Build Journal",
     "pain": "",
     "detail": "",
@@ -848,70 +1498,199 @@
     "slug": "iam-snow-removal-seo-in-ottawa-neighbourhood-pages-and-route-density",
     "title": "Snow Removal SEO in Ottawa: Neighbourhood Pages and Route Density",
     "cardTitle": "Snow Removal SEO in Ottawa: Neighbourhood Pages and Route Density",
-    "excerpt": "An Ottawa neighbourhood page is useful when you clear that area and the page says something a swapped name would not. Otherwise one city page is enough.",
-    "metaDescription": "When an Ottawa snow removal neighbourhood page is worth publishing, and when it is only a city name swapped on the same paragraph.",
-    "campaignLabel": "Ottawa snow neighbourhood pages",
-    "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/iam-snow-removal-seo-in-ottawa-neighbourhood-pages-and-route-density.png",
-    "ogImage": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/iam-snow-removal-seo-in-ottawa-neighbourhood-pages-and-route-density.png",
-    "imageAlt": "An Ottawa snow removal route sketched across real neighbourhoods, showing where a crew is dense enough to justify a page",
-    "ogImageAlt": "An Ottawa snow removal route sketched across real neighbourhoods, showing where a crew is dense enough to justify a page",
+    "excerpt": "Your route map should decide which Ottawa neighbourhood pages you publish. Here's how to match SEO to route density without building doorway pages.",
+    "metaDescription": "Ottawa snow removal firms should build neighbourhood pages only where routes are dense, with real local detail, to help users and avoid doorway pages.",
+    "campaignLabel": "Snow Removal SEO in Ottawa",
+    "image": "/journal/2026-11-29/iam-snow-removal-seo-in-ottawa-neighbourhood-pages-and-route-density.png",
+    "ogImage": "/journal/2026-11-29/iam-snow-removal-seo-in-ottawa-neighbourhood-pages-and-route-density.png",
+    "imageAlt": "Editorial illustration of snow clearing along a residential street and sidewalk. Industry Army Marketing branding.",
+    "ogImageAlt": "Editorial illustration of snow clearing along a residential street and sidewalk. Industry Army Marketing branding.",
     "publishedAt": "2026-11-25T16:10:00-08:00",
     "date": "November 25, 2026",
     "faqs": [
       {
-        "q": "When is an Ottawa neighbourhood page worth publishing?",
-        "a": "When you already work there in enough density to service it in a storm, and the page can say something that would be false if you swapped the neighbourhood name: property type, route limit, or equipment."
+        "a": "Yes. According to the City of Ottawa, businesses that plow or remove snow from private property with a snow plow must be licensed under Schedule 4 of the Licensing By-law and display a city-issued orange plate with an annual sticker. People using only shovels or manual snowblowers are exempt.",
+        "q": "Do snow plow companies need a licence in Ottawa?"
       },
       {
-        "q": "How many neighbourhood pages should a small crew have?",
-        "a": "Often one honest city page. Add another only when the area, the buyer, or the crew is actually different. A page per name is how sites fill up with copies."
+        "a": "Only for neighbourhoods where you run real routes. Google's spam policies describe near-identical pages targeted at different cities or regions as doorway abuse. A smaller set of specific, useful neighbourhood pages is safer and brings calls you can serve.",
+        "q": "Should my snow removal company make a page for every Ottawa neighbourhood?"
       },
       {
-        "q": "Can the same paragraph be reused if the facts match?",
-        "a": "If the facts match, you do not need a second URL. Keep one page and list the area. A new URL should earn its place with its own jobs, photos, and limits."
+        "a": "According to the City of Ottawa, residential roads are plowed after 7 cm or more of accumulation, and those routes may take 10 to 16 hours to complete after the last snowflake falls. Major roads and arterials are cleared first. The City says these maintenance timelines are suspended during a declared Significant Weather Event; they are not a private contractor’s promised arrival time.",
+        "q": "How long does Ottawa take to plow residential streets?"
+      },
+      {
+        "a": "Google allows up to 20 service areas, and says the overall area shouldn't be more than about 2 hours of driving time from where the business is based. For snow removal, a much tighter area usually matches real routes better.",
+        "q": "How many service areas can I add to my Google Business Profile?"
+      },
+      {
+        "a": "The streets or sub-areas you serve, realistic arrival windows, your windrow return policy, how you place snow, real photos from that route, your City of Ottawa licence, and FAQs specific to that neighbourhood.",
+        "q": "What should a snow removal neighbourhood page include?"
+      },
+      {
+        "a": "The City of Ottawa publishes a list of licensed snow plow contractors on its consumer awareness page, and licensed plow vehicles must display a city-issued orange plate with an annual sticker.",
+        "q": "Where can I check if an Ottawa snow plow contractor is licensed?"
       }
     ],
     "richContent": {
-      "intro": "A neighbourhood page is useful when you actually clear that part of Ottawa and the page says something a swapped city name would not: the route, the property type, and how far you will deadhead. A page that only changes Kanata to Orleans is not a local page. It is the same page twice, and it does not help a property manager or a homeowner choose you.",
+      "intro": "An Ottawa snow removal company should build neighbourhood pages only where its routes are already dense, and fill each page with real local detail: which streets you serve, realistic arrival windows and how you handle city plow windrows. Thin pages for every suburb risk Google's doorway abuse policy and promise service you can't deliver.\n\nThat is the short answer. The longer one matters because Ottawa is a big, spread-out city. Kanata, Barrhaven, Orleans, Stittsville and the inner urban neighbourhoods are each a long drive apart in a storm, and a company that markets to all of them equally usually serves none of them well. This post explains how to let your route map decide your website structure, and how to write neighbourhood pages that help customers and search engines at the same time.",
       "sections": [
         {
-          "heading": "Start from the route, not the map",
+          "heading": "Why route density is an SEO question",
           "paragraphs": [
-            "List the areas where you already have enough work to drive efficiently. That might be a suburban loop of driveways, a set of commercial lots along one arterial, or a downtown cluster you can walk between. The page follows the route. If you have one customer in a neighbourhood and a long drive between them and the next, you do not have a page. You have a favour.",
-            "Density is your own count. How many sites you can service there in one event, with the crew you really have, is the test. Do not publish a neighbourhood because a keyword tool suggested it."
+            "Most snow removal websites start with a list of every community the owner would happily take money from. Then the pages get built, the calls come in from everywhere, and on the first big storm the crew spends half the night driving between scattered driveways.",
+            "Route density is simply how many customers you have within a short drive of each other. Dense routes mean shorter drive time, faster service and fewer angry calls. Scattered routes mean the opposite.",
+            "Search shapes which calls you get. If your site has a strong page for Orleans and nothing for Kanata, you will mostly get Orleans calls. That is exactly what you want if your trucks live in the east end. In our view, a snow removal website is a dispatch tool as much as a marketing tool: the pages you publish steer demand toward the areas you can actually serve.",
+            "A route plan and a public arrival promise need to match the actual service agreement. Distinguish seasonal commitments from requests the company has not accepted, and do not copy another company’s completion target into your own page. The relevant evidence is the operation and contract being described, not an unrelated provider’s marketing claim."
           ]
         },
         {
-          "heading": "What a useful neighbourhood page contains",
+          "heading": "What Ottawa's rules add to the picture",
           "paragraphs": [
-            "Say the property type you serve there. Barrhaven lots, a Centretown walk-up, and an industrial bay do not need the same paragraph. Mention the constraints that change the work: on-street parking, narrow walks, a hill, a school zone, a site that must be open before a shift. If you do not know those constraints, you are not ready to write the page.",
-            "Say the limit. 'We clear this area when it sits on our existing loop' is a useful sentence. 'We proudly serve every neighbourhood in Ottawa' is not. Include a photo from work you did in that area if you have one and permission to use the place. A photo of a different city with the caption changed is worse than no photo."
+            "Ottawa is one of the few Canadian cities that licenses private snow plow operators, and that matters for both trust and content.",
+            "According to the City of Ottawa, private contractors removing snow from private property must follow Schedule 4 of the city's Licensing By-law (No. 2002-189). The city says licensed contractors must:",
+            "- Hold an active city business licence\n- Display a city-issued plate with an annual sticker on every registered snow plow vehicle\n- Remove snow or ice deposited in contravention of the by-law immediately upon becoming aware of it, or within **4 hours** of a request from the Chief License Inspector\n- Follow the rules for driveway markers, normally allowing **2** driveway markers, one on each side, with the contractor’s logo and/or telephone number; the by-law also permits two additional markers on private property if those additional markers contain no advertising, logo or telephone number",
+            "The city also publishes a list of licensed snow plow contractors on its consumer awareness page and tells residents to look for the orange plate. That gives a licensed company a simple, verifiable trust signal for every neighbourhood page: say you are licensed, show the plate on your trucks in photos, and link to the city's list so people can check."
           ]
         },
         {
-          "heading": "When one city page is enough",
+          "heading": "The city plow schedule shapes customer expectations",
           "paragraphs": [
-            "If your whole operation is one crew and a tight area, one Ottawa page that names the area honestly will do more than fifteen thin ones. Link your service area in the text. Explain sidewalks versus driveways versus lots. Spend the writing on the work, not on neighbourhood names.",
-            "Add a second page only when the second area has different equipment, a different trigger, or a different crew. A residential driveway route and a commercial lot route can earn two pages because the buyer and the work differ. Two subdivisions you treat identically do not."
+            "Ottawa homeowners judge private contractors partly against the city's own timing. According to the City of Ottawa, residential roads and lanes are plowed once **7 cm** or more has accumulated, and those routes may take **10 to 16 hours** to complete after the last snowflake falls. Arterials and major roads come first. The City’s winter-operations FAQ says these maintenance timelines are suspended when a Significant Weather Event is declared; they are not private-contractor arrival commitments.",
+            "That has two practical effects for your neighbourhood pages:",
+            "1. Customers in many neighbourhoods will have their driveway cleared before the city plow comes through. When the plow passes later, it can leave a windrow across the driveway end. Your page should say plainly whether a return visit for the windrow is included.\n2. Your arrival windows should be honest relative to the storm, not just \"fast.\" A page that says \"we aim to clear driveways on this route within a stated number of hours after snowfall stops, depending on accumulation\" is more useful than a promise you can't keep.",
+            "The plowwow.com post on [what to do when the city plow buries your driveway](https://plowwow.com/blog/city-plow-buried-driveway-what-to-do) covers the homeowner side of the windrow problem, and is worth linking from your own windrow section."
           ]
         },
         {
-          "heading": "Do not swap the name and call it local",
+          "heading": "Google's rules for location pages",
           "paragraphs": [
-            "Read the draft out loud with a different neighbourhood in the first sentence. If nothing else becomes false, do not publish it. The useful differences are boring and specific: where you stage, how long the drive is from your last site, whether you can do the walks, whether you are already there on storm mornings.",
-            "Menus of neighbourhoods in the footer, repeated on every page, do not create a local page either. If you service those areas, a single service-area list on the city page is the honest version. Publishing a URL for each name is a promise that each URL has its own facts."
+            "The risk with neighbourhood pages is that they slide into what Google calls doorway abuse. According to Google Search Central's spam policies, doorway abuse is when sites or pages are created to rank for specific, similar search queries and lead users to intermediate pages that are less useful than the final destination. Google's examples include having multiple pages targeted at specific regions or cities that funnel users to one page, and substantially similar pages that are closer to search results than a clearly defined, browseable hierarchy.",
+            "So the test is not \"do I have many location pages?\" It is \"does each page say something real and specific about serving that area?\"",
+            "Google Business Profile has its own limits that point the same way. According to Google's Business Profile help, a service-area business can set up to **20** service areas, and the overall area shouldn't extend more than about **2 hours** of driving time from where the business is based. Google also says a service-area business is allowed only one profile for the area it serves. For a snow company, two hours of driving in a storm is far beyond any realistic route, so in our opinion your service areas should be much tighter than Google's maximum."
           ]
         },
         {
-          "heading": "Keep the set small enough to maintain",
+          "heading": "A framework: let the route map pick the pages",
           "paragraphs": [
-            "Every page you publish has to be updated when you drop a route. A neighbourhood you no longer serve, left online because it once ranked for something, is a page that solicits the wrong call. Delete it or fold it back into the city page with a clear note about where you do work.",
-            "None of this is a ranking promise. A dense, true page gives a customer in that area a reason to trust the call. A thin page gives them a reason to wonder what else on the site was copied. Write the one you can keep true in January."
+            "Here is a simple way to decide which neighbourhood pages to build. It works whether you have one truck or ten.",
+            "| Route density in the area | Recommended page | What the page should include |\n|---|---|---|\n| Dense: an existing route with many customers close together | Full neighbourhood page | Streets or sub-areas served, arrival window, windrow policy, photos from that route, local FAQs |\n| Growing: a few customers, route being built | Short section on a regional page | Honest note that the route is filling, waitlist or seasonal sign-up |\n| Occasional: one-off jobs, far from routes | No page | Mention on the main service page as \"by request when trucks are nearby\" |\n| Not served | No page | Nothing. Don't target areas you won't visit |",
+            "For a typical Ottawa operator, that might mean full pages for two or three neighbourhoods where trucks already run, one regional page for the surrounding area, and nothing for the far side of the city. It may feel like leaving searches on the table. In our view, it is the honest structure, and it keeps the calls you get closer to the calls you can handle."
+          ]
+        },
+        {
+          "heading": "What goes on a good Ottawa neighbourhood page",
+          "paragraphs": [
+            "A neighbourhood page earns its place when a resident of that area learns something they couldn't get from your homepage. Here is what we recommend including:",
+            "**Where exactly you serve.** Name the sub-areas or main streets the route covers. \"Barrhaven\" is broad. \"Barrhaven east of Woodroffe\" or a list of the streets on the route is useful.",
+            "**When you arrive.** Describe the trigger depth for a visit and a realistic window after the snow stops, as your contract actually states it. Don't publish numbers you can't hit.",
+            "**The windrow policy.** Say whether a return trip is included after the city plow passes.",
+            "**Where you put the snow.** Ottawa's licensing rules restrict dumping snow on public property, accessible parking spaces, and private property other than clients' or authorized disposal sites, according to the City of Ottawa. Explaining your stacking approach is a trust signal.",
+            "**Real photos from that route.** Crew photos from the actual neighbourhood are far more convincing than stock images.",
+            "**Licence information.** Mention your city-issued snow plow contractor licence and link to the city's list.",
+            "**Local FAQs.** Questions people in that area actually ask, such as narrow driveways in older inner neighbourhoods or long driveways in rural parts of the city."
+          ]
+        },
+        {
+          "heading": "Neighbourhood page checklist",
+          "paragraphs": [
+            "Before publishing any neighbourhood page, run through this:",
+            "- [ ] We have an active route in this area this season\n- [ ] The page names specific sub-areas or streets we serve\n- [ ] Arrival windows match what our contracts say\n- [ ] Windrow return policy is stated\n- [ ] Snow placement approach is explained in plain language\n- [ ] At least two real photos from this route\n- [ ] City of Ottawa licence mentioned, with a link to the city's contractor list\n- [ ] At least three FAQs specific to this neighbourhood\n- [ ] Page is linked from a regional or main service page, not orphaned\n- [ ] The text is not a copy of another neighbourhood page with the name swapped\n- [ ] The area is inside our Google Business Profile service areas"
+          ]
+        },
+        {
+          "heading": "How to keep pages honest through the season",
+          "paragraphs": [
+            "A neighbourhood page is not a set-and-forget asset. Routes fill up, trucks break down, and some areas turn out to be harder to serve than expected.",
+            "**Update when a route is full.** If a neighbourhood route is at capacity, change the call to action to a waitlist. That is better than taking customers you will serve late.",
+            "**Add storm notes after big events.** A short dated note (for example, \"Overnight storm Tuesday: route completed by mid-morning\") gives the page fresh, first-hand content. Only post what actually happened.",
+            "**Prune pages for areas you stop serving.** If a route is dropped for next season, update or remove the page so customers don't call for service you no longer offer.",
+            "Our sister site snowremovalmarketing.com has a separate guide to [route planning for snow removal companies in Ottawa](https://snowremovalmarketing.com/blog/route-planning-for-snow-removal-companies-in-ottawa) that covers the operations side in more depth."
+          ]
+        },
+        {
+          "heading": "Common mistakes on Ottawa snow removal sites",
+          "paragraphs": [
+            "These are opinions based on reviewing many trade websites, not survey data.",
+            "- **Every ward gets a page.** Dozens of near-identical pages for every Ottawa community is the pattern Google's doorway abuse policy describes.\n- **Service areas set to the maximum.** Twenty service areas stretching across the whole region signal reach you don't have.\n- **No windrow answer.** It is one of the most common questions Ottawa homeowners have, and most pages ignore it.\n- **No licence mention.** The city tells residents to check for a licence, so leaving it off wastes an easy trust signal.\n- **Promises of speed with no detail.** \"Fast, reliable service\" says nothing. A specific window and a windrow policy say a lot."
+          ]
+        },
+        {
+          "heading": "Key Data Points",
+          "paragraphs": [
+            "- **Schedule 4** of Ottawa's Licensing By-law (No. 2002-189) governs private snow plow contractors (Ottawa Licensing By-law).\n- The by-law requires removal of improperly deposited snow or ice immediately on awareness, or within **4 hours** of a Chief License Inspector request (Ottawa Licensing By-law).\n- **2** ordinary driveway markers, with an exception allowing two additional unbranded markers on private property; check the current placement and marking requirements (Ottawa Licensing By-law).\n- **7 cm**: accumulation that triggers city plowing of residential roads, which may take **10 to 16 hours** after the last snowflake (ottawa.ca winter operations).\n- **20** service areas maximum on a Google Business Profile, with an overall area of about **2 hours** of driving time (Google Business Profile Help).\n- A private contractor’s completion target must come from its own current service scope and records, not an assumed municipal or third-party commitment.\n- Data on average private snow contractor route sizes in Ottawa is **not publicly available**."
+          ]
+        },
+        {
+          "heading": "The bottom line",
+          "paragraphs": [
+            "Ottawa rewards snow companies that stay close to home. Build pages where your trucks already are, make each one specific enough that a neighbour would learn something, and let the pages change as your routes change. Google's own policies point the same direction: fewer, better, real pages beat a page for every postal code."
+          ]
+        },
+        {
+          "heading": "Worked example: a route-fit enquiry instead of an automatic booking",
+          "paragraphs": [
+            "Imagine a fictional Ottawa contractor reviewing two neighbourhood pages before the next season. One area already has an active route; the second is merely an area the owner would consider if enough suitable work existed. This is not an IAM customer example or a measured route-capacity study. The first page can describe its actual service scope and enquiry process. The second should not advertise the same confirmed availability simply because a template makes it easy to change the neighbourhood name.",
+            "A route-fit form can ask for the address, the surfaces requested and any access constraints the customer knows. Explain that receipt of those details is an enquiry, not an accepted seasonal contract. The dispatcher then considers the actual operation before a proposal is sent. Avoid publishing other customers’ addresses or the order of stops to prove route density. A truthful service boundary and a permission-cleared example can communicate the relevant point without exposing a private route.",
+            "Use a specific unanswered question to improve the page. Suppose several enquirers ask whether a return visit after the municipal plow is included. The response is to explain the actual windrow scope and how a return request is handled. It is not to add a faster completion promise without operational support. Keep the published answer consistent with the proposed agreement, including any limits or additional authorization required. Do not imply that a municipal road-clearing target determines a private contractor’s arrival time.",
+            "Finally, review enquiries against accepted work using appropriate privacy controls. A form submission, a qualified site discussion and an accepted seasonal agreement are separate events. Record why an unsuitable enquiry was declined at the level needed to improve the service message. If a page repeatedly attracts requests outside the intended scope, correct that scope before creating another location page. This tests whether the content helps the actual buyer; it does not establish a ranking improvement or a guaranteed route-completion time."
           ]
         }
       ],
-      "sources": []
-    }
+      "sources": [
+        {
+          "href": "https://ottawa.ca/en/city-hall/city-news/newsroom/snow-be-know-about-contracted-snow-removal",
+          "label": "City of Ottawa: Before the snow, be in the know about contracted snow removal"
+        },
+        {
+          "href": "https://engage.ottawa.ca/snow-plow-contractor-licensing-review",
+          "label": "City of Ottawa Engage: Snow Plow Contractor Licensing Review"
+        },
+        {
+          "href": "https://documents.ottawa.ca/sites/default/files/lbr_guide4_en.pdf",
+          "label": "City of Ottawa: Licensing By-law Schedule 4, Snow Plow Contractors"
+        },
+        {
+          "href": "https://ottawa.ca/en/parking-roads-and-travel/roads-sidewalks-and-pathways/snow-plowing-and-clearing",
+          "label": "City of Ottawa: Snow plowing and clearing"
+        },
+        {
+          "href": "https://developers.google.com/search/docs/essentials/spam-policies",
+          "label": "Google Search Central: Spam policies for Google web search"
+        },
+        {
+          "href": "https://support.google.com/business/answer/9157481",
+          "label": "Google Business Profile Help: Manage your service areas"
+        },
+        {
+          "href": "https://support.google.com/business/answer/3038177",
+          "label": "Google Business Profile Help: Guidelines for representing your business on Google"
+        },
+        {
+          "href": "https://plowwow.com/blog/city-plow-buried-driveway-what-to-do",
+          "label": "plowwow.com: What to do when the city plow buries your driveway"
+        },
+        {
+          "href": "https://ottawa.ca/en/living-ottawa/laws-licences-and-permits/laws/laws-z/licensing-law-no-2002-189/businesses-regulated-licensing-law-no-2002-189",
+          "label": "City of Ottawa: current consolidated licensed-business requirements, snow-plow marker exception"
+        },
+        {
+          "href": "https://ottawa.ca/en/business/permits-and-licences/business-licences/snow-plow-contractor-and-vehicle-licences",
+          "label": "City of Ottawa: current snow-plow contractor and vehicle licensing"
+        },
+        {
+          "href": "https://engage.ottawa.ca/name-the-plow/widgets/186558/faqs",
+          "label": "City of Ottawa winter operations FAQ: thresholds, route timelines and Significant Weather Event exception"
+        },
+        {
+          "href": "https://ottawa.ca/en/business/business-resources/laws-businesses/licensing-law-no-2002-189/businesses-regulated-licensing-law-no-2002-189",
+          "label": "City of Ottawa current consolidated by-law: snow removal on awareness and four-hour request obligation"
+        }
+      ]
+    },
+    "updatedAt": "2026-11-29T20:25:29.102Z",
+    "imageCaption": "AI-assisted editorial illustration from the owner-supplied scheduled batch, branded for Industry Army Marketing. It does not document a customer project or a verified location."
   },
   {
     "brand": "Industry Army Marketing",

@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "type": "owner-directed-five-article-import",
+  "clientDate": "2026-11-29",
+  "preparedAt": "2026-11-29T20:25:29.102Z",
+  "sourceRepositoryHead": "bae084467288121860563cbd9a5b9c18eeccc159",
+  "scope": "Exactly five assigned canonical Claude batch entries; three existing original November25 dates preserved, two November29 entries inserted. Existing Supabase reader and sole publisher, paused legacy workflows, finite campaign lease/state and cadence unchanged. No duplicate publisher, database mutation or new service.",
+  "wordMethod": "Substantive Markdown body with heading lines and link URLs excluded; table/list content retained, formatting-only tokens excluded. FAQ/source credits counted separately.",
+  "media": "Owner-directed prepared illustrations retained as references and branded using built-in image_gen. Exact original URLs/hashes and generated sibling outputs retained; no actual customer-work/location claim. Output1536x1024; no1600x900 photographic compliance claim. This bounded prepared-batch import does not alter general automated publisher media policy.",
+  "validation": {
+    "localBuild": "passed",
+    "staticFiveArticleChecks": [
+      {
+        "slug": "iam-roofing-marketing-in-canada-explaining-material-costs-honestly",
+        "checks": {
+          "title": true,
+          "h1": true,
+          "canonical": true,
+          "image": true,
+          "schemaPublished": true,
+          "faq": true,
+          "sitemap": true,
+          "rss": true,
+          "journal": true,
+          "hero": true,
+          "intro": true
+        },
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-11-29T20:25:29.102Z"
+      },
+      {
+        "slug": "local-seo-for-strata-service-companies",
+        "checks": {
+          "title": true,
+          "h1": true,
+          "canonical": true,
+          "image": true,
+          "schemaPublished": true,
+          "faq": true,
+          "sitemap": true,
+          "rss": true,
+          "journal": true,
+          "hero": true,
+          "intro": true
+        },
+        "datePublished": "2026-11-29",
+        "dateModified": "2026-11-29"
+      },
+      {
+        "slug": "heavy-equipment-safety-content-how-mining-and-construction-suppliers-build-trust-online",
+        "checks": {
+          "title": true,
+          "h1": true,
+          "canonical": true,
+          "image": true,
+          "schemaPublished": true,
+          "faq": true,
+          "sitemap": true,
+          "rss": true,
+          "journal": true,
+          "hero": true,
+          "intro": true
+        },
+        "datePublished": "2026-11-29",
+        "dateModified": "2026-11-29"
+      },
+      {
+        "slug": "iam-snow-removal-seo-in-ottawa-neighbourhood-pages-and-route-density",
+        "checks": {
+          "title": true,
+          "h1": true,
+          "canonical": true,
+          "image": true,
+          "schemaPublished": true,
+          "faq": true,
+          "sitemap": true,
+          "rss": true,
+          "journal": true,
+          "hero": true,
+          "intro": true
+        },
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-11-29T20:25:29.102Z"
+      },
+      {
+        "slug": "iam-realtor-marketing-in-montreal-video-walkthrough-standards",
+        "checks": {
+          "title": true,
+          "h1": true,
+          "canonical": true,
+          "image": true,
+          "schemaPublished": true,
+          "faq": true,
+          "sitemap": true,
+          "rss": true,
+          "journal": true,
+          "hero": true,
+          "intro": true
+        },
+        "datePublished": "2026-11-25",
+        "dateModified": "2026-11-29T20:25:29.102Z"
+      }
+    ],
+    "production": "pending actual deployment and browser checks",
+    "existingWarnings": [
+      "Existing client chunk >500kB",
+      "Existing React list-key warning"
+    ]
+  },
+  "originalRecordCount": 98,
+  "untouchedRecordCount": 95,
+  "finalSourceRecordCount": 100,
+  "articles": [
+    {
+      "slug": "iam-roofing-marketing-in-canada-explaining-material-costs-honestly",
+      "bodyWords": 2161,
+      "faqs": 6,
+      "publishedAt": "2026-11-25T16:13:00-08:00",
+      "updatedAt": "2026-11-29T20:25:29.102Z",
+      "kind": "existing-article-update",
+      "sourceImage": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/iam-roofing-marketing-in-canada-explaining-material-costs-honestly.png",
+      "finalImage": "/journal/2026-11-29/iam-roofing-marketing-in-canada-explaining-material-costs-honestly.png",
+      "bodySHA256": "672838b827d7b449abcc87decaac544dcba4bd91cc609b619fc6d893c271f28d"
+    },
+    {
+      "slug": "local-seo-for-strata-service-companies",
+      "bodyWords": 2140,
+      "faqs": 6,
+      "publishedAt": "2026-11-29T14:00:00+00:00",
+      "updatedAt": null,
+      "kind": "new-article",
+      "sourceImage": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/local-seo-for-strata-service-companies.png",
+      "finalImage": "/journal/2026-11-29/local-seo-for-strata-service-companies.png",
+      "bodySHA256": "dc5cead2c30d9f17ab4187225f905c563a5eacc28e41547868e00f00530f9971"
+    },
+    {
+      "slug": "heavy-equipment-safety-content-how-mining-and-construction-suppliers-build-trust-online",
+      "bodyWords": 2186,
+      "faqs": 6,
+      "publishedAt": "2026-11-29T14:00:00+00:00",
+      "updatedAt": null,
+      "kind": "new-article",
+      "sourceImage": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/heavy-equipment-safety-content-how-mining-and-construction-suppliers-build-trust-online.png",
+      "finalImage": "/journal/2026-11-29/heavy-equipment-safety-content-how-mining-and-construction-suppliers-build-trust-online.png",
+      "bodySHA256": "04d5ecc54434970788779f2a70c459b2ced800601c12b52b4c2cd4b942e0cb02"
+    },
+    {
+      "slug": "iam-snow-removal-seo-in-ottawa-neighbourhood-pages-and-route-density",
+      "bodyWords": 2221,
+      "faqs": 6,
+      "publishedAt": "2026-11-25T16:10:00-08:00",
+      "updatedAt": "2026-11-29T20:25:29.102Z",
+      "kind": "existing-article-update",
+      "sourceImage": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/iam-snow-removal-seo-in-ottawa-neighbourhood-pages-and-route-density.png",
+      "finalImage": "/journal/2026-11-29/iam-snow-removal-seo-in-ottawa-neighbourhood-pages-and-route-density.png",
+      "bodySHA256": "e4954b93202f321c28967070d66c4db91e7bd436851073b8be76e56e299a58c6"
+    },
+    {
+      "slug": "iam-realtor-marketing-in-montreal-video-walkthrough-standards",
+      "bodyWords": 2218,
+      "faqs": 6,
+      "publishedAt": "2026-11-25T16:14:00-08:00",
+      "updatedAt": "2026-11-29T20:25:29.102Z",
+      "kind": "existing-article-update",
+      "sourceImage": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/industryarmymarketing.com/iam-realtor-marketing-in-montreal-video-walkthrough-standards.png",
+      "finalImage": "/journal/2026-11-29/iam-realtor-marketing-in-montreal-video-walkthrough-standards.png",
+      "bodySHA256": "9cc2aa5d4022402922e95d5db9322a343e175a85906e131f07a56aa598256a05"
+    }
+  ],
+  "rules": {
+    "docs/IAM-SOT.md": "327c746c010100ad3fea5e2a6200aab04890d0579cc98ffddbf4df12fe95002e",
+    "operations/iam/policy.json": "6193ee71499a485a825888ba95ec940ae7576fa44a9d2b4f3dc8670ea1c66044",
+    "operations/iam/build-contract.json": "82390b2923839a7126647c778b34fabb26035ae939d21c8ae5f888072d97a0b1",
+    "operations/iam/state.json": "4d4c689ab2c80d2973ea84c87b23f0f92b9558f0bf2af7043ffe98e9499929dd"
+  }
+}

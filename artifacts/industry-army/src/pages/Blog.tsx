@@ -345,7 +345,7 @@ const Blog = () => {
                     loading="lazy"
                     width={1280}
                     height={720}
-                    className="w-full aspect-video object-cover"
+                    className={p.image.startsWith("/journal/2026-11-29/") ? "w-full aspect-video object-contain bg-black" : "w-full aspect-video object-cover"}
                   />
                   <JournalMediaBrand />
                 </Link>
