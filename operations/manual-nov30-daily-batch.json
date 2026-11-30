@@ -1,0 +1,183 @@
+{
+  "status": "reviewed-source-ready-production-QA-pending",
+  "authorization": "Owner direct: get them all live lets keep going",
+  "mode": "Manual review and release of exact prepared Nov30 batch; no campaign worker, scheduler or state changes",
+  "reviewedAt": "2026-11-30T20:14:18.589469+00:00",
+  "articles": [
+    {
+      "slug": "iam-roofing-reputation-in-toronto-responding-to-reviews",
+      "canonical": "https://www.industryarmymarketing.com/blog/iam-roofing-reputation-in-toronto-responding-to-reviews",
+      "bodyWords": 2127,
+      "wordCountMethod": "Substantive paragraphs only; headings, FAQ, lists, tables, credits excluded",
+      "publishedAt": "2026-11-25T16:11:00-08:00",
+      "updatedAt": "2026-11-30T20:14:18.589469+00:00",
+      "existingDatePreserved": true,
+      "image": {
+        "slug": "iam-roofing-reputation-in-toronto-responding-to-reviews",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Applying_New_Shingles_6367_(7090746841).jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Applying_New_Shingles_6367_%287090746841%29.jpg",
+        "originalDimensions": [
+          3456,
+          2304
+        ],
+        "downloadedDimensions": [
+          3456,
+          2304
+        ],
+        "derivativeDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "678b3fe003ed4b427d89dfd008d08f455727ca777d3342efc50b088a8a2e7310",
+        "author": "Robert Taylor from Stirling, ON, Canada",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "transform": "Cropped/downsampled1600x900, small ownIAMJournal badge; no generative changes",
+        "derivativeLicense": "CC BY 2.0",
+        "file": "/private/tmp/daily-nov30-completion/iam-media/iam-roofing-reputation-in-toronto-responding-to-reviews.jpg"
+      },
+      "bodySHA256": "5dc60259ba0fd65083d0a855d4ef64cc0946c6c38894981deb74c8d8d9822635"
+    },
+    {
+      "slug": "iam-snow-removal-marketing-in-the-bc-interior-customer-message-templates",
+      "canonical": "https://www.industryarmymarketing.com/blog/iam-snow-removal-marketing-in-the-bc-interior-customer-message-templates",
+      "bodyWords": 2155,
+      "wordCountMethod": "Substantive paragraphs only; headings, FAQ, lists, tables, credits excluded",
+      "publishedAt": "2026-11-25T16:15:00-08:00",
+      "updatedAt": "2026-11-30T20:14:18.589469+00:00",
+      "existingDatePreserved": true,
+      "image": {
+        "slug": "iam-snow-removal-marketing-in-the-bc-interior-customer-message-templates",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Snowplow_hastings_street.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Snowplow_hastings_street.jpg",
+        "originalDimensions": [
+          3840,
+          2160
+        ],
+        "downloadedDimensions": [
+          1920,
+          1080
+        ],
+        "derivativeDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "34ed180aaf3a346148b3c1a12789f7905730e29cfb4d3148c99526fc03ff3170",
+        "author": "Emma0mb",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "transform": "Cropped/downsampled1600x900, small ownIAMJournal badge; no generative changes",
+        "derivativeLicense": "CC BY 4.0",
+        "file": "/private/tmp/daily-nov30-completion/iam-media/iam-snow-removal-marketing-in-the-bc-interior-customer-message-templates.jpg"
+      },
+      "bodySHA256": "3b5b7f318d2897a7295a123950b5e8c95e5a3afb6bf4f422b5ba787b9468b1ae"
+    },
+    {
+      "slug": "iam-videographer-marketing-portfolios-for-weddings-and-business",
+      "canonical": "https://www.industryarmymarketing.com/blog/iam-videographer-marketing-portfolios-for-weddings-and-business",
+      "bodyWords": 2128,
+      "wordCountMethod": "Substantive paragraphs only; headings, FAQ, lists, tables, credits excluded",
+      "publishedAt": "2026-11-25T16:16:00-08:00",
+      "updatedAt": "2026-11-30T20:14:18.589469+00:00",
+      "existingDatePreserved": true,
+      "image": {
+        "slug": "iam-videographer-marketing-portfolios-for-weddings-and-business",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Camera_Operator_At_Construction_Site.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Camera_Operator_At_Construction_Site.jpg",
+        "originalDimensions": [
+          3072,
+          2048
+        ],
+        "downloadedDimensions": [
+          3072,
+          2048
+        ],
+        "derivativeDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "a0c62ec527153f4ffc5d9b6e15990cfd36912a3366bb78bb1eb9bb1824f197e4",
+        "author": "Panelxf",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "transform": "Cropped/downsampled1600x900, small ownIAMJournal badge; no generative changes",
+        "derivativeLicense": "CC0",
+        "file": "/private/tmp/daily-nov30-completion/iam-media/iam-videographer-marketing-portfolios-for-weddings-and-business.jpg"
+      },
+      "bodySHA256": "24ca3c10a5469fc3d17bb16869e58908c5f363dfe65190b85fa353ba7f2066cc"
+    },
+    {
+      "slug": "marketing-a-drywall-company-in-calgary",
+      "canonical": "https://www.industryarmymarketing.com/blog/marketing-a-drywall-company-in-calgary",
+      "bodyWords": 2183,
+      "wordCountMethod": "Substantive paragraphs only; headings, FAQ, lists, tables, credits excluded",
+      "publishedAt": "2026-11-30T20:14:18.589469+00:00",
+      "updatedAt": "2026-11-30T20:14:18.589469+00:00",
+      "existingDatePreserved": false,
+      "image": {
+        "slug": "marketing-a-drywall-company-in-calgary",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Drywall_and_tools.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Drywall_and_tools.jpg",
+        "originalDimensions": [
+          2951,
+          2138
+        ],
+        "downloadedDimensions": [
+          2951,
+          2138
+        ],
+        "derivativeDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "0b5a43d50066e6db3c9780e88f8cce67652f0b46b4960d73c922db23e31f5896",
+        "author": "Timothyjosephwood",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "transform": "Cropped/downsampled1600x900, small ownIAMJournal badge; no generative changes",
+        "derivativeLicense": "CC BY-SA 4.0",
+        "file": "/private/tmp/daily-nov30-completion/iam-media/marketing-a-drywall-company-in-calgary.jpg"
+      },
+      "bodySHA256": "a759ea1065e4bd237f11578682afcd99c4019f2a83703a7dfa9d3d4d204ef9bd"
+    },
+    {
+      "slug": "seo-for-commercial-snow-contractors-property-manager-searches",
+      "canonical": "https://www.industryarmymarketing.com/blog/seo-for-commercial-snow-contractors-property-manager-searches",
+      "bodyWords": 2170,
+      "wordCountMethod": "Substantive paragraphs only; headings, FAQ, lists, tables, credits excluded",
+      "publishedAt": "2026-11-30T20:14:18.589469+00:00",
+      "updatedAt": "2026-11-30T20:14:18.589469+00:00",
+      "existingDatePreserved": false,
+      "image": {
+        "slug": "seo-for-commercial-snow-contractors-property-manager-searches",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:NPS_snow_plow_clearing_parking_lot_at_Newfound_Gap,_December_10,_2018--Andrea_Walton_(46355204131).jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/NPS_snow_plow_clearing_parking_lot_at_Newfound_Gap%2C_December_10%2C_2018--Andrea_Walton_%2846355204131%29.jpg",
+        "originalDimensions": [
+          4032,
+          3024
+        ],
+        "downloadedDimensions": [
+          4032,
+          3024
+        ],
+        "derivativeDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "5d89db071a9adc11a53908e8611b19fc42fa05019ae616235c995ff005b0d00f",
+        "author": "Great Smoky Mountains National Park from Gatlinburg, TN",
+        "license": "Public domain",
+        "licenseUrl": null,
+        "transform": "Cropped/downsampled1600x900, small ownIAMJournal badge; no generative changes",
+        "derivativeLicense": "Public domain",
+        "file": "/private/tmp/daily-nov30-completion/iam-media/seo-for-commercial-snow-contractors-property-manager-searches.jpg"
+      },
+      "bodySHA256": "e64b2f7162334d7e12bf524089114d5c49efc5eed1e7ff07e78b388ecd2c841d"
+    }
+  ],
+  "preservedOtherArticles": 99,
+  "untested": [
+    "Production release and desktop/phone QA pending",
+    "Unattended worker evidence not established"
+  ]
+}
