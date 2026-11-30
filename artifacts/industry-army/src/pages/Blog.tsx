@@ -28,7 +28,8 @@ const Blog = () => {
   const networkPosts = useNetworkPosts();
   // Uniform grid: no featured card, no pinned override — every post appears
   // in the same left-to-right chronological roll (newest first).
-  const rest = [...mergePosts(buildJournalPosts, networkPosts), ...overlayPosts.filter(p => p.category !== "Build Journal")];
+  const rest = [...mergePosts(buildJournalPosts, networkPosts), ...overlayPosts.filter(p => p.category !== "Build Journal")]
+    .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.slug.localeCompare(b.slug));
   // Persist search state in URL so filtered views are shareable and
   // survive page reloads. Empty/default values are stripped so the URL
   // stays clean ("/blog" instead of "/blog?q=&city=all&category=all").
