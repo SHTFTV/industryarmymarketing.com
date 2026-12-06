@@ -38,14 +38,24 @@
             "A studio can start with one release and make both directions of discovery work. On the studio page, link the track and credit the act so a listener can follow the music. On the artist profile, credit the room and the people who recorded it so another band can find the studio. Someone arriving through a city search can start on the [local music scenes page](https://studio.rocks/scenes), hear a project from the region, then follow whichever connection interests them.",
             "People rarely use the same words to look for a room or an act. A band that knows its budget might search for a local recording studio. A singer making a first demo might ask where to record vocals. A promoter filling an early slot might look for an acoustic country duo that can travel to the venue. A useful music directory gives those readers the details that settle their question: location, musical style, recording credits, performance format and a public contact.",
             "On a profile, be precise about what those words mean for you. A studio in the Fraser Valley that records live drums can say which town it serves and what setup bands should ask about. A solo hip-hop artist who performs with a DJ can name the home city, link a live clip and explain who joins them on stage. Those details help readers decide whether to listen, enquire or look elsewhere. They also give search engines and answer tools clear facts to interpret. Search rankings, AI mentions and bookings depend on factors beyond a directory listing."
-          ]
+          ],
+          "image": {
+            "src": "https://studio.rocks/banners/06-city-scene-hubs.jpg",
+            "alt": "Explore local music scenes on Studio.Rocks — waterfront skyline and mountains",
+            "href": "https://studio.rocks/scenes"
+          }
         },
         {
           "heading": "Recording studios: get found for the sessions you offer",
           "paragraphs": [
             "A studio looking for more recording enquiries can start with three questions. Where is the room? What can an artist do there? Where can someone hear a session made there? “Recording studio” tells a reader the type of business. “Live band tracking,” “vocal recording,” “mixing” and “mastering” describe different jobs. Use the terms that fit your actual work, and distinguish services available in the room from services you deliver remotely.",
             "Consider the decision a four-piece band has to make before it books. Can the players track together? Does the studio have space for their drum kit? Should they bring an amplifier? Does the engineer have a release they can hear before they enquire? A studio profile can answer some of those questions and lead the band to a booking contact for the rest. One well-credited session is a stronger introduction than a long equipment inventory that leaves the band guessing about how the room is used. [Explore the recording studio directory](https://studio.rocks/studios)."
-          ]
+          ],
+          "image": {
+            "src": "https://studio.rocks/banners/02-studios-rooms.jpg",
+            "alt": "Browse studios and rooms — a drum kit and microphones in a blue-lit recording room",
+            "href": "https://studio.rocks/studios"
+          }
         },
         {
           "heading": "Country, folk and rock: reach listeners and bookers",
@@ -63,7 +73,12 @@
             "A producer submitting a beat tape can link one track and say which parts they composed, programmed or played. An independent rapper can identify the featured verse and point readers towards the right artist contact. An R&B singer who records vocals at home and finishes mixes with an engineer can credit both sides of that process. The music hub can introduce these kinds of projects even when their contributors never occupied the same recording room. The [artist listing route](https://studio.rocks/list-your-band) welcomes solo and home-recorded projects as well as bands.",
             "Studio.Rocks also gives independent pop singers, electronic producers, instrumentalists, worship musicians and other solo projects a way to introduce their work. Choose terms that explain the music to a new listener. A jazz ensemble might identify its instrumentation. An electronic artist might explain whether a performance uses a DJ setup, live synthesis or both. A pop vocalist may want to be found for session singing as well as original releases. Each detail gives someone a reason to open the profile and listen.",
             "Genre can be the beginning of a search without being the whole description. If you make dance music with live percussion, lead with the style an audience would recognise, then describe what happens on stage. If your trio plays both original jazz and private events, explain which kind of enquiry your public contact handles. Use the [genre directory](https://studio.rocks/genres) to explore what is already published. Artists in other styles can use the submission route to put their own work forward."
-          ]
+          ],
+          "image": {
+            "src": "https://studio.rocks/banners/03-roster-behind-the-craft.jpg",
+            "alt": "Explore the artist roster — musicians recording beyond the control-room glass",
+            "href": "https://studio.rocks/#artists"
+          }
         },
         {
           "heading": "Festival talent recruitment: from a local studio to a live stage",
@@ -73,7 +88,12 @@
             "Suppose a festival in Langley needs a 30-minute acoustic opener. A programmer can start with the [Langley music scene](https://studio.rocks/scenes/langley), follow a recording to the act, then use the [festival scout listings](https://studio.rocks/scout) to check published booking details. A studio that knows the act can nominate it with a live clip, region, set length and stage requirements. The organiser still confirms the lineup, availability and terms directly with the act.",
             "Promoters can use the [scout listings](https://studio.rocks/scout) to start listening or [submit a showcase brief](https://studio.rocks/join#buyer-intake) when there is an actual slot to fill. A useful brief gives the venue, date, genre, set length, available space and production requirements. If several genres could fit, describe the audience and the running order. A quiet opening set in a seated room and a late set on an outdoor stage are different invitations, even when both are open to independent bands.",
             "[Living Well Festivals’ 2025 event archive](https://livingwellfestivals.com/events/2025/) shows how these links can work after a gathering. The event lists its participants, and a participant’s profile links back to the appearance. A music festival can use that same approach: link a confirmed act from the published bill, then let the act link back to the dated festival page. Before the booking, a scout profile helps someone make a decision. After the show, an event credit helps the next organiser discover the act."
-          ]
+          ],
+          "image": {
+            "src": "https://studio.rocks/banners/04-festival-scout.jpg",
+            "alt": "Scout festival talent — a crowd in front of a concert stage at sunset",
+            "href": "https://studio.rocks/scout"
+          }
         },
         {
           "heading": "Build a music profile that answers real searches",
@@ -82,7 +102,12 @@
             "Before submitting, open every listening link while signed out. Check that it plays the intended version and that collaborators are credited as they prefer. Give the reader one clear next action: listen to a release, enquire about a room, book the act or visit the official artist page. If a lineup or booking contact changes, the people handling enquiries should know which public details need updating. That attention to accuracy is useful whether someone arrives through a search engine, an AI answer, a festival email or a link shared by another musician.",
             "Can you submit music made at home? Yes. Describe the setup you used and identify anyone who helped turn the recording into a finished release. If you tracked vocals at home and mixed them elsewhere, credit both parts of the process. A listener following the vocal and an artist looking for a mixer will each have a different detail to follow.",
             "What if your music crosses genres? Choose the style a first-time listener would recognise, then name the second style where it explains something audible. A country act with an alternative rock live set might link the studio single and a concert clip. Let listeners hear the difference and let a booker see which format is available."
-          ]
+          ],
+          "image": {
+            "src": "https://studio.rocks/banners/05-live-sessions-vault.jpg",
+            "alt": "Explore live sessions — a vocalist at a microphone in front of a camera",
+            "href": "https://studio.rocks/sessions"
+          }
         },
         {
           "heading": "Get a Spotlight",
@@ -91,7 +116,12 @@
             "[Get a Spotlight for your band or solo project](https://studio.rocks/list-your-band). The artist listing is advertised at $10 per year. Prepare a public track or performance video, your artist name, genre, city, artist website or profile, and the contact you want published. Describe where and how you recorded the release. The listing page directs applicants to the TALC submission form and asks them to use “Studio.rocks band listing” as the title. Submissions receive editorial review.",
             "[Get a Spotlight for your recording studio](https://studio.rocks/join#studio-intake). Studio listings are also advertised at $10 per year. Provide the studio website, booking contact, released work, accurate project credits and permission to feature the material. Studios can also nominate an artist for scout consideration. For a nomination, include an artist contact, electronic press kit, live video, region, set length and stage requirements. Editorial reviews the submission before deciding how to feature it.",
             "Bringing a stage rather than a release? [Share a festival or venue opening](https://studio.rocks/join#buyer-intake) with the date, location and kind of set you need. A local studio can then point a suitable act towards a concrete opportunity, and the act can decide whether to put its name forward."
-          ]
+          ],
+          "image": {
+            "src": "https://studio.rocks/banners/07-join-the-network.jpg",
+            "alt": "Join Studio.Rocks — two people meeting across a mixing console",
+            "href": "https://studio.rocks/join"
+          }
         }
       ],
       "sources": [
