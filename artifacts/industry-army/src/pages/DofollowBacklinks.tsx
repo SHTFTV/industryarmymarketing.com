@@ -17,7 +17,7 @@ import { useMemo, useState } from "react";
 import { toast } from "@/hooks/use-toast";
 import { dofollowDomains } from "@/data/dofollowDomains";
 
-type SortMode = "newest" | "oldest" | "az" | "za";
+type SortMode = "az" | "za";
 type HostFilter = "all" | "Netlify" | "WordPress";
 
 const CopyButton = ({ domain }: { domain: string }) => {
@@ -48,22 +48,17 @@ const CopyButton = ({ domain }: { domain: string }) => {
 
 const DofollowBacklinks = () => {
   const [query, setQuery] = useState("");
-  const [sort, setSort] = useState<SortMode>("newest");
+  const [sort, setSort] = useState<SortMode>("az");
   const [host, setHost] = useState<HostFilter>("all");
   const total = dofollowDomains.length;
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     const base = q
-      ? dofollowDomains.filter((d) => d.domain.toLowerCase().includes(q))
+      ? dofollowDomains.filter((d) => `${d.domain} ${d.topic}`.toLowerCase().includes(q))
       : [...dofollowDomains];
 
-    const byDate = (s: string) => new Date(s).getTime();
     switch (sort) {
-      case "newest":
-        return base.sort((a, b) => byDate(b.published) - byDate(a.published));
-      case "oldest":
-        return base.sort((a, b) => byDate(a.published) - byDate(b.published));
       case "az":
         return base.sort((a, b) => a.domain.localeCompare(b.domain));
       case "za":
@@ -218,7 +213,7 @@ const DofollowBacklinks = () => {
               <div className="font-mono text-primary text-glow truncate group-hover:underline">
                 {d.domain}
               </div>
-              <div className="text-xs text-muted-foreground mt-1">{d.published}</div>
+              <div className="text-xs text-muted-foreground mt-1">{d.topic}</div>
             </div>
             <ExternalLink className="w-4 h-4 text-muted-foreground group-hover:text-primary shrink-0" />
           </a>
@@ -239,7 +234,7 @@ const DofollowBacklinks = () => {
         eyebrow={`${total} Live Domains · Permanent Placement`}
         title="Dofollow Backlinks"
         highlight="$10 Forever"
-        description="The full Industry Army Marketing network of live, indexable, dofollow-friendly domains. One $10 payment places your post on any domain below — permanent, no monthly fee, no expiry."
+        description="Find an IAM site that covers your industry. Search by trade, audience or domain to see where your business or project fits."
       >
         <div className="flex flex-wrap gap-3">
           <Button variant="hero" asChild><Link to="/contact">Claim a Backlink — $10</Link></Button>
@@ -256,7 +251,7 @@ const DofollowBacklinks = () => {
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Filter domains... (e.g. roofers, .ca, weddings)"
+                placeholder="Search by industry, topic or domain"
                 className="pl-11 h-12 font-mono bg-card border-border focus-visible:ring-primary"
                 aria-label="Filter dofollow backlink domains"
               />
@@ -269,8 +264,8 @@ const DofollowBacklinks = () => {
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="newest">Newest published</SelectItem>
-                <SelectItem value="oldest">Oldest published</SelectItem>
+
+
                 <SelectItem value="az">Domain A → Z</SelectItem>
                 <SelectItem value="za">Domain Z → A</SelectItem>
               </SelectContent>
