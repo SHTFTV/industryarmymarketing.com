@@ -16,10 +16,10 @@
     "ogImage": "https://studio.rocks/studio-share-v1.jpg",
     "imageAlt": "Studio.Rocks logo alongside the words “Find the studio. Hear the talent.”",
     "ogImageAlt": "Studio.Rocks logo alongside the words “Find the studio. Hear the talent.”",
-    "title": "Studio.Rocks: a music discovery hub for recording studios, bands and solo artists",
-    "cardTitle": "Studio.Rocks: get a spotlight for your studio, band or solo project",
-    "excerpt": "Find recording studios and independent music talent across country, hip-hop, rock and more. Get a Spotlight for your studio, band or solo project.",
-    "metaDescription": "Explore Studio.Rocks, a music discovery hub for recording studios, rock bands, country artists, rappers and producers. Get a Spotlight for your studio or music.",
+    "title": "Studio.Rocks: a local talent hub for recording studios, bands and festival recruitment",
+    "cardTitle": "Recording studios, become a local talent hub with Studio.Rocks",
+    "excerpt": "Connect your studio to local bands and solo artists. Festival bookers can hear the music, scout a lineup and share an open slot on Studio.Rocks.",
+    "metaDescription": "Become a local music talent hub with Studio.Rocks. Recording studios can nominate local acts, artists can get a spotlight, and festivals can scout talent or submit a brief.",
     "pain": "",
     "detail": "",
     "process": "",
@@ -29,13 +29,13 @@
     "campaignLabel": "Studio.Rocks launch",
     "faqs": [],
     "richContent": {
-      "intro": "Looking for a studio to cut a rock demo, a country duo for an opening slot, or a beatmaker to collaborate on a hip-hop single? Studio.Rocks brings those searches into one independent music hub. Explore recording studios and musical talent, hear the work, or get a spotlight for your own room, band or solo project.",
+      "intro": "Recording studios hear local talent long before a festival puts it on a poster. Studio.Rocks gives studios a way to make those introductions: credit the act on a released track, nominate a live set for consideration, and give a festival programmer somewhere to listen. IAM welcomes Studio.Rocks as a local talent hub for the rooms that record the music, the musicians ready to play it and the festivals recruiting their next lineup.",
       "sections": [
         {
-          "heading": "How Studio.Rocks helps people find studios and musical talent",
+          "heading": "Become a local talent hub for your music scene",
           "paragraphs": [
             "[Studio.Rocks](https://studio.rocks/) is a search and discovery hub for independent recording studios and musical talent. Listeners can explore music by genre. Artists can look for rooms and collaborators. Venues and festival programmers can follow a recording back to the act, then check whether its live setup fits a bill. IAM welcomes Studio.Rocks because these searches belong together: the music introduces the people, and the credits introduce the places where they work.",
-            "For a studio owner, that creates several ways for someone to discover the room. A band might arrive through the studio directory. A country singer might follow the production credits on a release. A promoter might hear an act, check the session, then remember the room when another band asks where to record. Each journey starts with a different question and leads to a page with a useful next step.",
+            "A studio can start with one release and make both directions of discovery work. On the studio page, link the track and credit the act so a listener can follow the music. On the artist profile, credit the room and the people who recorded it so another band can find the studio. Someone arriving through a city search can start on the [local music scenes page](https://studio.rocks/scenes), hear a project from the region, then follow whichever connection interests them.",
             "People rarely use the same words to look for a room or an act. A band that knows its budget might search for a local recording studio. A singer making a first demo might ask where to record vocals. A promoter filling an early slot might look for an acoustic country duo that can travel to the venue. A useful music directory gives those readers the details that settle their question: location, musical style, recording credits, performance format and a public contact.",
             "On a profile, be precise about what those words mean for you. A studio in the Fraser Valley that records live drums can say which town it serves and what setup bands should ask about. A solo hip-hop artist who performs with a DJ can name the home city, link a live clip and explain who joins them on stage. Those details help readers decide whether to listen, enquire or look elsewhere. They also give search engines and answer tools clear facts to interpret. Search rankings, AI mentions and bookings depend on factors beyond a directory listing."
           ]
@@ -66,11 +66,11 @@
           ]
         },
         {
-          "heading": "Local music discovery for venues, festivals and promoters",
+          "heading": "Festival talent recruitment: from a local studio to a live stage",
           "paragraphs": [
-            "For a programmer, “local talent” is only a starting point. A set near home, a regional tour stop and a fly-in festival booking have different costs and production requirements. Artists can help by naming a home base, a realistic travel area and the format available for that date. Studios can identify their physical location even when clients also book remote mixing. A reader looking for a nearby rehearsal-to-recording trip can then distinguish it from an online collaboration.",
+            "Suppose a festival in Langley needs a 30-minute acoustic opener. A programmer can start with the [Langley music scene](https://studio.rocks/scenes/langley), follow a recording to the act, then use the [festival scout listings](https://studio.rocks/scout) to check published booking details. A studio that knows the act can nominate it with a live clip, region, set length and stage requirements. The organiser still confirms the lineup, availability and terms directly with the act.",
             "Promoters can use the [scout listings](https://studio.rocks/scout) to start listening or [submit a showcase brief](https://studio.rocks/join#buyer-intake) when there is an actual slot to fill. A useful brief gives the venue, date, genre, set length, available space and production requirements. If several genres could fit, describe the audience and the running order. A quiet opening set in a seated room and a late set on an outdoor stage are different invitations, even when both are open to independent bands.",
-            "For a touring act, distinguish the city you call home from the dates you expect to be passing through. A promoter planning a weekend bill might have room for a local opener but a different budget for an artist travelling with a crew. Share a contact who can confirm the current route and lineup before anyone announces the show."
+            "[Living Well Festivals’ 2025 event archive](https://livingwellfestivals.com/events/2025/) shows how these links can work after a gathering. The event lists its participants, and a participant’s profile links back to the appearance. The festival’s [sound and music credits](https://livingwellfestivals.com/people/andre-antonio/) also document how local sound production and talent introductions contributed to the gathering. A music festival can use that same approach: link a confirmed act from the published bill, then let the act link back to the dated festival page. Before the booking, a scout profile helps someone make a decision. After the show, an event credit helps the next organiser discover the act."
           ]
         },
         {
@@ -88,7 +88,7 @@
             "Give listeners one clear reason to press play. An artist might choose the single that best represents the next live set. A studio might choose a release that lets a visiting band hear its drum room. A producer might choose a collaboration that shows what they contributed to the arrangement. Add the names, places and credits a listener would need to follow that recording back to its source. That is the starting point for a Studio.Rocks spotlight request.",
             "[Get a Spotlight for your band or solo project](https://studio.rocks/list-your-band). The artist listing is advertised at $10 per year. Prepare a public track or performance video, your artist name, genre, city, artist website or profile, and the contact you want published. Describe where and how you recorded the release. The listing page directs applicants to the TALC submission form and asks them to use “Studio.rocks band listing” as the title. Submissions receive editorial review.",
             "[Get a Spotlight for your recording studio](https://studio.rocks/join#studio-intake). Studio listings are also advertised at $10 per year. Provide the studio website, booking contact, released work, accurate project credits and permission to feature the material. Studios can also nominate an artist for scout consideration. For a nomination, include an artist contact, electronic press kit, live video, region, set length and stage requirements. Editorial reviews the submission before deciding how to feature it.",
-            "If you have several releases, start with the one you want people to hear today. For a studio seeking vocal sessions, that might be a performance that shows how the room handles a quiet singer. For a band booking summer shows, a recent live recording might be the better introduction. Put that link near the top of the submission and tell the reviewer what to listen for."
+            "Bringing a stage rather than a release? [Share a festival or venue opening](https://studio.rocks/join#buyer-intake) with the date, location and kind of set you need. A local studio can then point a suitable act towards a concrete opportunity, and the act can decide whether to put its name forward."
           ]
         }
       ],
@@ -110,7 +110,7 @@
     "cta": {
       "eyebrow": "Studio.Rocks",
       "heading": "Ready to introduce your music?",
-      "body": "Introduce your recording studio, band or solo project to the music community. Choose your submission route on Studio.Rocks.",
+      "body": "List your studio, introduce a local act or share a festival booking opportunity.",
       "buttonText": "Get a Spotlight",
       "buttonHref": "https://studio.rocks/join"
     },
