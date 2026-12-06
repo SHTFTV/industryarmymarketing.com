@@ -1,5 +1,54 @@
 [
   {
+    "slug": "welcome-studio-rocks",
+    "brand": "Industry Army Marketing",
+    "trade": "Independent studios",
+    "tradeShort": "studios",
+    "plural": "studios and artists",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "",
+    "province": "",
+    "category": "Build Journal",
+    "date": "December 6, 2026",
+    "publishedAt": "2026-12-06T00:00:00-07:00",
+    "image": "/industry-army-marketing-share-v2.jpg",
+    "ogImage": "/industry-army-marketing-share-v2.jpg",
+    "imageAlt": "Industry Army Marketing",
+    "ogImageAlt": "Industry Army Marketing",
+    "title": "IAM welcomes Studio.Rocks",
+    "cardTitle": "IAM welcomes Studio.Rocks",
+    "excerpt": "Discover independent studios and the artists they work with on Studio.Rocks.",
+    "metaDescription": "Discover independent studios and the artists they work with on Studio.Rocks.",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing",
+    "contactBusiness": "iam",
+    "campaignSite": "studio.rocks",
+    "campaignLabel": "Studio.Rocks launch",
+    "faqs": [],
+    "richContent": {
+      "intro": "Welcome to the IAM community, [Studio.Rocks](https://studio.rocks/)! Our new site is live. It’s a place to discover independent studios through the artists they work with.",
+      "sections": [
+        {
+          "heading": "Which studio should we feature next?",
+          "paragraphs": [
+            "If a studio helped bring your work to life, we’d love to hear about it. [Tell IAM about the studio](https://www.industryarmymarketing.com/contact) and share a link to something you made together."
+          ]
+        }
+      ],
+      "sources": []
+    },
+    "cta": {
+      "eyebrow": "Studio.Rocks",
+      "heading": "Meet the studios and artists",
+      "body": "Explore the new site.",
+      "buttonText": "Visit Studio.Rocks",
+      "buttonHref": "https://studio.rocks/"
+    }
+  },
+  {
     "slug": "kongtenders-live-kongcure-fun-with-marketing",
     "brand": "Industry Army Marketing",
     "trade": "Combat sports marketing",
