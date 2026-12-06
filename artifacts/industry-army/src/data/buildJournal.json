@@ -12,10 +12,10 @@
     "category": "Build Journal",
     "date": "December 6, 2026",
     "publishedAt": "2026-12-06T00:00:00-07:00",
-    "image": "https://studio.rocks/studio-share-v1.jpg",
-    "ogImage": "https://studio.rocks/studio-share-v1.jpg",
-    "imageAlt": "Studio.Rocks logo alongside the words “Find the studio. Hear the talent.”",
-    "ogImageAlt": "Studio.Rocks logo alongside the words “Find the studio. Hear the talent.”",
+    "image": "/journal/studio-rocks-iam-card.jpg",
+    "ogImage": "/journal/studio-rocks-iam-card.jpg",
+    "imageAlt": "Studio.Rocks — Discover local talent. Build your lineup. Recording studios, artists and festivals.",
+    "ogImageAlt": "Studio.Rocks — Discover local talent. Build your lineup. Recording studios, artists and festivals.",
     "title": "Studio.Rocks: a local talent hub for recording studios, bands and festival recruitment",
     "cardTitle": "Recording studios, become a local talent hub with Studio.Rocks",
     "excerpt": "Connect your studio to local bands and solo artists. Festival bookers can hear the music, scout a lineup and share an open slot on Studio.Rocks.",
@@ -141,7 +141,8 @@
             "[Get a Spotlight for your band or solo project](https://studio.rocks/list-your-band). The artist listing is advertised at $10 per year. Prepare a public track or performance video, your artist name, genre, city, artist website or profile, and the contact you want published. Describe where and how you recorded the release. The listing page directs applicants to the TALC submission form and asks them to use “Studio.rocks band listing” as the title. Submissions receive editorial review.",
             "[Get a Spotlight for your recording studio](https://studio.rocks/join#studio-intake). Studio listings are also advertised at $10 per year. Provide the studio website, booking contact, released work, accurate project credits and permission to feature the material. Studios can also nominate an artist for scout consideration. For a nomination, include an artist contact, electronic press kit, live video, region, set length and stage requirements. Editorial reviews the submission before deciding how to feature it.",
             "Bringing a stage rather than a release? [Share a festival or venue opening](https://studio.rocks/join#buyer-intake) with the date, location and kind of set you need. A local studio can then point a suitable act towards a concrete opportunity, and the act can decide whether to put its name forward.",
-            "Before submitting, open every listening link while signed out. Check that it plays the intended version and that collaborators are credited as they prefer. Give the reader one clear next action: listen to a release, enquire about a room, book the act or visit the official artist page. If a lineup or booking contact changes, the people handling enquiries should know which public details need updating. That attention to accuracy is useful whether someone arrives through a search engine, an AI answer, a festival email or a link shared by another musician."
+            "Before submitting, open every listening link while signed out. Check that it plays the intended version and that collaborators are credited as they prefer. Give the reader one clear next action: listen to a release, enquire about a room, book the act or visit the official artist page. If a lineup or booking contact changes, the people handling enquiries should know which public details need updating. That attention to accuracy is useful whether someone arrives through a search engine, an AI answer, a festival email or a link shared by another musician.",
+            "[Download the Studio.Rocks feature card](https://www.industryarmymarketing.com/journal/studio-rocks-iam-card.jpg) to share the music hub with your community."
           ],
           "video": {
             "layout": "panoramic",
@@ -175,7 +176,8 @@
       "buttonText": "Get a Spotlight",
       "buttonHref": "https://studio.rocks/join"
     },
-    "faqHeading": "Studio.Rocks spotlight and discovery questions"
+    "faqHeading": "Studio.Rocks spotlight and discovery questions",
+    "imageCaption": "Studio.Rocks connects recording studios, artists and festival bookers."
   },
   {
     "slug": "kongtenders-live-kongcure-fun-with-marketing",
