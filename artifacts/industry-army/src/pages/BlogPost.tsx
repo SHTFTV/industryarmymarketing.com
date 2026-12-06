@@ -458,6 +458,49 @@ const BlogPost = () => {
               height={720}
               className="w-full rounded-lg border border-border"
             />
+            {post.slug === "welcome-studio-rocks" && (
+              <>
+                <style>{`.sr-journal-turntable{
+  position:absolute;inset:50% 5% auto auto;z-index:1;translate:0 -50%;
+  width:24%;aspect-ratio:1;pointer-events:auto;
+}
+.sr-journal-record{
+  display:grid;place-items:center;width:100%;height:100%;
+  border-radius:50%;overflow:hidden;
+  background:conic-gradient(from 30deg,#ffffff00,#ffffff24 15%,#ffffff00 35%,#ffffff00 55%,#ffffff26 70%,#ffffff00 90%),
+    repeating-radial-gradient(circle,#29272e 0 1px,#141319 2px 4px);
+  border:1px solid #ffffff5c;box-shadow:0 6px 26px #0008;
+  animation:sr-journal-record-spin 8s linear infinite;
+}
+.sr-journal-record span{
+  display:grid;place-items:center;width:58%;aspect-ratio:1;border-radius:50%;
+  background:#eb653e;color:#180d0c;border:1px solid #ffb696;
+  font-weight:900;font-size:clamp(20px,4vw,52px);letter-spacing:-.045em;line-height:1;
+}
+@keyframes sr-journal-record-spin{to{rotate:1turn}}
+@media(prefers-reduced-motion:reduce){.sr-journal-record{animation:none}}
+.sr-journal-tonearm{
+  position:absolute;top:8%;right:1%;height:62%;width:5%;border-radius:999px;
+  background:linear-gradient(90deg,#aeb8c6,#ffffff 55%,#d4dce6);
+  transform-origin:50% 8%;transform:rotate(15deg);
+  box-shadow:0 0 0 1px #f8fbffcc,1px 2px 4px #0009;
+}
+.sr-journal-tonearm::before{
+  content:"";position:absolute;top:0;left:50%;translate:-50% -42%;
+  width:235%;aspect-ratio:1;border-radius:50%;background:#e4ebf3;
+  border:2px solid #f8fbff;box-shadow:0 1px 4px #0009;
+}
+.sr-journal-tonearm span{
+  position:absolute;bottom:-7%;left:50%;translate:-50% 0;
+  width:175%;height:24%;border-radius:2px;background:#f8fbff;
+  border:1px solid #becad8;box-shadow:0 0 0 1px #f8fbffcc,1px 2px 4px #0009;
+}`}</style>
+                <a className="sr-journal-turntable" href="https://studio.rocks/" aria-label="Explore Studio.Rocks">
+                  <span className="sr-journal-record" aria-hidden="true"><span>SR</span></span>
+                  <span className="sr-journal-tonearm" aria-hidden="true"><span /></span>
+                </a>
+              </>
+            )}
             <JournalMediaBrand />
           </div>
 
