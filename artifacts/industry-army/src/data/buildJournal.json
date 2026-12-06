@@ -16,10 +16,10 @@
     "ogImage": "https://studio.rocks/studio-share-v1.jpg",
     "imageAlt": "Studio.Rocks logo alongside the words “Find the studio. Hear the talent.”",
     "ogImageAlt": "Studio.Rocks logo alongside the words “Find the studio. Hear the talent.”",
-    "title": "IAM welcomes Studio.Rocks",
-    "cardTitle": "IAM welcomes Studio.Rocks",
-    "excerpt": "Discover independent studios and the artists they work with on Studio.Rocks.",
-    "metaDescription": "Discover independent studios and the artists they work with on Studio.Rocks.",
+    "title": "IAM welcomes Studio.Rocks: recording studios, country artists, hip-hop and rock bands",
+    "cardTitle": "Studio.Rocks connects recording studios, bands and solo artists",
+    "excerpt": "Hear the country, indie rock, soul and pop artists behind real sessions. Find a recording studio, list your band or pitch IAM a guest post about making music.",
+    "metaDescription": "Discover independent recording studios, country artists and rock bands on Studio.Rocks. Explore release credits, list a hip-hop or solo project, and pitch IAM a guest post.",
     "pain": "",
     "detail": "",
     "process": "",
@@ -27,18 +27,112 @@
     "contactBusiness": "iam",
     "campaignSite": "studio.rocks",
     "campaignLabel": "Studio.Rocks launch",
-    "faqs": [],
+    "faqs": [
+      {
+        "q": "What should a new band submit if it has only one single?",
+        "a": "One released single is enough to build your submission around. Pick the version you want people to hear first, identify the lineup on that recording and link to the artist page you keep current. If you have a live clip, explain whether it features the same lineup. Give a promoter one contact for the whole act."
+      },
+      {
+        "q": "Can an artist promote a release made in more than one city?",
+        "a": "Yes. Use your home city for the artist listing and identify the separate places involved in the release. For example, a rapper based in Vancouver could name the city where the beat was produced and the studio where vocals were mixed. Readers can then distinguish the local act they might book from collaborators who worked remotely."
+      },
+      {
+        "q": "How can fans find more music from the artists featured here?",
+        "a": "Start with the linked song, then open the artist’s own website or channel from their profile. If you like the sound of a particular instrument, check the credits before following the musician. If the production caught your ear, open the studio profile and choose another credited release. You can discover a different genre through a producer you already enjoy."
+      },
+      {
+        "q": "Where should a booking enquiry go?",
+        "a": "Use the public booking contact supplied by the artist or studio for the work you want to book. Tell them the date, place and type of project. For a studio enquiry, include a reference track and the number of songs. For an artist enquiry, include the set length, venue and whether you’re booking the full band or a smaller lineup."
+      }
+    ],
     "richContent": {
-      "intro": "Welcome to the IAM community, [Studio.Rocks](https://studio.rocks/)! Our new site is live. It’s a place to discover independent studios through the artists they work with.",
+      "intro": "Who played that guitar part? Where did the singer record the vocal? Welcome to Studio.Rocks, a new place to answer those questions by listening. Start with Lauren Ashley’s country-pop arrangement, a rock track that grew out of a jam, or a folk recording where the singer also plays bass. Then meet the people whose names belong on the record.",
       "sections": [
         {
-          "heading": "Which studio should we feature next?",
+          "heading": "What is Studio.Rocks, and who is it for?",
           "paragraphs": [
-            "If a studio helped bring your work to life, we’d love to hear about it. [Tell IAM about the studio](https://www.industryarmymarketing.com/contact) and share a link to something you made together."
+            "[Studio.Rocks](https://studio.rocks/) is a music directory where listeners can follow a released track back to the people who made it. Independent recording studios can share their work, bands and solo artists can submit a release, and promoters can look for performers. Start with whichever detail caught your ear. A guitar part might lead you to a session player. A voice might lead you to a singer’s next release. A mix might lead you to the person you want engineering your own record.",
+            "Industry Army Marketing welcomes Studio.Rocks because a good recording can introduce more than the act on the cover. The examples below come from the directory’s published profiles and release credits. Alongside those examples, we’ve included ways for country artists, rock bands, hip-hop artists and home producers to put their own music forward."
+          ]
+        },
+        {
+          "heading": "Finding an independent recording studio through its records",
+          "paragraphs": [
+            "If you’re looking for a recording studio for your band, start by playing a record made there. Listen once as a fan. On the second pass, pick one thing you’d like to discuss with the engineer. Maybe the drummer plays quietly and you can still hear the snare wires. Maybe the singer gets loud without losing the words. Send the track and the time where you hear it. That gives the studio something more useful to price and plan than “we want a professional sound.”",
+            "[Odd Owl Studio](https://studio.rocks/studios/odd-owl) is one place to try this. The directory connects producer and engineer Andre Antonio to releases across several genres. The credits change from track to track. On one he plays piano under a live vocal. Elsewhere he plays drums, bass and lead guitar and works on the mix. Before booking, tell the studio who is already in your band, what you need help playing or arranging, and how many finished songs you want. Ask the studio directly for availability and rates."
+          ]
+        },
+        {
+          "heading": "Country artists and singer-songwriters: two ways to record a vocal",
+          "paragraphs": [
+            "On [Lauren Ashley’s “Burning House”](https://studio.rocks/artists/lauren-ashley), the studio credits Antonio with piano, guitars, Dobro, mandolin, bass, programmed drums and backing vocals. Start with Lauren’s vocal, then listen again for where the different strings enter. A country singer preparing a single could bring this recording to a session and point to the moment an accompanying instrument answers the voice. That gives a producer a specific arrangement choice to discuss before hiring players.",
+            "[Angie Faith’s cover of “Someone Like You”](https://studio.rocks/artists/angie-faith) offers a different session brief. Odd Owl credits Angie on vocals and Antonio on piano, with music and video production also credited. For a country-pop artist deciding between a full arrangement and a live performance video, these two releases make a useful listening pair. They also give listeners two artists to explore in their own right. Follow the artist link on each profile to hear where their music goes beyond that particular recording."
+          ]
+        },
+        {
+          "heading": "Rock bands: put the rehearsal-room idea next to the finished song",
+          "paragraphs": [
+            "[Sasquatch Mind Control’s “Unspoken Belief”](https://studio.rocks/artists/sasquatch-mind-control) began as a jam, according to Odd Owl’s project notes. The studio credits Antonio with drums, bass, lead guitar, synths and Hammond, alongside production, mixing and mastering. Listen for the different jobs those instruments do. Then follow the band’s own channel from the profile. A single set of credits can introduce a listener to the band and help another indie rock act find a collaborator for an unfinished song.",
+            "If you’re submitting a rock, punk, metal or alternative band, tell the story of one passage. Did the band track the rhythm section together? Did a second guitar arrive after the vocal was recorded? Who made that decision? Put the names beside a link to the released version. For a live booking enquiry, add a performance clip that shows the lineup you actually tour with. A festival programmer looking for a three-piece needs to know who will appear on stage when the layered guitars on the single give way to the live arrangement."
+          ]
+        },
+        {
+          "heading": "Hip-hop artists, rappers and beatmakers: let the credits travel with the track",
+          "paragraphs": [
+            "Hip-hop artists can use the [band and solo artist submission route](https://studio.rocks/list-your-band). A rapper, a beatmaker and a mix engineer may have worked on the same song in three different rooms. Name the people who wrote the verses, produced the beat, recorded the vocals and mixed the release. Include featured artists using the spelling they publish under. If a credit belongs to a collective, use the collective’s preferred name and link. That way a listener who came for the flow can also find the producer behind the drums.",
+            "For a rap single, R&B collaboration or beat tape, choose one public track as the entry point. Tell readers what to listen for. Perhaps the second verse changes perspective when the guest MC comes in, or the bass drops out so a line lands on its own. An independent hip-hop artist with a home vocal setup can describe that choice just as precisely as an artist who booked a commercial room. For booking enquiries, identify the live setup too. A DJ and two MCs need a different soundcheck from a vocalist performing with a drummer and keys."
+          ]
+        },
+        {
+          "heading": "Folk, indie soul and pop: follow the musicians behind a favourite part",
+          "paragraphs": [
+            "On [Corey Primus’s “I Own Nothing”](https://studio.rocks/artists/corey-primus), Corey sings and plays bass, Adrian Metcalf plays lead guitar, and the credits name Andre Antonio on drums, production, mixing and mastering. Try following the bass through one verse and the guitar through the next. If you arrived looking for folk singer-songwriters, you now have a song to spend time with. If you arrived looking for musicians who know how to support a folk vocal, you also have names you can look up.",
+            "[Robyn Froese’s “Virgin Mary”](https://studio.rocks/artists/robyn-froese) gives an indie soul listener another route through the directory. The project credits include Hammond organ and electric piano. With [Jaydie’s “When I Can Open”](https://studio.rocks/artists/jaydie), a listener can follow an indie pop release into its music and video production credits. [Candyce Weir’s “Tomgirly”](https://studio.rocks/artists/candyce-weir) is a folk pop starting point. Choose the artist whose sound interests you, play the release, and use their profile to find their own work. A genre is a door into the music. Each of these artists gives you a different reason to stay."
+          ]
+        },
+        {
+          "heading": "Home recording, bedroom producers and hybrid sessions",
+          "paragraphs": [
+            "You can list a self-recorded release. Studio.Rocks welcomes music made at home, in a studio, or across both. Describe the place where the important performance happened. A songwriter might have recorded a guide vocal at the kitchen table, kept it because the phrasing felt right, then brought the file into a studio to record harmony vocals. In that case the home performance and the studio session both belong in the story. Give each contributor credit for the part listeners actually hear.",
+            "For electronic artists, name the work that is easy to miss when someone only sees a laptop on stage. Who designed the sounds, played the synth parts, programmed the drums or arranged the transitions? For a producer looking for an artist to collaborate with, a public track and a short explanation of one production decision are useful introductions. Include an artist-controlled link where someone can hear more or get in touch. Test the listening link while signed out so a new listener can reach the same version you describe."
+          ]
+        },
+        {
+          "heading": "How to list your band, solo project or recording studio",
+          "paragraphs": [
+            "The [artist and band listing](https://studio.rocks/list-your-band) is advertised at $10 per year. Prepare your artist name, genre, home city, one released track or performance video, and a website or artist profile. Add the names of the people who played on the track and a contact you want readers to use. The submission page points to the TALC form and asks for “Studio.rocks band listing” in the title. Submissions go through editorial review.",
+            "The [recording studio sign-up](https://studio.rocks/join#studio-intake) is also advertised at $10 per year. Studio owners can submit or claim a room and connect it to credited releases. Include your public website, booking contact, project links, exact credits and permission to feature the work. A studio with several rooms can start with one session that shows a particular room in use. Say whether the artist recorded, overdubbed, mixed or mastered there. That distinction matters to a band choosing where to set up a drum kit and to an artist who only needs a final mix."
+          ]
+        },
+        {
+          "heading": "For festival programmers, venues and independent promoters",
+          "paragraphs": [
+            "Start with the [scout listings](https://studio.rocks/scout) when you want to hear an act. Then check the practical details with the artist. A recorded single can tell you whether the songs fit your audience. A recent live clip helps you judge how that set might work on your stage. Ask about set length, current lineup and technical requirements before putting a name on a poster. An acoustic country duo and a five-piece rock band may be equally suitable musically but require very different changeovers.",
+            "If you have a date to fill, use the [showcase brief](https://studio.rocks/join#buyer-intake). Include the venue, date, region, genre, available space and set length. Name the equipment the venue supplies and the person handling enquiries. If you welcome more than one genre, describe the audience and the running order. An opening slot before a songwriter round is a clearer invitation than a general call for music. Artists can use those details to decide whether to put themselves forward."
+          ]
+        },
+        {
+          "heading": "Guest post sign-up for artists, producers and studio owners",
+          "paragraphs": [
+            "Have a recording story another musician could learn from? [Introduce your guest post idea to IAM](https://www.industryarmymarketing.com/guest-post). IAM currently accepts topic enquiries and offers updates when guest article submissions reopen. Send a short pitch with the intended audience, the release you worked on and the question your story answers. A hip-hop producer might explain how two vocal sessions became one duet. A country artist might write about choosing a sparse piano arrangement. A rock engineer might show how the band kept the feel of its first rehearsal take.",
+            "If you have a track ready today, use the Studio.Rocks artist listing to put the release forward. Use the IAM guest post enquiry when you want to teach readers something from making it. A strong pitch can be three sentences: what you made, what decision changed it, and what another musician could try after hearing the result. Link to a public recording where the difference is audible and identify who can approve photographs or session notes. That gives an editor a clear starting point and gives the musicians involved a say in how their work is presented."
           ]
         }
       ],
-      "sources": []
+      "sources": [
+        {
+          "label": "Studio.Rocks studio and promoter sign-up",
+          "href": "https://studio.rocks/join"
+        },
+        {
+          "label": "Studio.Rocks artist submission details",
+          "href": "https://studio.rocks/list-your-band"
+        },
+        {
+          "label": "IAM guest post guidelines and enquiries",
+          "href": "https://www.industryarmymarketing.com/guest-post"
+        }
+      ]
     },
     "cta": {
       "eyebrow": "Studio.Rocks",
@@ -46,7 +140,8 @@
       "body": "Explore the new site.",
       "buttonText": "Visit Studio.Rocks",
       "buttonHref": "https://studio.rocks/"
-    }
+    },
+    "faqHeading": "Studio.Rocks listing and booking questions"
   },
   {
     "slug": "kongtenders-live-kongcure-fun-with-marketing",
