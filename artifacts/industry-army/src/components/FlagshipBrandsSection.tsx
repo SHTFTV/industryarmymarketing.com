@@ -29,7 +29,19 @@ import weddingsaasImg from "@/assets/flagship/weddingsaas-card.jpg.asset.json";
 
 import roofersImg from "@/assets/flagship/roofers-card.jpg.asset.json";
 
-type Brand = { name: string; url: string; tagline: string; image?: string; contain?: boolean; seo?: string; logoOverlay?: string; logoPosition?: "center" | "bottom" };
+type Brand = {
+  name: string;
+  url: string;
+  tagline: string;
+  image?: string;
+  imageAlt?: string;
+  imagePosition?: "right";
+  contain?: boolean;
+  seo?: string;
+  logoOverlay?: string;
+  logoPosition?: "center" | "bottom" | "center-wordmark";
+  storySlug?: string;
+};
 
 const groups: { icon: typeof Crown; eyebrow: string; title: string; blurb: string; brands: Brand[] }[] = [
   {
@@ -49,6 +61,17 @@ const groups: { icon: typeof Crown; eyebrow: string; title: string; blurb: strin
       { name: "BuildersHaus.com", url: "https://buildershaus.com", tagline: "Premium Builder & Renovation Hub", image: buildershausImg.url },
       { name: "Med Bee Tate", url: "https://medbeetate.com", tagline: "Bee-inspired meditation & gathering concept", image: "/images/bee-portfolio/med-bee-tate.webp", logoOverlay: "/images/bee-portfolio/med-bee-tate-wordmark.svg" },
       { name: "BeeGoods.co", url: "https://beegoods.co", tagline: "The next chapter in bee-inspired goods", image: "/images/bee-portfolio/beegoods.webp", logoOverlay: "/images/bee-portfolio/beegoods-wordmark.svg" },
+      {
+        name: "Studio.Rocks",
+        url: "https://studio.rocks",
+        tagline: "Independent recording studios, local artists and festival scouting",
+        image: "/images/studio-rocks/recording-studio.webp",
+        imageAlt: "Mixing console and studio monitors in a warmly lit recording studio",
+        imagePosition: "right",
+        logoOverlay: "/images/studio-rocks/studio-mark.png",
+        logoPosition: "center-wordmark",
+        storySlug: "welcome-studio-rocks-studios-music-and-musicians",
+      },
     ],
   },
   {
@@ -140,7 +163,12 @@ const FlagshipBrandsSection = () => {
               </div>
 
               <div className="iam-compact-brand-grid grid grid-cols-2 lg:grid-cols-4 gap-4">
-                {group.brands.map((brand) => (
+                {group.brands.map((brand) => {
+                  const storySlug = brand.storySlug ?? brandPortfolio.find(
+                    (entry) => entry.url.replace(/\/$/, "") === brand.url.replace(/\/$/, ""),
+                  )?.slug;
+
+                  return (
                   <div key={brand.name} className="flex flex-col">
                   <a
                     href={brand.url}
@@ -152,15 +180,31 @@ const FlagshipBrandsSection = () => {
                       <div className="iam-brand-picture relative aspect-square overflow-hidden bg-background">
                         <img
                           src={brand.image}
-                          alt={`${brand.name} — ${brand.tagline}`}
+                          alt={brand.imageAlt ?? `${brand.name} — ${brand.tagline}`}
                           loading="lazy"
                           className={`iam-brand-art w-full h-full ${
                             brand.contain ? "object-contain p-6" : "object-cover"
+                          } ${brand.imagePosition === "right" ? "object-right" : ""
                           }`}
                         />
                         {brand.logoOverlay && (
                           <>
-                            {brand.logoPosition === "bottom" ? (
+                            {brand.logoPosition === "center-wordmark" ? (
+                              <div
+                                aria-hidden="true"
+                                className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-3 bg-gradient-to-t from-black/55 via-black/30 to-black/25 p-2 text-white"
+                              >
+                                <img
+                                  src={brand.logoOverlay}
+                                  alt=""
+                                  width={128}
+                                  height={128}
+                                  loading="lazy"
+                                  className="h-auto w-1/4 max-w-16 drop-shadow-lg"
+                                />
+                                <span className="text-[clamp(1rem,2.7vw,2.5rem)] font-bold tracking-tight drop-shadow-lg">{brand.name}</span>
+                              </div>
+                            ) : brand.logoPosition === "bottom" ? (
                               <>
                                 <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/70 to-transparent" />
                                 <img
@@ -203,9 +247,14 @@ const FlagshipBrandsSection = () => {
                       <span className="text-xs text-muted-foreground mt-3">Explore this brand ↗</span>
                     </div>
                   </a>
-                  {brandPortfolio.find(p => p.url.replace(/\/$/, "") === brand.url.replace(/\/$/, "")) && <a className="text-sm text-primary underline px-2 py-3" href={"/blog/" + brandPortfolio.find(p => p.url.replace(/\/$/, "") === brand.url.replace(/\/$/, ""))!.slug}>IAM brand story & marketing approach →</a>}
+                  {storySlug && (
+                    <a className="text-sm text-primary underline px-2 py-3" href={`/blog/${storySlug}`}>
+                      IAM brand story & marketing approach →
+                    </a>
+                  )}
                   </div>
-                ))}
+                  );
+                })}
               </div>
             </motion.div>
           ))}
