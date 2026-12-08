@@ -1,5 +1,111 @@
 [
   {
+    "slug": "welcome-studio-rocks-studios-music-and-musicians",
+    "brand": "Industry Army Marketing",
+    "trade": "Recording studios and musicians",
+    "tradeShort": "studios and musicians",
+    "plural": "studios, musicians and listeners",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "",
+    "province": "",
+    "category": "Build Journal",
+    "date": "December 8, 2026",
+    "publishedAt": "2026-12-08T13:05:00-08:00",
+    "image": "/journal/studio-rocks-iam-card.jpg",
+    "ogImage": "/journal/studio-rocks-iam-card.jpg",
+    "imageAlt": "Studio.Rocks — Discover local talent. Build your lineup. Recording studios, artists and festivals.",
+    "ogImageAlt": "Studio.Rocks — Discover local talent. Build your lineup. Recording studios, artists and festivals.",
+    "title": "Welcome Studio.Rocks to Industry Army Marketing",
+    "cardTitle": "Studio.Rocks joins IAM for studios, music and musicians",
+    "excerpt": "Studio.Rocks is the Industry Army Marketing sound hub for recording studios, the music they release, and the musicians behind the credits.",
+    "metaDescription": "Industry Army Marketing welcomes Studio.Rocks, a hub where recording studios list a room, musicians follow a credit, and listeners start from the music.",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing",
+    "contactBusiness": "iam",
+    "campaignSite": "studio.rocks",
+    "campaignLabel": "Studio.Rocks welcome",
+    "faqs": [
+      {
+        "q": "What does Studio.Rocks charge a recording studio?",
+        "a": "The join page lists $10 per year to claim or submit a studio. It also says festival and promoter browsing of the scout listings is free. A listing still goes through editorial review of the claim and the credits."
+      },
+      {
+        "q": "Can a musician join without owning a studio?",
+        "a": "Yes. Bands and solo artists have a separate listing path from the studio claim. The hub also already publishes musician pages tied to released sessions and credits."
+      },
+      {
+        "q": "Does a scout listing book the act?",
+        "a": "No. Scout is where a buyer can hear local acts and read the published booking details. An open-slot note asks for the venue, date, genre, set length, space and production requirements. It does not place an act on a bill."
+      }
+    ],
+    "richContent": {
+      "intro": "Industry Army Marketing welcomes Studio.Rocks. The site at studio.rocks is a sound hub for three searches that usually happen apart: a recording studio looking for the right enquiry, a musician looking for a room or a way to be heard, and a listener who wants the music and the people who made it. The hub says it is powered by Industry Army Marketing.",
+      "sections": [
+        {
+          "heading": "A welcome for the studio",
+          "paragraphs": [
+            "A recording studio can claim or submit a room on the join page. Studio.Rocks lists that step at $10 per year. The page asks for a public studio website and a booking contact, released tracks with the exact credits, and permission to feature the work. Editorial reviews the claim and the project credits before they are presented as a listing.",
+            "A scout nomination asks for more than a name. The join page asks for the artist’s contact, an EPK, live video, region, set length and stage requirements. The form title is supposed to start with “Studio.rocks studio claim” or “Studio.rocks roster nomination,” so the submission is reviewed as a studio listing rather than a general note.",
+            "The public studio route is the Studios page. From there a reader can see a room in the context of work that has already been released, instead of a directory row with no music attached."
+          ]
+        },
+        {
+          "heading": "A welcome for musicians",
+          "paragraphs": [
+            "Musicians can use the hub in two directions. One is finding a room or a producer by city, specialty and the recordings already made there. The other is listing a band or solo project so the music can be found from the credit, not only from a social profile.",
+            "The homepage opens its featured sessions with Corey Primus and Robyn Froese, then more of the Odd Owl Studio roster, including Angie Faith, Jaydie, Lauren Ashley, Dianna Wallis, Sasquatch Mind Control and Candyce Weir. Those pages name the players and the production credits on the track. A musician can follow that same path: hear the song, then see who played and which room is attached to the release.",
+            "Listing a project is a separate door from claiming a studio. The join page sends bands and solo artists to the band-listing guide. A musician does not have to pretend to be a studio to be on the roster."
+          ]
+        },
+        {
+          "heading": "A welcome for the music",
+          "paragraphs": [
+            "Listeners can start from the song. Studio.Rocks describes itself as a search and discovery hub for independent recording studios and musical talent. The public sections are Studios, Roster, Genres, Scout, Sessions, Scenes and Journal. The genre list on the hub includes country pop, electronic, folk, folk pop, indie pop, indie rock, indie soul, pop country, voiceover and worship pop.",
+            "Festival and talent buyers have their own path. The join page says they can browse the scout listings without a fee. Someone with an open slot can send the venue, date, genre, set length, space and production requirements. That submission is meant to start with the form title “Studio.rocks showcase brief.” Browsing a listing is not a booking, and sending a slot is not a promise that an act will be placed.",
+            "The footer names the relationship in plain words: powered by Industry Army Marketing, inspired by Living Well Festivals, with TALC.tv as part of that family. The December 6 journal, Studio.Rocks: a local talent hub for recording studios, bands and festival recruitment, walks through how the rooms, credits and scout pages fit together. This welcome is the front door."
+          ]
+        },
+        {
+          "heading": "Where to start",
+          "paragraphs": [
+            "Open studio.rocks and pick the role that matches the visit. A studio starts at the join page and the Studios list. A musician starts at the roster, a session, or the band-listing guide. A listener starts at a featured session and follows the credit back to the room. A festival buyer starts at Scout.",
+            "Industry Army Marketing is not announcing a chart position, a booking guarantee or a count of enquiries. The welcome is that the hub is live, the doors are labeled, and the music is the way through."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Studio.Rocks",
+          "href": "https://studio.rocks/"
+        },
+        {
+          "label": "Join the network",
+          "href": "https://studio.rocks/join"
+        },
+        {
+          "label": "List a band or solo project",
+          "href": "https://studio.rocks/list-your-band"
+        },
+        {
+          "label": "Earlier Studio.Rocks journal",
+          "href": "https://www.industryarmymarketing.com/blog/welcome-studio-rocks"
+        }
+      ]
+    },
+    "cta": {
+      "eyebrow": "Studio.Rocks",
+      "heading": "Start from the room, the player or the song",
+      "body": "List a studio, introduce a musician, or open a session that is already on the hub.",
+      "buttonText": "Open Studio.Rocks",
+      "buttonHref": "https://studio.rocks/"
+    },
+    "faqHeading": "Questions about the welcome",
+    "imageCaption": "Studio.Rocks, the Industry Army Marketing sound hub for recording studios, released music and the musicians on the credits."
+  },
+  {
     "slug": "welcome-studio-rocks",
     "brand": "Industry Army Marketing",
     "trade": "Independent studios",
@@ -11,7 +117,7 @@
     "province": "",
     "category": "Build Journal",
     "date": "December 6, 2026",
-    "publishedAt": "2026-12-06T00:00:00-07:00",
+    "publishedAt": "2026-12-06T00:10:00-08:00",
     "image": "/journal/studio-rocks-iam-card.jpg",
     "ogImage": "/journal/studio-rocks-iam-card.jpg",
     "imageAlt": "Studio.Rocks — Discover local talent. Build your lineup. Recording studios, artists and festivals.",

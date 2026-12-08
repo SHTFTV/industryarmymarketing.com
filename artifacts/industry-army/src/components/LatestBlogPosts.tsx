@@ -47,7 +47,7 @@ const LatestBlogPosts = () => {
           <Button variant="hero" asChild className="self-start md:self-end"><Link to="/blog">Read the journal</Link></Button>
         </div>
         {posts[0] && <p className="text-sm text-muted-foreground mb-5">Latest publication: <time dateTime={posts[0].publishedAt}>{homepagePublicationLabel(posts[0].publishedAt, posts[0].date)}</time></p>}
-        <Carousel opts={{ align: 'start', loop: false, slidesToScroll: 1 }} aria-label="Published Build Journal stories, newest first" className="pt-14">
+        <Carousel key={posts[0]?.slug ?? "journal"} opts={{ align: 'start', loop: false, slidesToScroll: 1 }} aria-label="Published Build Journal stories, newest first" className="pt-14">
           <div className="absolute right-0 top-0 flex gap-3">
             <CarouselPrevious className="static translate-y-0 h-11 w-11" />
             <CarouselNext className="static translate-y-0 h-11 w-11" />
