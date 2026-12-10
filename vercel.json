@@ -7,6 +7,14 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/journal-sitemap",
+      "destination": "/api/journal-discovery?format=sitemap"
+    },
+    {
+      "source": "/journal-rss",
+      "destination": "/api/journal-discovery?format=rss"
+    },
+    {
       "source": "/blog/steelstud-ca-industry-marketing-project-content-guide/",
       "destination": "/api/withdrawn-article"
     },

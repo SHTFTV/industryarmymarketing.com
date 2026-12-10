@@ -34,18 +34,22 @@ export function rowToPost(row) {
     richContent: { intro: rich.intro, sections: rich.sections, sources: Array.isArray(row.sources) ? row.sources.filter((source) => source?.url && source?.title).map((source) => ({ href: source.url, label: source.title })) : [] },
   };
 }
-export async function fetchNetworkPosts(signal) {
+export async function fetchNetworkRows(fields, signal) {
   const url = new URL(ENDPOINT);
   url.searchParams.set("site", "eq.industryarmymarketing.com");
   url.searchParams.set("status", "eq.published");
   url.searchParams.set("published_at", `lte.${new Date().toISOString()}`);
-  url.searchParams.set("select", "title,slug,meta_description,excerpt,body_md,faq,sources,image_url,image_alt,published_at");
+  url.searchParams.set("select", fields);
   url.searchParams.set("order", "published_at.desc");
   url.searchParams.set("limit", "1000");
   const response = await fetch(url, { headers: { apikey: ANON_KEY, Authorization: `Bearer ${ANON_KEY}` }, signal });
   if (!response.ok) throw new Error(`Supabase posts returned ${response.status}`);
-  const rows = await response.json();
-  return rows.map(rowToPost).filter(Boolean);
+  return response.json();
+}
+
+export async function fetchNetworkPosts(signal) {
+  const fields = "title,slug,meta_description,excerpt,body_md,faq,sources,image_url,image_alt,published_at";
+  return (await fetchNetworkRows(fields, signal)).map(rowToPost).filter(Boolean);
 }
 export function mergePosts(existing, incoming) {
   const seen = new Set(existing.map((post) => post.slug));

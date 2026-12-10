@@ -38,3 +38,4 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://www.industryarmymarketing.com/sitemap.xml
+Sitemap: https://www.industryarmymarketing.com/journal-sitemap
