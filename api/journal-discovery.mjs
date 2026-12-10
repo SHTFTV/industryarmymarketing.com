@@ -52,12 +52,14 @@ export default async function handler(request, response) {
     const entries = records.map(({ url, published }) =>
       `<url><loc>${url}</loc><lastmod>${published.toISOString().slice(0, 10)}</lastmod></url>`);
     entries.push(...retainBaseEntries(base, ['url','url'], entry => entry.match(/<loc>([^<]+)<\/loc>/)?.[1], records));
-    xml = declaration + '\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries.join('\n') + '\n</urlset>';
+    const root = base.match(/<urlset\b[^>]*>/)?.[0] ?? '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
+    xml = declaration + '\n' + root + '\n' + entries.join('\n') + '\n</urlset>';
   } else {
     const entries = records.map(({ url, title, excerpt, published }) =>
       `<item><title>${escapeXml(title)}</title><link>${url}</link><guid>${url}</guid><pubDate>${published.toUTCString()}</pubDate><description>${escapeXml(excerpt)}</description></item>`);
     entries.push(...retainBaseEntries(base, ['item','item'], entry => entry.match(/<link>([^<]+)<\/link>/)?.[1], records));
-    xml = declaration + '\n<rss version="2.0"><channel>\n' +
+    const root = base.match(/<rss\b[^>]*>/)?.[0] ?? '<rss version="2.0">';
+    xml = declaration + '\n' + root + '<channel>\n' +
       `<title>Industry Army Marketing Live Journal</title><link>${site}/blog</link><description>Live articles from the Industry Army Marketing Build Journal.</description>\n` +
       entries.join('\n') + '\n</channel></rss>';
   }
