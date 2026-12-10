@@ -57,6 +57,27 @@ class MediaContractTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, '1600x900 raster'):
             validate_contract(self.root, self.post, self.entry)
 
+    def test_original_illustration_requires_public_label_and_matching_source_review(self):
+        disclosure = 'Editorial illustration of a tractor hydraulic system.'
+        for kind in ('hero', 'share'):
+            self.entry[kind].update(mediaType='editorial-illustration',
+                                    originalArtwork=True, illustrationDisclosure=disclosure)
+        label = disclosure + ' Credit: Manufacturer.'
+        self.post.update(imageCaption=label, ogImageAlt=label)
+        for kind in ('hero', 'share'):
+            self.entry[kind]['visualApproval']['postSha256'] = digest(self.post)
+        result = validate_contract(self.root, self.post, self.entry)
+        self.assertEqual(result['hero']['sourceReviewStatus'], 'passed')
+        self.assertEqual(result['share']['productionReviewStatus'], 'review-pending')
+
+        self.post.pop('imageCaption')
+        with self.assertRaisesRegex(ValueError, 'published editorial illustration disclosure'):
+            validate_contract(self.root, self.post, self.entry)
+        self.post['imageCaption'] = label
+        self.entry['hero']['originalArtwork'] = False
+        with self.assertRaisesRegex(ValueError, 'disclosed original editorial illustration'):
+            validate_contract(self.root, self.post, self.entry)
+
     def test_photo_byte_change_invalidates_review(self):
         Image.new('RGB', (1600, 900), '#ffffff').save(self.public / 'photo.jpg')
         with self.assertRaisesRegex(ValueError, 'bytes changed'):

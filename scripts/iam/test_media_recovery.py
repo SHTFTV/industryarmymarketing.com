@@ -35,6 +35,14 @@ class MediaRecoveryTests(unittest.TestCase):
             media=copy.deepcopy(self.media);media['story']['hero'][field]=value
             self.assertEqual(repaired_media(self.state,media,self.root,self.now),{})
 
+    def test_disclosed_original_repair_preserves_source_and_review_requirements(self):
+        for asset in self.media['story'].values():
+            asset.update(mediaType='editorial-illustration', originalArtwork=True,
+                         illustrationDisclosure='Editorial illustration of the reviewed equipment.')
+        self.assertIn('story', repaired_media(self.state, self.media, self.root, self.now))
+        self.media['story']['share'].pop('illustrationDisclosure')
+        self.assertEqual(repaired_media(self.state, self.media, self.root, self.now), {})
+
     def test_cap_terminal_history_and_active_owner_remain_fenced(self):
         for status in ('verified','withdrawn','claimed'):
             state=copy.deepcopy(self.state);state['rows']['story']['status']=status

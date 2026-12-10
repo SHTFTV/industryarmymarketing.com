@@ -16,6 +16,7 @@ from automatic_trigger import verify as verify_automatic_trigger
 from recovery import ItemHold, eligible, recover_expired, fetch_all, retain_failure, retain_source_results
 from approved_launches import pending_launches, source_checked_post
 from media_recovery import recover_reviewed_media
+from media_contract import illustration_label, supported_media
 
 ROOT=pathlib.Path.cwd()
 STATE=ROOT/'operations/iam/state.json'
@@ -41,10 +42,10 @@ def media_ok(media):
         if not m.get('rightsEvidence') or not m.get('credit') or not m.get('visualReview'):
             raise ValueError('Media lacks exact rights, credit or actual visual review')
         review=m.get('visualApproval',{})
-        if m.get('mediaType')!='source-photograph' or review.get('status')!='passed' or review.get('sha256')!=m.get('sha256'):
-            raise ValueError('New publication requires a hash-bound review of actual subject photography; generic placards and decorative art fail')
+        if not supported_media(m) or review.get('status')!='passed' or review.get('sha256')!=m.get('sha256'):
+            raise ValueError('New publication requires hash-bound review of a source photograph or disclosed original editorial illustration')
         if not all(review.get(k) for k in ('desktopEvidence','phoneEvidence','reviewedAt')):
-            raise ValueError('Exact desktop and phone source-photo review evidence required')
+            raise ValueError('Exact desktop and phone source review evidence required')
         p=PUBLIC/m['path'].lstrip('/')
         if not p.resolve().is_relative_to(PUBLIC.resolve()): raise ValueError('Media path escapes public root')
         if hashlib.sha256(p.read_bytes()).hexdigest()!=m['sha256']: raise ValueError('Changed media requires review')
@@ -73,6 +74,9 @@ def live_check(post, expected_text, state, owner):
                 time.sleep(15)
             else: raise ValueError('Production did not expose exact article within timeout')
             if page.locator('link[rel="canonical"]').get_attribute('href')!=url: raise ValueError('Wrong canonical')
+            caption = post.get('imageCaption', '')
+            if caption and caption.lower().startswith('editorial illustration') and not page.get_by_text(caption, exact=True).first.is_visible():
+                raise ValueError('Published illustration caption is missing or hidden')
             schemas=page.locator('script[type="application/ld+json"]').all_text_contents()
             if not any(post['title'] in s and ('BlogPosting' in s or 'Article' in s) for s in schemas): raise ValueError('Missing matching schema')
             for width,height,label in [(1440,1000,'desktop'),(390,844,'phone')]:
@@ -188,6 +192,10 @@ def cycle(excluded):
                       'ogImageAlt':media['share']['credit'],'campaignSite':article['siteDomain'],'campaignLabel':article['intent'],
                       'richContent':{'intro':draft['intro'],'sections':draft['sections'],'sources':[{'label':s['url'],'href':s['url']} for s in sources]},
                       'cta':{'eyebrow':'INDUSTRY ARMY MARKETING','heading':'Explain your work clearly','body':'Discuss your branding and publishing with IAM. Project enquiries stay with the named source company.','buttonText':'Talk with IAM','buttonHref':article['requiredContact']}}
+            for kind, field in (('hero', 'imageCaption'), ('share', 'ogImageAlt')):
+                label = illustration_label(media[kind])
+                if label:
+                    post[field] = label
             if digest(read('operations/iam/policy.json'))!=policy_hash:
                 raise ValueError('Approved policy changed; discard stale draft')
             post.update(publishedAt=stamp(),date=dt.datetime.now(dt.timezone.utc).astimezone(__import__('zoneinfo').ZoneInfo('America/Vancouver')).strftime('%B %d, %Y'))

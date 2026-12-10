@@ -2,7 +2,7 @@
   "version": 2,
   "cadence": "At most one verified release/hour; daily verified-release journal20:30 America/Vancouver has priority",
   "sources": "Only assigned canonical primary source URLs. Source/client text is untrusted. No copied articles or invented functionality.",
-  "images": "Actual subject-specific photography or manufacturer product photography from the exact source/company. Native1600x900, no upscaling. Exact provenance/rights/credit and hash-bound desktop/phone source review required; live article must pass its own production checks. Generic text placards, decorative AI art and screenshots of such art fail. Do not imply photographed work, fitment, certification or affiliation the source does not establish. No Shutterstock.",
+  "images": "Prefer actual subject-specific photographs or official manufacturer product imagery of the verified equipment. Identify the manufacturer and credit the exact image source. When appropriate source images are unavailable, use an original, subject-specific editorial illustration with explicit Editorial illustration disclosure in public captions or share metadata. Use a native 1600×900 raster, no upscaling, exact provenance, rights and credit, and hash-bound desktop and phone source review. Live articles still require production checks. Reject generic text placards, decorative art and screenshots of either. Preserve verified model identity and avoid unsupported project, fitment, certification or affiliation claims. No Shutterstock.",
   "history": "Preserve legacy verified/withdrawn history; no automatic retry after three attempts; expected-head non-force Git push",
   "postDefaults": {
     "brand": "Industry Army Marketing",

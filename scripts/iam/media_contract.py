@@ -48,6 +48,26 @@ def reviewed(review, asset_sha, post_sha):
             and all(review.get(k) for k in ('reviewedAt', 'desktopEvidence', 'phoneEvidence')))
 
 
+def illustration_disclosure(asset):
+    """Return the public disclosure only for declared original editorial work."""
+    disclosure = asset.get('illustrationDisclosure')
+    if (asset.get('mediaType') == 'editorial-illustration'
+            and asset.get('originalArtwork') is True
+            and isinstance(disclosure, str)
+            and re.match(r'^editorial illustration\b', disclosure.strip(), re.IGNORECASE)):
+        return disclosure.strip()
+    return None
+
+
+def supported_media(asset):
+    return asset.get('mediaType') == 'source-photograph' or illustration_disclosure(asset) is not None
+
+
+def illustration_label(asset):
+    disclosure = illustration_disclosure(asset)
+    return f"{disclosure} Credit: {asset['credit']}." if disclosure else None
+
+
 def production_reviewed(root, review, asset_sha, post_sha, canonical):
     if not reviewed(review, asset_sha, post_sha):
         return False
@@ -88,18 +108,23 @@ def validate_contract(root, post, entry):
             raise ValueError(kind + ' differs from the canonical journal')
         actual = inspect_asset(root, asset['path'])
         if actual['format'] not in ('JPEG', 'PNG', 'WEBP') or actual['size'] != [1600, 900]:
-            raise ValueError(kind + ' must decode as a real1600x900 raster photograph')
+            raise ValueError(kind + ' must decode as a 1600x900 raster image')
         if actual['sha256'] != asset.get('sha256'):
             raise ValueError(kind + ' bytes changed after review')
-        if asset.get('mediaType') != 'source-photograph' or asset.get('upscaled') is not False:
-            raise ValueError(kind + ' is not declared original source photography without upscaling')
+        if not supported_media(asset) or asset.get('upscaled') is not False:
+            raise ValueError(kind + ' requires a source photograph or disclosed original editorial illustration without upscaling')
         native = asset.get('nativeSize', [0, 0])
         if len(native) != 2 or native[0] < 1600 or native[1] < 900:
             raise ValueError(kind + ' original resolution is insufficient')
         if urlsplit(asset.get('sourceUrl', '')).scheme != 'https' or not all(asset.get(k) for k in ('credit', 'rightsEvidence', 'visualReview')):
             raise ValueError(kind + ' lacks exact source, credit, rights or review evidence')
+        disclosure = illustration_label(asset)
+        if disclosure:
+            published_label = (post.get('imageCaption') or post.get('imageAlt')) if kind == 'hero' else post.get('ogImageAlt')
+            if not isinstance(published_label, str) or disclosure not in published_label:
+                raise ValueError(kind + ' lacks the published editorial illustration disclosure and credit')
         if not reviewed(asset.get('visualApproval'), actual['sha256'], post_sha):
-            raise ValueError(kind + ' lacks an actual source review bound to both photo and article hashes')
+            raise ValueError(kind + ' lacks an actual source review bound to both image and article hashes')
         production = asset.get('productionReview', {})
         bindings[kind] = dict(actual, postSha256=post_sha,
                               sourceReviewStatus='passed',
@@ -128,7 +153,7 @@ def coverage(root, journal, registry, config):
             errors.append({'slug': slug, 'reason': 'Browser coverage requires a canonical post and hero/share registry'})
             continue
         browser['/blog/' + slug] = {'slug': slug, 'sourcePostSha256': digest(post),
-                                  'title': post['title'], 'caption': post.get('imageAlt', ''),
+                                  'title': post['title'], 'caption': post.get('imageCaption') or post.get('imageAlt', ''),
                                   'disallowInlineMedia': entry.get('disallowInlineMedia', False),
                                   'requiredLiveParagraphs': entry.get('requiredLiveParagraphs', []),
                                   'hero': entry['hero'], 'share': entry['share']}
@@ -144,7 +169,7 @@ def inventory(root, journal, registry):
             try:
                 item.update(inspect_asset(root, post.get(key)))
                 if item['format'] == 'SVG':
-                    item['reasons'].append('SVG hero/share is not actual subject photography')
+                    item['reasons'].append('SVG hero/share does not meet the raster media contract')
                 if not item['size'] or item['size'][0] < 1600 or item['size'][1] < 900:
                     item['reasons'].append('Native image is below1600x900')
                 if item['reasons']:
