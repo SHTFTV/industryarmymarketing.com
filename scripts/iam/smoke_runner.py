@@ -12,6 +12,7 @@ import urllib.parse
 import base64
 import io
 import html
+from readonly_proof import notice
 from prebuild import rules
 from media_contract import CONFIG, JOURNAL, coverage, inventory
 
@@ -166,7 +167,7 @@ def verify_hourly_page(page,bound,response,width,output,checked_assets):
         if card_page.evaluate('document.documentElement.scrollWidth>innerWidth'):raise AssertionError('Hourly journal card viewport overflows')
         card.screenshot(path=str(output/(bound['slug']+'-card-'+str(width)+'.png')))
     finally:card_page.close()
-    return {'campaignId':bound['campaignId'],'bodySha256':bound['bodySha256'],'runtimeBodyHeaderMatched':True,'faqPairsMatched':6,'imageGeometry':geometry,'heroCardSocialSha256':bound['imageSha256'],'visibleDisclosureMatched':True,'articleAgeSeconds':bound['ageSeconds'],'visualReviewStatus':'mechanical-pass-taste-review-not-inferred'}
+    return {'campaignId':bound['campaignId'],'bodySha256':bound['bodySha256'],'runtimeBodyHeaderMatched':True,'bodyProbesMatched':True,'titleMatched':True,'imageHashMatched':True,'heroCardSocialMatched':True,'faqPairsMatched':6,'imageGeometry':geometry,'heroCardSocialSha256':bound['imageSha256'],'visibleDisclosureMatched':True,'articleAgeSeconds':bound['ageSeconds'],'visualReviewStatus':'mechanical-pass-taste-review-not-inferred'}
 def canonical_for(route):
     return BASE+route.split('?',1)[0]
 def assert_scope(config):
@@ -221,7 +222,7 @@ def main():
             hourly_by_route={item['route']:item for item in discovery['selected']}
             routes=list(dict.fromkeys(routes+list(hourly_by_route)))
             result['hourlyPipeline']={key:value for key,value in discovery.items() if key!='selected'}
-            result['hourlyPipeline']['selectedBindings']=[{key:row[key] for key in ('route','campaignId','publishedAt','bodySha256','imageSha256','ageSeconds')} for row in discovery['selected']]
+            result['hourlyPipeline']['selectedBindings']=[{key:row[key] for key in ('route','title','campaignId','publishedAt','bodySha256','imageSha256','ageSeconds')} for row in discovery['selected']]
             result['hourlyPipeline']['newPublicationProof']='Awaiting actual selected page checks; discovery is not publication or taste approval'
             result['errors'].extend({'stage':'hourly-public-contract',**error} for error in discovery['invalidDueRows'])
             if discovery['unexpectedFutureRowsExcluded']:result['errors'].append({'stage':'hourly-public-discovery','reason':'Public response unexpectedly included future rows; excluded from browser routes','count':discovery['unexpectedFutureRowsExcluded']})
@@ -314,6 +315,9 @@ def main():
     finally:
         result['completedAt']=dt.datetime.now(dt.timezone.utc).isoformat()
         (output/'result.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result))
+        if os.environ.get('GITHUB_ACTIONS')=='true':
+            public_notice=notice(result,os.environ)
+            if public_notice:print(public_notice)
     if result['status']=='failed':raise SystemExit(1)
 if __name__=='__main__':main()
 
