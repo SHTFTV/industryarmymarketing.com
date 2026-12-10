@@ -6,13 +6,13 @@ import PlowWowContactCard from "@/components/PlowWowContactCard";
 import "@/components/rambo-contact.css";
 import { Link, useParams, Navigate } from "react-router-dom";
 import { motion } from "framer-motion";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Copy, Check, ChevronLeft, ChevronRight } from "lucide-react";
 import Layout from "@/components/Layout";
 import Seo, { SITE_URL } from "@/components/Seo";
 import { Button } from "@/components/ui/button";
 import { getPost, blogPosts, type BlogPost as BlogPostType } from "@/data/blogPosts";
-import { fetchNetworkPosts } from "@/lib/networkPosts.mjs";
+import { fetchNetworkPost } from "@/lib/networkPosts.mjs";
 import BlogRichContentView from "@/components/BlogRichContent";
 import { DisambiguationSchema } from "@/components/DisambiguationSchema";
 import { BrandDefenseNoticeSchema } from "@/components/BrandDefenseNoticeSchema";
@@ -27,24 +27,38 @@ import SocialShare from "@/components/SocialShare";
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
   const staticPost = slug ? getPost(slug) : undefined;
+  const initialPost = useMemo(() => {
+    if (staticPost || typeof document === "undefined") return staticPost;
+    const payload = document.getElementById("iam-journal-post")?.textContent;
+    if (payload) {
+      const embedded: BlogPostType = JSON.parse(payload);
+      if (embedded.slug === slug) return embedded;
+    }
+  }, [slug, staticPost]);
   const [copied, setCopied] = useState(false);
   const [highlightedFaqId, setHighlightedFaqId] = useState<string | null>(null);
-  const [dbPost, setDbPost] = useState<BlogPostType | undefined>(staticPost);
+  const [dbPost, setDbPost] = useState<BlogPostType | undefined>(initialPost);
   const [dbStatus, setDbStatus] = useState<"ok" | "loading" | "missing">(
-    staticPost ? "ok" : "loading"
+    initialPost ? "ok" : "loading"
   );
 
   // Fallback: when the slug isn't in the static bundle, load due published
   // posts from the network table and hydrate the matching article in place.
   useEffect(() => {
-    if (staticPost || !slug) return;
+    if (initialPost) {
+      setDbPost(initialPost);
+      setDbStatus("ok");
+      return;
+    }
+    if (!slug) return;
     let alive = true;
+    const request = new AbortController();
     setDbStatus("loading");
+    setDbPost(undefined);
     (async () => {
       try {
-        const rows = await fetchNetworkPosts();
+        const match = await fetchNetworkPost(slug, request.signal);
         if (!alive) return;
-        const match = rows.find((row) => row.slug === slug);
         if (!match) {
           setDbStatus("missing");
           return;
@@ -58,8 +72,9 @@ const BlogPost = () => {
     })();
     return () => {
       alive = false;
+      request.abort();
     };
-  }, [slug, staticPost]);
+  }, [slug, initialPost]);
 
   const post = dbPost;
 

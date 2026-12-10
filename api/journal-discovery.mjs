@@ -1,18 +1,19 @@
 import { fetchNetworkRows } from '../artifacts/industry-army/src/lib/networkPosts.mjs';
+import { escapeMarkup as escapeXml, journalOrigin as site, readBuiltAsset, withdrawnSlug } from '../lib/iam-journal-runtime.mjs';
 
-const site = 'https://www.industryarmymarketing.com';
 const fields = 'slug,title,excerpt,image_url,published_at';
 const declaration = '<?xml version="1.0" encoding="UTF-8"?>';
-const withdrawn = 'steelstud-ca-industry-marketing-project-content-guide';
-
-function escapeXml(value) {
-  return String(value ?? '')
-    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '')
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;')
-    .replaceAll("'", '&apos;');
+function retainBaseEntries(base, tags, getUrl, live) {
+  const [open, close] = tags;
+  const seen = new Set(live.map(record => record.url));
+  const filtered = [];
+  for (const match of base.matchAll(new RegExp(`<${open}>[\\s\\S]*?<\\/${close}>`, 'g'))) {
+    const url = getUrl(match[0]);
+    if (!url || url.split('/').at(-1) === withdrawnSlug || seen.has(url)) continue;
+    seen.add(url);
+    filtered.push(match[0]);
+  }
+  return filtered;
 }
 
 export default async function handler(request, response) {
@@ -20,12 +21,17 @@ export default async function handler(request, response) {
     return response.setHeader('Allow', 'GET, HEAD').status(405).end();
   }
 
-  const { format } = request.query;
+  const { format, canonical } = request.query;
   if (format !== 'rss' && format !== 'sitemap') return response.status(404).end();
 
-  let rows;
+  let rows, base;
   try {
-    rows = await fetchNetworkRows(fields, AbortSignal.timeout(4000));
+    [rows, base] = await Promise.all([
+      fetchNetworkRows(fields, AbortSignal.timeout(4000)),
+      canonical === '1'
+        ? readBuiltAsset(`/journal-base-${format}.xml`, format === 'rss' ? '<rss ' : '<urlset ')
+        : '',
+    ]);
   } catch {
     return response.setHeader('Cache-Control', 'no-store').status(503).end();
   }
@@ -36,7 +42,7 @@ export default async function handler(request, response) {
   for (const row of rows) {
     const published = new Date(row.published_at);
     if (!row.title || !row.image_url || !row.published_at || !Number.isFinite(+published) || +published > now) continue;
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug) || row.slug === withdrawn || seen.has(row.slug)) continue;
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug) || row.slug === withdrawnSlug || seen.has(row.slug)) continue;
     seen.add(row.slug);
     records.push({ ...row, published, url: site + '/blog/' + row.slug });
   }
@@ -45,10 +51,12 @@ export default async function handler(request, response) {
   if (format === 'sitemap') {
     const entries = records.map(({ url, published }) =>
       `<url><loc>${url}</loc><lastmod>${published.toISOString().slice(0, 10)}</lastmod></url>`);
+    entries.push(...retainBaseEntries(base, ['url','url'], entry => entry.match(/<loc>([^<]+)<\/loc>/)?.[1], records));
     xml = declaration + '\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries.join('\n') + '\n</urlset>';
   } else {
     const entries = records.map(({ url, title, excerpt, published }) =>
       `<item><title>${escapeXml(title)}</title><link>${url}</link><guid>${url}</guid><pubDate>${published.toUTCString()}</pubDate><description>${escapeXml(excerpt)}</description></item>`);
+    entries.push(...retainBaseEntries(base, ['item','item'], entry => entry.match(/<link>([^<]+)<\/link>/)?.[1], records));
     xml = declaration + '\n<rss version="2.0"><channel>\n' +
       `<title>Industry Army Marketing Live Journal</title><link>${site}/blog</link><description>Live articles from the Industry Army Marketing Build Journal.</description>\n` +
       entries.join('\n') + '\n</channel></rss>';

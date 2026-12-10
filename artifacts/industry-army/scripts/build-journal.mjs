@@ -6,6 +6,8 @@ const root=process.cwd(),dist=path.join(root,'dist');
 let journal=JSON.parse(fs.readFileSync(path.join(root,'src/data/buildJournal.json'),'utf8'));
 const markets=JSON.parse(fs.readFileSync(path.join(root,'src/data/seoMarkets.json'),'utf8'));
 const template=fs.readFileSync(path.join(dist,'index.html'),'utf8');
+fs.writeFileSync(path.join(dist,'journal-runtime-shell.html'),
+ template.replace('<div id="root"></div>','<div id="root" data-journal-runtime-shell></div>'));
 globalThis.localStorage={getItem:()=>null,setItem:()=>{},removeItem:()=>{}};
 const server=await createServer({server:{middlewareMode:true,hmr:false,ws:false},appType:'custom'});
 try {
@@ -60,8 +62,10 @@ try {
  const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
  const items=journal.filter(p=>!rss.includes('/blog/'+p.slug)).map(p=>`<item><title>${esc(p.title)}</title><link>https://www.industryarmymarketing.com/blog/${p.slug}</link><guid>https://www.industryarmymarketing.com/blog/${p.slug}</guid><pubDate>${new Date(p.publishedAt).toUTCString()}</pubDate><description>${esc(p.excerpt)}</description></item>`).join('');
  rss=rss.replace('<item>',items+'<item>');fs.writeFileSync(path.join(dist,'rss.xml'),rss);
+ if(process.env.VERCEL==='1'){
+  fs.renameSync(path.join(dist,'sitemap.xml'),path.join(dist,'journal-base-sitemap.xml'));
+  fs.renameSync(path.join(dist,'rss.xml'),path.join(dist,'journal-base-rss.xml'));
+ }
  fs.writeFileSync(path.join(dist,'source-version.json'),JSON.stringify({schemaVersion:1,repository:'SHTFTV/industryarmymarketing.com',sourceCommit:process.env.VERCEL_GIT_COMMIT_SHA||process.env.GITHUB_SHA||null,sotSha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'../../docs/IAM-SOT.md'))).digest('hex'),journalSha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'src/data/buildJournal.json'))).digest('hex')})+'\n');
  console.log('Prerendered IAM homepage, blog and '+journal.length+' build-journal articles.');
 } finally {await server.close();}
-
-

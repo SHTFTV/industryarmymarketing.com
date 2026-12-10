@@ -7,6 +7,14 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/sitemap.xml",
+      "destination": "/api/journal-discovery?format=sitemap&canonical=1"
+    },
+    {
+      "source": "/rss.xml",
+      "destination": "/api/journal-discovery?format=rss&canonical=1"
+    },
+    {
       "source": "/journal-sitemap",
       "destination": "/api/journal-discovery?format=sitemap"
     },
@@ -25,6 +33,10 @@
     {
       "source": "/blog/steelstud-ca-industry-marketing-project-content-guide/:path*",
       "destination": "/api/withdrawn-article"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/api/journal-article?slug=:slug"
     },
     {
       "source": "/((?!api/).*)",
