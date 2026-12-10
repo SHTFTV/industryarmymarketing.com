@@ -24,6 +24,14 @@ Preserve each site's actual distinct purpose and verified parent attribution. Pr
 
 Actual custom-domain title/content, canonical/schema/date, decoded image, homepage/blog/RSS/sitemap discovery and 1440/390 rendered checks are required before a receipt says verified. Recent shared-site regressions remain global holds. Persist upload and verification states separately. On interrupted or failed verification, retry the existing canonical without creating a duplicate or changing its original publication time.
 
+## Portfolio-wide editorial publishing standard
+
+This standard applies to IAM and every site in the IAM portfolio, including EyeSpyR. Permanent legacy pages require a minimum of **5,800 words** of substantive, topic-specific editorial body copy. Every blog or Journal post requires a minimum of **2,000 words** of substantive, topic-specific editorial body copy.
+
+Count the rendered editorial body before publication. Exclude navigation, metadata, calls to action, shared banners and boilerplate. Review each piece for SEO, AEO, GEO, E-E-A-T and readability by people and language models. Require useful direct answers, original examples or accountable firsthand expertise where available, named sources, accurate scope and dates, and discoverable canonical pages. Apply each site's existing audience, sourcing, privacy, image and publication rules. Search rankings and AI citations are never guaranteed.
+
+Use these minimums for new publications and editorial revisions across the portfolio. Existing pages and posts below their applicable minimum remain on the editorial revision list until their body copy meets the standard.
+
 ## Isolation, recovery and persistent blockers
 
 Each source URL and item has its own bounded attempt and sanitized reason. One bad source must not stop later sources in the same item; one media/source/editorial item failure must not prevent other eligible items in the same invocation. Bound invocation time and candidate count. Retain each failure/attempt, dedup and pending issue after unrelated successes. Transient failures use bounded backoff; three attempts require explicit reasoned recovery. Expired leases may be recovered only after checking whether the canonical already exists; never steal an active lease. Provider credential/global runtime/publishing failures and shared-site regressions are distinct global holds.
