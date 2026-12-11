@@ -48,7 +48,14 @@ try {
   fs.writeFileSync(target, page);
   if (route !== '/') fs.writeFileSync(path.join(dist, route + '.html'), page);
  };
- for (const route of routes) writePage(route, renderStaticPage(template, render(route), route));
+ for (const route of routes) {
+  const page = renderStaticPage(template, render(route), route);
+  if (route === '/blog' && process.env.VERCEL === '1') {
+   fs.writeFileSync(path.join(dist, 'journal-listing-base.html'), page);
+  } else {
+   writePage(route, page);
+  }
+ }
 
  // These territory lookup routes deliberately carry noindex in the client.
  // Generate an entry point for each actual record, so imaginary territories get a 404.

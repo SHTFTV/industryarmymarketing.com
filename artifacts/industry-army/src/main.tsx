@@ -7,6 +7,9 @@ import { installIamFloaterLoader } from "./lib/iamFloaterLoader";
 installIamFloaterLoader();
 
 const rootEl = document.getElementById("root")!;
+// The server includes fresh article links so they are available before hydration.
+// The journal's React view loads the same live articles into its existing grid.
+document.getElementById("iam-server-latest-journal")?.remove();
 const tree = (
   <HelmetProvider>
     <App />
