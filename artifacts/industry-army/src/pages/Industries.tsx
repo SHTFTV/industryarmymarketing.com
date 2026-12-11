@@ -1,10 +1,16 @@
 import Layout from "@/components/Layout";
+import Seo from "@/components/Seo";
 import PageHeader from "@/components/PageHeader";
 import { motion } from "framer-motion";
 import { domains } from "@/data/domains";
 
 const Industries = () => (
   <Layout>
+    <Seo
+      title="Industry Domain Directory | Industry Army Marketing"
+      description="Browse Industry Army Marketing’s domain directory by trade and industry, including construction, health, real estate, and lifestyle."
+      path="/industries"
+    />
     <PageHeader
       eyebrow="The IAM Network"
       title="150+ Premium"

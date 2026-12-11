@@ -39,8 +39,16 @@
       "destination": "/api/journal-article?slug=:slug"
     },
     {
-      "source": "/((?!api/).*)",
-      "destination": "/"
+      "source": "/(admin/service-leads|sync-account|admin/login|admin/leads|admin/proposals|admin/ppp-requote|admin/blog|admin/submission-log|pwa-check|rss-preview|domain-setup|security-findings)",
+      "destination": "/iam-client-shell"
+    },
+    {
+      "source": "/seo-audit/:id",
+      "destination": "/iam-client-shell"
+    },
+    {
+      "source": "/services/:slug/thank-you",
+      "destination": "/iam-client-shell"
     }
   ],
   "functions": {

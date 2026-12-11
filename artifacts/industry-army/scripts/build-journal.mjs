@@ -2,10 +2,12 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import path from 'node:path';
 import {createServer} from 'vite';
+import { renderStaticPage } from './render-static-page.mjs';
 const root=process.cwd(),dist=path.join(root,'dist');
 let journal=JSON.parse(fs.readFileSync(path.join(root,'src/data/buildJournal.json'),'utf8'));
 const markets=JSON.parse(fs.readFileSync(path.join(root,'src/data/seoMarkets.json'),'utf8'));
 const template=fs.readFileSync(path.join(dist,'index.html'),'utf8');
+fs.writeFileSync(path.join(dist,'iam-client-shell.html'), template);
 fs.writeFileSync(path.join(dist,'journal-runtime-shell.html'),
  template.replace('<div id="root"></div>','<div id="root" data-journal-runtime-shell></div>'));
 globalThis.localStorage={getItem:()=>null,setItem:()=>{},removeItem:()=>{}};
@@ -28,17 +30,35 @@ try {
  }
  fs.writeFileSync(path.join(dist,'publication-results.json'),JSON.stringify({schemaVersion:1,events:[...receiptEvents.values()].sort((a,b)=>Date.parse(a.publishedAt)-Date.parse(b.publishedAt)),scope:'Actual retained sole-publisher verification receipts; legacy articles without receipts are not fabricated as newly verified.',imageNote:'Image URL/credit comes from current canonical content; current visual compliance is checked separately.'}));
 
- for(const route of ['/', '/eyespyr', '/contractors', '/snow-removal-marketing', '/steel-stud-drywall-marketing', '/mission', '/dofollow-backlinks', '/guest-post', '/contact', '/network', '/how-it-works', '/blog', '/brand-creation-management-vancouver','/seo','/seo/united-states',...markets.map(m=>'/seo/'+m.slug),...journal.map(p=>'/blog/'+p.slug)]) {
-  const {html,head}=render(route);
-  const headHtml=['title','meta','link','script'].map(k=>head?.[k]?.toString()||'').join('');
-  let page=template.replace(/<title>[\s\S]*?<\/title>/,'').replace(/<meta\b[^>]*(?:name="description"|property="og:[^"]+"|name="twitter:[^"]+")[^>]*>/g,'').replace(/<link\b[^>]*rel="canonical"[^>]*>/g,'');
-  page=page.replace('</head>',headHtml+'</head>');
-  page=page.replace('<div id="root"></div>','<div id="root">'+html+'</div>');
-  const target=route==='/'?path.join(dist,'index.html'):path.join(dist,route,'index.html');
-  fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,page);
-  if(route!=='/') fs.writeFileSync(path.join(dist,route+'.html'),page);
- }
  let sitemap=fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8');
+ const sitemapRoutes = [...sitemap.matchAll(/<loc>https:\/\/www\.industryarmymarketing\.com(\/[^<]*)<\/loc>/g)].map(([, route]) => route);
+ // Blog articles and contractor territory lookups have their own serving paths.
+ const editorialRoutes = sitemapRoutes.filter(route => !/^\/(blog\/|contractors\/)/.test(route));
+ const routes = new Set([
+  ...editorialRoutes, '/eyespyr', '/contractors', '/snow-removal-marketing',
+  '/steel-stud-drywall-marketing', '/mission', '/dofollow-backlinks',
+  '/guest-post', '/contact', '/network', '/how-it-works', '/blog',
+  '/brand-creation-management-vancouver', '/seo', '/seo/united-states',
+  '/case-studies', '/weddings-ecosystem', '/sitemap', '/ai-indexing-audit', '/seo-audit',
+  ...markets.map(m => '/seo/' + m.slug), ...journal.map(p => '/blog/' + p.slug),
+ ]);
+ const writePage = (route, page) => {
+  const target = path.join(dist, route, 'index.html');
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  fs.writeFileSync(target, page);
+  if (route !== '/') fs.writeFileSync(path.join(dist, route + '.html'), page);
+ };
+ for (const route of routes) writePage(route, renderStaticPage(template, render(route), route));
+
+ // These territory lookup routes deliberately carry noindex in the client.
+ // Generate an entry point for each actual record, so imaginary territories get a 404.
+ const territoryShell = template.replace('</head>', '<meta name="robots" content="noindex"></head>');
+ for (const file of fs.readdirSync(path.join(root, 'src/data/contractors'))) {
+  const record = /^([a-z0-9-]+)__([a-z0-9-]+)\.ts$/.exec(file);
+  if (record) writePage('/contractors/' + record[1] + '/' + record[2], territoryShell);
+ }
+ fs.writeFileSync(path.join(dist,'404.html'),
+  renderStaticPage(template, render('/__iam-not-found'), null));
  if(!sitemap.includes('https://www.industryarmymarketing.com/brand-creation-management-vancouver'))sitemap=sitemap.replace('</urlset>','<url><loc>https://www.industryarmymarketing.com/brand-creation-management-vancouver</loc></url></urlset>');
  for(const route of ['/eyespyr','/contractors','/snow-removal-marketing', '/steel-stud-drywall-marketing','/mission','/dofollow-backlinks', '/guest-post','/contact','/network','/how-it-works','/seo','/seo/united-states',...markets.map(m=>'/seo/'+m.slug)]){const u='https://www.industryarmymarketing.com'+route;if(!sitemap.includes('<loc>'+u+'</loc>'))sitemap=sitemap.replace('</urlset>',`<url><loc>${u}</loc></url></urlset>`);}
  for(const p of journal) {

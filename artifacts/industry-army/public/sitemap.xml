@@ -176,11 +176,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.industryarmymarketing.com/niches/steel-stud</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.industryarmymarketing.com/niches/mining-logistics</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -229,21 +224,6 @@
     <loc>https://www.industryarmymarketing.com/cities/kelowna</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.industryarmymarketing.com/contractors/electricians/calgary</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.industryarmymarketing.com/contractors/plumbers/toronto</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.industryarmymarketing.com/contractors/roofers/vancouver-wa</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.industryarmymarketing.com/blog/open-letter-platforms-poisoning-ai-information-supply-chain</loc>
