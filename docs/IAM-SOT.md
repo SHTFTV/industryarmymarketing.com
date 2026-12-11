@@ -12,9 +12,19 @@ Repairing these prerequisites, maintaining healthy service, and the already auth
 
 The executable contract is operations/iam/build-contract.json. Shared MarkEtt operating-standard v2 must be pinned only after its actual interface/version is supplied and verified; until then shared-standard integration and delivered persistent alerting are explicitly unproven. Do not invent a compatible endpoint or write shared owner files.
 
-## Existing sole publisher and finite state
+## Prepared Git releases and legacy generation
 
-Use only .github/workflows/iam-publisher.yml and scripts/iam/run.py, concurrency group iam-publish. The current cloud shared lease and finite campaign authority are operations/iam/state.json. Historical SQLite/toolkit instructions remain provenance and must not create a second writer or reseed current state. Preserve all withdrawn, claimed, failed, pending and verified history and exact expected-head non-force Git pushes. At most one verified release per 3600 seconds. The 20:30 America/Vancouver verified-release journal retains priority. The existing sole workflow polls every five minutes, while the shared lease still enforces at least 3600 seconds between verified publications. A held scheduled poll is read-only: skip browser/model/deployment work and retain the GitHub run receipt without generating a Vercel deployment. Polling is not proven continuous uptime.
+Approved and fully prepared IAM articles with credited images use the
+`iam-prepared-posts.yml` workflow and the Git queue documented in
+[BUILD-JOURNAL.md](BUILD-JOURNAL.md). This lane publishes at most one due
+article per run at minute 7 and 37, through the existing Vercel project.
+An unresolved release is verified again before the next article is published.
+It does not write to the Supabase queue or move posts from it automatically.
+
+The paused generation workflow retains its historical state in
+`operations/iam/state.json`. Preserve all withdrawn, claimed, failed, pending and
+verified history. Use non-force Git pushes. SQLite/toolkit instructions remain
+historical provenance.
 
 Load this canonical SOT and operations/iam/policy.json from the actual checkout on each cycle. Record exact commit, rule paths and SHA256 in run and attempt receipts; compare latest canonical main rules again before source publication. A changed SOT fences the old attempt. A missing rule or unavailable canonical check is a visible global block.
 
@@ -56,7 +66,10 @@ Connection requirements and non-secret ownership/status are recorded in this exi
 
 ### Worker
 
-The existing .github/workflows/iam-publisher.yml and scripts/iam/run.py remain the sole publisher, with the existing finite state, shared lease and 3600-second release interval. Its repository-scoped writer credential and selected model are used only by that role. GitHub source mutation, actual generation/audit, Vercel source binding and live verification require their own evidence. Previous access receipts become stale when approved rule hashes change; the existing verifier must obtain fresh proof. Guest-interest intake is a separate promised application flow, not authority for another article writer.
+The prepared-post workflow releases reviewed articles using the default repository
+token. It does not call a generation provider. The legacy GitHub generation
+workflow stays paused. Supabase-backed articles continue to be read by the site.
+Each workflow records its own publication and production verification evidence.
 
 ### Visual checker
 

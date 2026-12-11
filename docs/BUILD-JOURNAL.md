@@ -6,6 +6,16 @@ Add future build-journal entries to artifacts/industry-army/src/data/buildJourna
 
 The journal is merged into the ordinary blog archive without relying on database rows, ranked in the homepage's four latest dated cards, and prerendered at build time alongside / and /blog. Existing archive content stays intact. scripts/build-journal.mjs includes journal URLs in sitemap.xml and rss.xml. For daily publishing, append a substantive entry and its assets; do not rerun historical local preparation scripts or regenerate old dates.
 
+For a scheduled prepared release, place the reviewed journal article in
+`operations/iam/prepared-posts/<slug>/post.json` with `status: approved`, an ISO
+`releaseAt` with a time zone, the stable batch article ID, and the SHA-256 of the
+credited `featured.jpg` beside it. The files stay outside the public output
+until the IAM prepared-posts workflow moves one due article into the published
+journal. GitHub checks twice an hour. Each run verifies its article, credited
+image, journal link, RSS and sitemap on the production site before marking the
+package released. Supabase and Drive are optional upstream sources for this
+path. Drive exports can be reviewed and committed through the same package format.
+
 Build from the workspace root with pnpm run build. Current pnpm-workspace.yaml excludes Mac native binaries; those were supplied locally for preview only. Production Linux settings and lockfile were retained. Preview dist using a local static server and verify actual custom-domain production after publishing. Inspect desktop and 390px phone, images/captions, links, business cards, OG/canonical/schema, journal discovery, and the preserved original IAM YouTube film. Do not submit the enquiry form or claim inbox delivery unless separately tested with authorization.
 
 Daily heartbeat: IAM daily build journal, 8:30 p.m. America/Vancouver. Record actual published URL and source evidence in a local ledger. Only describe releases as live after verification. Clearly distinguish beta, planned work, concepts, pending distribution and practical lessons. The October 25 launch has four articles about verified recent work, not four new product launches. PlowWow advanced scanning, AR, billing and bylaw features remain planned or under evaluation.

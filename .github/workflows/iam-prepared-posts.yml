@@ -1,0 +1,54 @@
+name: IAM prepared posts
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/iam-prepared-posts.yml'
+      - 'scripts/iam/release_prepared.py'
+      - 'operations/iam/prepared-posts/**/featured.jpg'
+      - 'operations/iam/prepared-posts/**/post.json'
+permissions:
+  contents: write
+concurrency:
+  group: iam-prepared-posts
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      IAM_PREPARED_RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Publish the next due prepared article
+        id: release
+        run: |
+          slug="$(python3 scripts/iam/release_prepared.py prepare)"
+          echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          if [ -z "$slug" ]; then
+            echo "No approved article is due."
+            exit 0
+          fi
+          git config user.name "Industry Army Marketing"
+          git config user.email "frameinsteel@gmail.com"
+          git add artifacts/industry-army/src/data/buildJournal.json artifacts/industry-army/public/journal/prepared/
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish IAM prepared article $slug"
+            git push origin HEAD:main
+          fi
+      - name: Verify the production release
+        if: steps.release.outputs.slug != ''
+        env:
+          RELEASE_SLUG: ${{ steps.release.outputs.slug }}
+        run: |
+          python3 scripts/iam/release_prepared.py verify "$RELEASE_SLUG"
+          git add "operations/iam/prepared-posts/$RELEASE_SLUG/post.json"
+          git commit -m "Verify IAM prepared article $RELEASE_SLUG"
+          git push origin HEAD:main

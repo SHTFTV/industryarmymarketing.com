@@ -27,13 +27,21 @@ export default async function handler(request, response) {
   let rows, base;
   try {
     [rows, base] = await Promise.all([
-      fetchNetworkRows(fields, AbortSignal.timeout(4000)),
+      fetchNetworkRows(fields, AbortSignal.timeout(4000)).catch(error => {
+        if (canonical !== '1') throw error;
+        return null;
+      }),
       canonical === '1'
         ? readBuiltAsset(`/journal-base-${format}.xml`, format === 'rss' ? '<rss ' : '<urlset ')
         : '',
     ]);
   } catch {
     return response.setHeader('Cache-Control', 'no-store').status(503).end();
+  }
+  if (rows === null) {
+    response.setHeader('Cache-Control', 'no-store');
+    response.setHeader('Content-Type', format === 'rss' ? 'application/rss+xml; charset=utf-8' : 'application/xml; charset=utf-8');
+    return request.method === 'HEAD' ? response.status(200).end() : response.status(200).send(base);
   }
 
   const now = Date.now();
