@@ -1,6 +1,6 @@
 {
   "id": "IAM150-001",
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-11T22:40:24+00:00",
   "manuscriptSha256": "10a2a7846800a7a6bde862439d1e6534f6c4353b5af8a966033fb63f7b040b89",
   "mediaSha256": "5f082bc47f8bba5bc62430e99721905b0a90f3cf504339d2947347f4ce2807b4",
@@ -169,5 +169,9 @@
         }
       ]
     }
-  }
+  },
+  "verifiedAt": "2026-12-11T22:43:11.948851+00:00",
+  "publishedAt": "2026-12-11T22:41:45+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-profile-seo-build-an-evidence-checklist-buyers-can-use",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/48891300939"
 }
