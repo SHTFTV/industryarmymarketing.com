@@ -1,6 +1,168 @@
 [
   {
     "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Colin Hamilton",
+    "contactBusiness": "iam",
+    "slug": "contractor-profile-seo-build-an-evidence-checklist-buyers-can-use",
+    "title": "Contractor Profile SEO: Build an Evidence Checklist Buyers Can Use",
+    "cardTitle": "Contractor Profile SEO: Build an Evidence Checklist Buyers Can Use",
+    "excerpt": "Contractor profile SEO begins with the question a buyer is trying to answer, rather than a list of credibility adjectives. This article shows how a marketing team can turn business evidence into a useful service profile, decide which supporting explanations deserve pages and prepare a bounded beta application.",
+    "metaDescription": "A practical contractor profile SEO checklist for supporting service claims, showing useful buyer evidence and setting honest limits.",
+    "imageAlt": "Editorial illustration of a contractor claim register connecting service scope, a supporting work plan and the public limits of the claim.",
+    "imageCaption": "Editorial illustration by Industry Army Marketing. The example explains a claim register for a contractor profile.",
+    "faqs": [
+      {
+        "q": "What is the first document a contractor should prepare?",
+        "a": "Start with a claim register: the exact statement, its scope, supporting record, responsible person and review trigger. It tells the reviewer what a document is meant to support."
+      },
+      {
+        "q": "Does a project photograph prove that the work meets a standard?",
+        "a": "A photograph has a limited field of view and context. Describe what it demonstrates and use appropriate project records and qualified review for conclusions the image cannot establish."
+      },
+      {
+        "q": "Should the public profile include every supporting document?",
+        "a": "No. Keep the evidence needed for review, and separately decide which public extracts are useful and permitted. Remove unnecessary personal, client and operational information."
+      },
+      {
+        "q": "How often should profile claims be reviewed?",
+        "a": "Use a field-specific schedule and change triggers. Availability, contact details, qualifications and historical examples have different freshness needs."
+      },
+      {
+        "q": "Does evidence preparation guarantee better search results?",
+        "a": "No. It can make information more useful and consistent, but indexing, rankings, enquiries and sales are separate outcomes that must be measured."
+      },
+      {
+        "q": "Does a beta application mean the business is approved?",
+        "a": "No. It is an application to participate in a proposed testing process. Acceptance, checks, professional decisions and any future labels must be explained separately."
+      }
+    ],
+    "richContent": {
+      "intro": "Contractor profile SEO begins with the question a buyer is trying to answer, rather than a list of credibility adjectives. This article shows how a marketing team can turn business evidence into a useful service profile, decide which supporting explanations deserve pages and prepare a bounded beta application.\n\nA contractor profile becomes useful when it helps a buyer decide what to ask next. A slogan such as trusted local experts cannot tell a facilities manager whether the business can survey an occupied building, handle the requested material, or produce an intelligible handover record. Evidence does not require publishing an entire job file. It requires making a small number of important statements specific, keeping the supporting records, and describing the limits of what those records establish.\n\nThis guide proposes a contractor profile evidence checklist for businesses considering beta participation with Industry Army Marketing and the related EyeSpyR pathway. It is a practical information design exercise. It does not describe a completed EyeSpyR verification service, promise independent background checks, or turn a business profile into an approval. The business remains responsible for its statements and for checking which permissions and professional requirements apply to its work.",
+      "sections": [
+        {
+          "heading": "Begin with the decision the buyer is making",
+          "paragraphs": [
+            "Choose a real type of enquiry before assembling documents. A property manager comparing recurring maintenance vendors needs different information from a manufacturer seeking an installer for one specialised component. Write the decision in ordinary language: can this business assess the existing condition, explain what it will do, identify what requires another party, and provide records that the buyer can use afterwards? That sentence becomes the profile's organising question.",
+            "For a hypothetical commercial door service business, useful distinctions might include adjustment, closer replacement, hardware sourcing, powered operator coordination, and referral of structural alterations. Listing all five as a single all door services claim hides the boundaries. A profile that identifies the actual services and their assessment requirements gives the reader a way to describe the job accurately. It also reduces the need for office staff to undo an overbroad promise during the first call.",
+            "Avoid starting with the number of fields a platform can accept. Begin with the minimum evidence needed for a sensible conversation. A concise public profile can link to a more detailed service explanation without exposing client names, access arrangements, signatures, account numbers, or confidential pricing. Internal completeness and public disclosure are separate design decisions."
+          ]
+        },
+        {
+          "heading": "Create a claim register before a document folder",
+          "paragraphs": [
+            "List each proposed public claim in its own row. Include the exact wording, the service it refers to, the person responsible for it, and the material that supports it. A document folder on its own cannot show whether a particular certificate supports a company claim, an individual qualification, or only a training attendance statement. Connecting the record to the words prevents documents from acquiring a broader meaning as they move between sales and marketing.",
+            "Use simple states such as proposed, evidence received, reviewer question, approved for this wording, withdrawn, and review due. These are recommended editorial states, not claims about a product's current workflow. An approval should identify the wording and scope that were reviewed. If the wording changes from experienced with one model family to services every manufacturer, the earlier review should not silently cover the new sentence.",
+            "A useful register also includes a reason for withholding a claim. The reason might be that an issuer's current record could not be checked, a client has not agreed to publication, or the evidence only describes a past employee's work. Those are different situations. Keeping the distinction helps the business correct the real problem instead of treating every missing item as an invitation to upload another file."
+          ]
+        },
+        {
+          "heading": "Establish who is making the statement",
+          "paragraphs": [
+            "Record the trading name the buyer sees and the business entity that will issue the quote or agreement. If those differ, explain the relationship in language the buyer can understand. Check the contact email, telephone routing, and website ownership with someone authorised to speak for the business. Do not ask an applicant to publish a personal identification document merely to make the profile appear thorough.",
+            "Include the identity of the profile's operational owner inside the working record. The public page may use a role such as service coordinator, while the internal record identifies who can confirm changes. A marketing agency can prepare a description, but it should not have to guess whether a service remains available or who is entitled to approve a manufacturer affiliation claim.",
+            "For a business operating several brands, map the services and contact routes to the relevant brand. Buyers should not have to infer whether a different name on the quotation is expected. A clear explanation is often more useful than a badge. The intended outcome is a coherent identity trail, with sufficient information for a buyer to ask questions, rather than a public collection of sensitive documents."
+          ]
+        },
+        {
+          "heading": "Describe capability through bounded tasks",
+          "paragraphs": [
+            "Replace broad capability labels with the tasks that make them meaningful. For a hypothetical pump service provider, distinguish site assessment, component supply, removal, installation coordination, start-up support, and ongoing maintenance. State which tasks the business performs directly and which depend on a specialist, manufacturer or separate agreement. The profile should make the division legible before the buyer shares a detailed project brief.",
+            "Attach evidence appropriate to the task. A dated service report may support a statement that the team has performed a particular maintenance activity. It does not by itself establish design authority, current authorisation from a manufacturer, or suitability for every application. A photograph can show an item present at a job without proving the quality of concealed work. Explain what an example demonstrates and leave unsupported conclusions out.",
+            "Ask the technical reviewer to identify a disqualifying condition as well as an ideal job. Perhaps equipment must be isolated by the owner's contractor, roof access must be arranged, or a model must be inspected before parts can be selected. These limitations help a buyer self-screen. A limitation stated early can save more wasted effort than another unqualified assurance of expertise."
+          ]
+        },
+        {
+          "heading": "Use qualifications as scoped records",
+          "paragraphs": [
+            "For each qualification or affiliation, capture the holder, issuer, identifier where appropriate, covered activity, relevant dates, and the route used to check it. Keep personal details out of public extracts unless there is a specific reason and suitable permission to publish them. Distinguish an individual credential from a company status and a training course from an authorisation to perform work.",
+            "When an official public register exists, a reviewer can record the result of checking the relevant entry and the date of that check. If no appropriate public lookup exists, record how the evidence was assessed rather than writing independently verified. The absence of a convenient online search is not proof that a document is invalid; equally, receiving a scanned document is not enough to claim that an issuer confirmed it.",
+            "Define a change trigger. Renewal, a departing employee, a manufacturer ending a relationship, or a business moving into a new scope may require review before the ordinary calendar date. A profile owner should know which statement depends on each qualification so that a change can withdraw the affected claim without obscuring unrelated, still-supported information."
+          ]
+        },
+        {
+          "heading": "Make project examples representative and public safe",
+          "paragraphs": [
+            "Choose an example because it demonstrates a useful task or constraint. State the business's actual role, the broad type of project, the approximate period where appropriate, and the evidence available. Avoid identifying a customer or property by implication when the public story does not require that detail. A blurred name on one page may not protect privacy if a distinctive photograph, date and location identify the project elsewhere.",
+            "Separate three records: the work record, the permission to publish, and the public narrative. The work record explains what happened. The permission record explains what may be shared and where. The narrative is the selected explanation the reader sees. Combining them in one uncontrolled file makes it easy to publish more than the client expected or to lose the basis for a later correction.",
+            "A hypothetical maintenance example might explain how an access restriction changed the survey sequence and how the final report separated completed tasks from recommendations. It should be labelled as hypothetical if no documented client project underlies it. An illustrative scenario can teach the process without pretending to be a testimonial or implying results that a real customer never reported."
+          ]
+        },
+        {
+          "heading": "Treat freshness as a property of the claim",
+          "paragraphs": [
+            "Different statements age in different ways. A founding year may change only when a historical error is corrected. A contact route can stop working tomorrow. Rental availability can change during the day. A qualification may have a defined expiry date. Giving every field the same annual review rule creates a false sense of consistency while ignoring the facts most likely to mislead a reader.",
+            "Use a field-level review plan with an owner and a trigger. Confirm contact routes after staffing changes; check service descriptions after changes in equipment or scope; review project permission when a client asks for a correction; and assess time-sensitive affiliations at their relevant change points. These are operating suggestions, not a universal regulatory retention schedule.",
+            "The public wording should reflect the strength of the check. Business supplied, document reviewed, issuer record checked, and last confirmed by business describe different evidence paths. A date without an explanation can imply more than occurred. Prefer a short, precise note over an attractive status indicator whose meaning the buyer cannot discover."
+          ]
+        },
+        {
+          "heading": "Design correction before adding a trust label",
+          "paragraphs": [
+            "A credible profile needs a way to handle a wrong statement. Identify who receives a correction request, how the disputed wording is found, and who can decide whether to suspend it during review. Keep enough history to understand what changed, while limiting access to any personal or confidential supporting material. A correction process should not require the complainant to provide unrelated private documents.",
+            "Test the process with a harmless rehearsal. Ask an authorised colleague to report that a service is no longer offered. Measure whether the report reaches the profile owner, whether related page copy is identified, and whether the revised wording is checked on the public page. The test is about the business's editorial process. It does not establish that any particular external platform offers these functions.",
+            "Do not make a profile score stand in for this explanation. If a future beta tests labels or evidence states, the business should ask what each label means, who makes the decision, what is excluded, how disputes are handled, and whether the label expires. A reader should not have to infer that a marketing term means a safety finding, insurance decision or government approval."
+          ]
+        },
+        {
+          "heading": "Connect better evidence to useful SEO decisions",
+          "paragraphs": [
+            "The reason to organise evidence for search is to answer the visitor's question accurately. [Google's people-first guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks publishers to consider whether content is useful and original; its [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) also address low-value scaled and doorway content. The practical implication for this checklist is to publish service detail when there is a real distinction to explain, rather than turning every combination of service and location into a page.",
+            "For the hypothetical door business, one well-supported explanation of the survey and handover process may serve readers better than dozens of nearly identical neighbourhood profiles. A separate page becomes useful when the work, access constraints, buyer decision or evidence materially changes. This is an editorial eligibility rule, not a prediction about ranking. Neither a large profile inventory nor structured data guarantees visibility, enquiries or sales.",
+            "Assess results with business questions: are enquiries more accurately scoped, do buyers understand the next step, are staff receiving fewer requests for services the company does not provide, and can a reviewer trace important claims? Define those measures before a beta begins. Record the observation period and limitations instead of presenting an isolated good enquiry as proof that the process caused growth."
+          ]
+        },
+        {
+          "heading": "Prepare an application that tests the evidence process",
+          "paragraphs": [
+            "A business interested in the beta can begin with one representative service and a small, permission-checked evidence pack. Explain why that service is difficult for buyers to compare, identify a person who can answer factual questions, and name the record that changes most often. Describe the review effort the business can realistically support. A beta needs participants willing to test corrections and limitations, as well as participants with impressive photographs.",
+            "Apply as a beta business through IAM's existing verified intake when the publisher supplies that destination. EyeSpyR's canonical destination is https://eyespyr.com/; it is a related beta pathway, not evidence that document intake, checks or badges are operational. TALC at https://talc.tv/ may be relevant to a separately scoped project explanation. InsuranceBrokers.io is another related pathway where appropriate, with any professional advice and acceptance remaining separate. Applying does not mean acceptance, certification, insurance approval or a promise of leads.",
+            "Before submission, have the business owner and a service reviewer read the public description without the supporting folder open. They should be able to tell what the business does, what it excludes, which examples are illustrative, and how a buyer can ask a precise next question. Then open the folder and check that each important statement has an understandable basis. That final comparison is the core discipline: useful words first, evidence attached to their actual meaning, and an honest route for changing either when circumstances change."
+          ]
+        },
+        {
+          "heading": "Turn the evidence checklist into a search brief",
+          "paragraphs": [
+            "Choose one primary search intent for the profile: a buyer comparing whether the contractor can assess and deliver a defined service. Write the page brief around that decision, then map each supporting claim to the evidence register. The checklist is an SEO research input because it reveals what the business can explain specifically; it should not become a public dump of documents or a list of credentials detached from the service.",
+            "Plan a clear relationship between the main profile and deeper explanations. The profile can summarise the service boundary and link to a substantial assessment or handover guide where the buyer needs detail. Avoid creating a separate indexable page for every record. Many evidence items belong inside one coherent explanation because the visitor is making one decision.",
+            "Review the finished page against the actual query. Does its title describe the service question? Does the opening answer who the profile is for? Can the reader find scope, limitations and the next step without interpreting internal status codes? Record these editorial checks before measuring search traffic. Better evidence can improve the usefulness of the page, but the beta should test that proposition through observations rather than treating more documents as a ranking mechanism."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "label": "Google Search Central: people-first content"
+        },
+        {
+          "href": "https://developers.google.com/search/docs/essentials/spam-policies",
+          "label": "Google Search Central: spam policies"
+        },
+        {
+          "href": "https://competition-bureau.canada.ca/en/deceptive-marketing-practices",
+          "label": "Competition Bureau: deceptive marketing practices"
+        }
+      ]
+    },
+    "image": "/journal/prepared/contractor-profile-seo-build-an-evidence-checklist-buyers-can-use.jpg",
+    "ogImage": "/journal/prepared/contractor-profile-seo-build-an-evidence-checklist-buyers-can-use.jpg",
+    "ogImageAlt": "Editorial illustration of a contractor claim register connecting service scope, a supporting work plan and the public limits of the claim.",
+    "publishedAt": "2026-12-11T22:41:45+00:00",
+    "date": "December 11, 2026",
+    "preparedQueueId": "IAM150-001"
+  },
+  {
+    "brand": "Industry Army Marketing",
     "trade": "Landscaping marketing",
     "tradeShort": "landscaping marketing",
     "plural": "businesses",
