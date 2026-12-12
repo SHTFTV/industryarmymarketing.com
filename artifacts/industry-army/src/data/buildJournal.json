@@ -1,6 +1,137 @@
 [
   {
     "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Colin Hamilton",
+    "contactBusiness": "iam",
+    "slug": "contractor-seo-reporting-qualified-estimates",
+    "title": "Contractor SEO Reporting That Counts Qualified Estimates",
+    "cardTitle": "Contractor SEO Reporting That Counts Qualified Estimates",
+    "excerpt": "Track contractor SEO from search visibility to qualified estimates. Use a Burnaby concrete repair example, a scorecard and a clear follow-up process.",
+    "metaDescription": "Track contractor SEO from search visibility to qualified estimates. Use a Burnaby concrete repair example, a scorecard and a clear follow-up process.",
+    "imageAlt": "Editorial illustration. Search Visibility: Compare the searches and pages your buyers can actually find. Received Inquiry: Confirm the office received the message or spoke to the caller. Accepted Estimate: Record the estimator’s job-fit decision and next action.",
+    "imageCaption": "Editorial illustration by Industry Army Marketing.",
+    "faqs": [
+      {
+        "q": "What is a qualified contractor SEO lead?",
+        "a": "It is a contact your company can evaluate against a written definition of suitable work. A realistic definition covers job type, working area, buyer role and an agreed next step."
+      },
+      {
+        "q": "Should a call button click count as an inquiry?",
+        "a": "Track the click for website usability. Confirm actual calls and estimating outcomes through the office intake system before counting them as inquiries."
+      },
+      {
+        "q": "Which date range is useful for local contractor SEO reporting?",
+        "a": "Compare operationally similar periods, then make a note of holidays, service pauses or unusual projects. Small numbers are easier to interpret across several periods."
+      },
+      {
+        "q": "Do we need a CRM to start?",
+        "a": "A protected intake register can work when it has unique records, a status, an owner and a reason for closure. Access should match the sensitivity of customer details."
+      },
+      {
+        "q": "Can Search Console identify the exact keyword a particular customer used?",
+        "a": "Use Search Console to study aggregate groups and pages. It omits some queries and does not give an individual visitor-to-customer record."
+      },
+      {
+        "q": "What should we change when traffic goes up and valuable requests stay flat?",
+        "a": "Test the visitor’s route and review recent intake reasons. Change the earliest step where the evidence shows a problem, then record what you expect to improve."
+      }
+    ],
+    "richContent": {
+      "intro": "**Quick answer.** Give each contractor landing page one buyer decision to support. Compare which searches brought people to the page, which inquiries your system actually received, and which of those inquiries your estimator accepted for follow-up. Use Search Console for aggregate search visibility, Analytics for measured site actions and your own inquiry register for job fit. Make changes based on the weakest step you can verify.\n\nAn increase in traffic is welcome when the additional visitors are people your business can help. For a contractor, however, the useful next step often comes days later. A facilities coordinator sends photos. An estimator confirms that the building is inside the service area. The property manager finds out whether the tenant can accept a temporary closure. Only then does an inquiry become a credible opportunity. A report that stops at form clicks asks the team to judge the website before anyone has reviewed the work it produced.\n\nConsider a hypothetical concrete repair business working in Burnaby. Its estimator takes on small commercial entrance, walkway and service-area repairs. The crew can stage work around occupants when the site permits it, and the company wants more inquiries in that category. Ordinary homeowner maintenance requests, materials-only orders and resurfacing outside its travel radius need different handling. The reporting job is to find out whether a useful commercial page makes it easier for the right property manager to put an assessable project in front of that estimator.",
+      "sections": [
+        {
+          "heading": "Define the estimating decision before you open a dashboard",
+          "paragraphs": [
+            "Write one sentence the estimator can use to explain what a qualified inquiry looks like. For the example business, it might read, “A property representative contacts us about an identifiable commercial concrete repair in our working area and has a contactable decision-maker and a realistic path to arrange a site review.” The team can agree what “identifiable” means. A location, a brief description and an approximate time frame might be enough for an initial call. Exact quantities can come later.",
+            "Separate temporary gaps from hard exclusions. A blurry picture is an information gap. A request to supply materials when the company only sells installation is an exclusion. A caller outside the service area may need a referral or a politely closed record. A larger repair that requires another discipline first may warrant an on-hold state, with a written dependency. If the team treats every missing measurement as a disqualification, it may discard valuable work before the estimator has an opportunity to review it.",
+            "Agree on the volume the estimator can handle. An office with one person booking visits has a different bottleneck from a company with several crews and a dedicated dispatcher. Measure whether the next steps fit the team’s capacity. A page that reduces repeated scope calls may improve the business even if the total number of incoming messages stays level. Include that kind of benefit in the weekly discussion, with an example that the estimator can confirm."
+          ]
+        },
+        {
+          "heading": "Give the page enough information to produce an assessable inquiry",
+          "paragraphs": [
+            "Start with the visitor’s decision. A property manager who found a damaged threshold needs to know whether the contractor works in occupied commercial buildings, what information helps someone assess the request, and when a site review becomes necessary. Bring those answers near the top. A few sentences about access, areas served and how the request is reviewed can do more for that person than a long opening about the company.",
+            "Make the first contact easy. A short form might ask about municipality, property type, affected area, an ideal work window and a way to reply. Offer a way to share photos if the site allows it, and tell the sender what each view helps the estimator see. One wide photo can show how occupants approach the door. A second can show the damaged area in context. Provide an alternative when building policy prevents photography.",
+            "Decide which action is worth measuring. A person can click a quote button, begin a form and leave. Another can call the office using a number they wrote down yesterday. Keep the click or form start as a usability signal where helpful. Mark receipt or successful completion separately so a navigation click cannot look like an inquiry. On the website, confirm that a successful submission generates a single event even if the person refreshes a confirmation page."
+          ]
+        },
+        {
+          "heading": "Keep search visibility, site actions and business results separate",
+          "paragraphs": [
+            "In Google Search Console, filter the Search results Performance report to the exact landing page. Compare a recent period with a similarly useful earlier period. Read impressions and clicks together, then inspect the query groups visible for that page. A group such as concrete repair plus an industrial or commercial qualifier suggests one kind of intent. An increase in do-it-yourself searches points in a different direction. Google omits some query details for privacy, so a visible query table is a sample of the searches you can examine. [Google Search Console dimensions and data groupings](https://support.google.com/webmasters/answer/17011259?hl=en-UM)",
+            "Analytics answers a different question. Decide what an observable online lead event means and document what fires it. Google provides the recommended GA4 event `generate_lead` for initial lead acquisition. If your site can verify completed forms, use the event for that success and test confirmation behavior. A phone link click can inform design decisions. The office still needs to confirm whether a conversation happened and whether the caller wanted an estimate. [Google Analytics recommended events](https://developers.google.com/analytics/devguides/collection/ga4/reference/events?hl=en)",
+            "Give the intake register a small number of status choices. Record that an inquiry was received, reviewed, qualified, estimated or closed, with an owner and a reason where appropriate. Use your business systems for private customer details. Analytics event names, parameters and web addresses should avoid exposing names, phone numbers, emails and other information your analytics provider restricts. Check form URLs, optional upload names and campaign links as well as explicit event parameters. [Google Analytics guidance on avoiding personally identifiable information](https://support.google.com/analytics/answer/6366371)",
+            "Avoid joining aggregate search-query data to individual customer records. A weekly view can show both sources and leave the boundary clear. On a qualified request, staff might record “website form” when that is known and “organic search” only when the measurement supports it. Keep an unknown source column. Marking some records unknown gives the manager a clearer picture than defaulting every browser submission to SEO."
+          ]
+        },
+        {
+          "heading": "Read a simple report with real decision rules",
+          "paragraphs": [
+            "A workable weekly scorecard fits on one screen. Start with the landing page, the reporting dates and a short note about unusual conditions such as holidays, service pauses or a site problem. Then record the evidence the team uses at each handoff.",
+            "| Signal | How to measure it | Question for the next meeting |\n| --- | --- | --- |\n| Search visibility | Search Console impressions and clicks for the exact page | Is Google showing the page for the kind of request we want? |\n| Website actions | Verified form completions and separately reported call clicks | Can a visitor reach the office without getting stuck? |\n| Inquiries received | Unique records in the intake system after duplicates are marked | How many real requests arrived? |\n| Qualified requests | Estimator confirms job fit and an agreed next step | Which requests moved beyond basic information gathering? |\n| Estimates sent | Quote or estimate entered with a date | Is follow-up or site access holding up the work? |",
+            "As an illustrative month, assume 140 search clicks, nine measured website form completions, eight unique form inquiries and four qualifying requests. The completed form signal can exceed the unique inquiry count if someone submits photos twice or if an event fires more than once. Investigate the reason before using either number as a conversion rate. Four qualified requests out of eight reviewed form inquiries means half of that reviewed group met the definition. If two calls were also qualified but their sources were unknown, report them separately.",
+            "Show the number or denominator beside every percentage. A jump from one qualified opportunity to two can look significant on a slide and still be too small for a meaningful campaign decision. On a business with longer sales cycles, report whether the inquiries advanced after the end of the month. A visitor who contacted the company on the last Friday might produce a quote in the next period. Split the question “how many leads came in?” from “what happened to those leads after review?”"
+          ]
+        },
+        {
+          "heading": "Use the pattern to choose one change",
+          "paragraphs": [
+            "When impressions grow and few people click, inspect whether the page title and summary match the work described by the visible search terms. A commercial contractor may be showing for a broad phrase such as “concrete crack repair” even though it wants facilities work. More specific information in the title, opening and project examples can help visitors understand the page quickly. Review a comparable period after the update and make a note of the change date.",
+            "When clicks and form starts look healthy but inquiries are sparse, test an ordinary visit on a phone. Look for a photo upload requirement that works poorly on mobile, a mandatory address field the manager cannot safely share at first contact, or an error message outside the visible part of the page. Ask staff whether the inquiry arrives by email, in a dashboard or both. A successful-looking form and a failed office handoff can coexist.",
+            "When inquiries arrive but qualification falls, read the intake notes. If a string of DIY or residential contacts came in, clarify the work the crew accepts and link to a more relevant route if one exists. If several promising managers report that they cannot disclose a site on first contact, give them a way to describe the building type and municipality, then arrange a more private handoff. Use the buyer’s words when they match the work. Leave addresses and identifying property notes out of marketing copy.",
+            "When qualification is steady and few estimates follow, look at response ownership. People can wait because the employee responsible for the visit never sees the intake queue. A clear disposition might show approved requests awaiting an access plan, direct line or scheduling decision. Solving that handoff will often tell you more than changing the colour of a quote button. Give each unresolved request a next owner and date before the team ends the meeting."
+          ]
+        },
+        {
+          "heading": "Put privacy and project proof into the weekly routine",
+          "paragraphs": [
+            "Commercial projects provide useful examples for a service page when permission and scope are clear. Photograph the approach, the affected surface and the finished area where possible. Ask which parts of the photo or drawing can be shown publicly. Record the actual scope, approved access arrangements and work sequence. Treat a sample as a single project with its own constraints. A successful short closure at one building gives a manager useful context, while a commitment for another building depends on its own conditions.",
+            "Keep a change log small enough to use. Record the URL, date, change, person responsible and expected signal. If a team simultaneously changes the title, adds a form and changes how calls are tracked, a report will struggle to identify which change mattered. Where possible, test one important change and leave the rest visible in the log. When urgent fixes have to happen together, state that in the next report so the team can interpret the results fairly.",
+            "Include one concrete question for the next round. A Burnaby crew might ask whether managers came ready with an address, a scope photo and an access contact. Another crew might ask whether visitors started with the correct service page or arrived through a general listing. Pick the question that will change how the estimator spends time. Then give marketing and the office a shared example when you review the answer.",
+            "Before sharing a new report, run a test inquiry using a clearly labelled internal record. Ask someone familiar with the office workflow to submit it from the service page, verify that the intake register receives it and tell you whether a second submission is recognised as a duplicate. Note how long it took for the office to see the message and which team member could take ownership. Keep the test out of the client lead totals. If email delivery or an integration fails, record what the tester saw on the screen and check where the record stopped. Repeat the test after the repair with a separate internal record. This gives the business a way to distinguish fewer enquiries from a tracking or delivery problem during the next reporting period.",
+            "Industry Army Marketing can use this scorecard as the starting point for a contractor SEO review. Bring one service page, a recent date range and the status counts your estimator trusts. A useful review ends with an owner for the next edit, a way to verify it, and a date to look at the result together. For a related page-planning example, see [local SEO for strata service companies](https://www.industryarmymarketing.com/blog/local-seo-for-strata-service-companies)."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Search Console, advanced filtering and comparison",
+          "href": "https://support.google.com/webmasters/answer/17011165?hl=en"
+        },
+        {
+          "label": "Google Search Console, dimensions and data groupings",
+          "href": "https://support.google.com/webmasters/answer/17011259?hl=en-UM"
+        },
+        {
+          "label": "Google Analytics, recommended events",
+          "href": "https://developers.google.com/analytics/devguides/collection/ga4/reference/events?hl=en"
+        },
+        {
+          "label": "Google Analytics, avoiding personally identifiable information",
+          "href": "https://support.google.com/analytics/answer/6366371"
+        }
+      ]
+    },
+    "image": "/journal/prepared/contractor-seo-reporting-qualified-estimates.jpg",
+    "ogImage": "/journal/prepared/contractor-seo-reporting-qualified-estimates.jpg",
+    "ogImageAlt": "Editorial illustration. Search Visibility: Compare the searches and pages your buyers can actually find. Received Inquiry: Confirm the office received the message or spoke to the caller. Accepted Estimate: Record the estimator’s job-fit decision and next action.",
+    "publishedAt": "2026-12-12T00:34:08+00:00",
+    "date": "December 11, 2026",
+    "preparedQueueId": "IAM-prepared-contractor-seo-reporting-qualified-estimates"
+  },
+  {
+    "brand": "Industry Army Marketing",
     "trade": "Industry publishing",
     "tradeShort": "Industry publishing",
     "plural": "businesses",
