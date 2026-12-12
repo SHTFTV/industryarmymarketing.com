@@ -1,0 +1,115 @@
+[
+  {
+    "id": "01-title-tags",
+    "date": "2026-12-14T09:00:00-08:00",
+    "channels": ["LinkedIn", "Instagram"],
+    "format": "Single graphic",
+    "title": "Fix the title before rewriting the page",
+    "caption": "Your homepage title should answer a buyer’s first question. Before: Home | Smith Plumbing. After: Commercial Plumbing in Burnaby | Smith Plumbing. This is an illustrative example. Use the service and location only when both describe what the page offers. Include emergency or 24/7 coverage only when the business can deliver it. Google may display a different title link, so keep the visible heading and page copy consistent too. What does your homepage title currently tell a new buyer?",
+    "short": "Homepage title: Home | Smith Plumbing → Commercial Plumbing in Burnaby | Smith Plumbing. Use a service and location you actually cover. Google may choose a different title link.",
+    "slides": [["BEFORE","Home | Smith Plumbing","AFTER","Commercial Plumbing in Burnaby | Smith Plumbing","Example title. Match the real service and location."]],
+    "source": ["https://developers.google.com/search/docs/appearance/title-link"]
+  },
+  {
+    "id": "02-case-study",
+    "date": "2026-12-15T09:00:00-08:00",
+    "channels": ["LinkedIn", "Instagram"],
+    "format": "Four-slide carousel",
+    "title": "One article was live. The journal still buried it.",
+    "caption": "Here’s an IAM site repair we verified ourselves. A fresh article was reachable at its direct URL but absent from the initial Build Journal HTML. We connected the listing to its current article source and kept the archive available during feed interruptions. After deployment, the live journal HTML linked to the article, both feeds listed it, and its canonical pointed to the correct page. These checks establish discovery and routing. Traffic impact has yet to be measured. When you publish a guide, can you find it from the parent page without searching for the exact title?",
+    "short": "IAM site repair: a new article loaded directly but was missing from the initial journal HTML. We fixed the listing and verified the article link, RSS, sitemap and canonical. Traffic impact is still unmeasured.",
+    "slides": [["THE SYMPTOM","The article loaded directly.","The main journal left it out."],["THE THREE CHECKS","Could we open the article?","Was it linked from the journal?","Did RSS and the sitemap list it?"],["THE FIX","Put fresh article links in the journal HTML.","Keep archive links available during an upstream outage."],["THE EVIDENCE","Live journal link verified.","RSS and sitemap entry verified.","Self-referencing canonical verified."]],
+    "source": ["https://www.industryarmymarketing.com/blog","https://www.industryarmymarketing.com/rss.xml","https://www.industryarmymarketing.com/sitemap.xml"]
+  },
+  {
+    "id": "03-word-count",
+    "date": "2026-12-16T09:00:00-08:00",
+    "channels": ["Instagram", "Facebook"],
+    "format": "Single graphic",
+    "title": "No magic SEO word count",
+    "caption": "A buyer looking for commercial drain service has decisions to make: Do you serve their location? Can you work around their operating hours? What happens after they call? Answer those before opening a word counter. A short page can be appropriate for a simple question. A complex buying decision may need considerably more detail. Give the page enough room to help someone act, then cut anything that does not help them decide. Save this for your next service-page review.",
+    "short": "There’s no magic SEO word count. Start with three buyer questions: Do you cover this location? Can you handle this scope? What happens after I call?",
+    "slides": [["NO MAGIC WORD COUNT","Who do you help?","What scope do you cover?","What happens after someone contacts you?"]],
+    "source": ["https://developers.google.com/search/docs/fundamentals/creating-helpful-content"]
+  },
+  {
+    "id": "04-homepage-audit",
+    "date": "2026-12-17T09:00:00-08:00",
+    "channels": ["LinkedIn", "Instagram"],
+    "format": "Screen-recording script and cover",
+    "title": "A homepage audit in 60 seconds",
+    "caption": "Try this on your own homepage. Open it on your phone and check three things: can you identify the service, can you see who it’s for, and can you take the next step? Then run PageSpeed Insights and flag the slowest element worth investigating. One lab run gives you a diagnostic lead. Real-user data, when available, helps establish how often people experience the problem. If you’d like IAM to look at your public homepage, share the URL and the action you want customers to take.",
+    "short": "60-second homepage check: clear service, clear audience, clear next action. Then use PageSpeed Insights to investigate performance. Share a public URL and the action you want buyers to take.",
+    "script": ["0–12s: Open the IAM homepage in a mobile view. Say: Before looking at a score, find the service in the first screen.", "12–24s: Scroll just enough to locate the audience and show what information a buyer gets next.", "24–39s: Tap the primary CTA and show where it lands. Stop before submitting any form.", "39–53s: Show the PageSpeed Insights interface. Point out lab diagnostics and any available field data without reading an unverified score aloud.", "53–60s: Invite viewers to share a public URL and their main buyer action."],
+    "slides": [["THE 60-SECOND AUDIT","Find the service.","Find the next action.","Check what slows it down."]],
+    "source": ["https://www.industryarmymarketing.com/","https://developers.google.com/speed/docs/insights/v5/about"]
+  },
+  {
+    "id": "05-ai-search",
+    "date": "2026-12-18T09:00:00-08:00",
+    "channels": ["LinkedIn", "X"],
+    "format": "Infographic",
+    "title": "Make your business easier for AI search to understand",
+    "caption": "If someone asks an AI search tool who handles your service, give it accurate public material to work with. Publish a page that explains the offer, make your business name and coverage consistent across the pages you control, and back important claims with verifiable project or service evidence. Google says its AI search features use ordinary SEO fundamentals. Structured data can describe what’s already on a page. There’s no special markup that guarantees an AI citation or recommendation. Start with the question a buyer would actually ask.",
+    "short": "AI search basics: describe the real service, keep your business details consistent, and support claims with evidence. Google says its AI features use ordinary SEO fundamentals.",
+    "slides": [["AI SEARCH BASICS","Explain the real offer.","Keep business details consistent.","Support claims with evidence."]],
+    "source": ["https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"]
+  },
+  {
+    "id": "06-canonical",
+    "date": "2026-12-21T09:00:00-08:00",
+    "channels": ["Instagram", "LinkedIn"],
+    "format": "Four-slide carousel",
+    "title": "Canonical URLs in plain English",
+    "caption": "A canonical tells search engines which URL you prefer when several URLs show substantially the same page. Imagine a service page with a clean URL, a campaign-tagged URL and a print version. Choose the page customers should land on, point the duplicates at that version where appropriate, and use the preferred URL in internal links and the sitemap. Google makes the final selection. If two pages serve different buyers or have distinct content, review why both exist before treating them as duplicates.",
+    "short": "Three versions of the same page? Pick the URL you want customers to land on. Align the canonical, internal links and sitemap. Google makes the final selection.",
+    "slides": [["CANONICALS","Three URLs. One service page."],["PICK THE PUBLIC URL","Use the clean address you want customers to land on."],["ALIGN YOUR SIGNALS","Point internal links and the sitemap at the preferred URL."],["CHECK THE RESULT","Google makes the final selection.","Inspect the URL in Search Console."]],
+    "source": ["https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"]
+  },
+  {
+    "id": "07-local-checklist",
+    "date": "2026-12-22T09:00:00-08:00",
+    "channels": ["Instagram", "Facebook"],
+    "format": "Checklist graphic",
+    "title": "Check your Google Business Profile in ten minutes",
+    "caption": "Open your Google Business Profile as a customer would. Verify that you manage the right profile. Check business name, hours, phone and address or service area, as applicable. Add current photos of the location or work you’re allowed to show. Reply to reviews in plain language and address what the reviewer actually said. Match the details customers rely on across your site and key directories. Save this checklist and assign someone to repeat it after the next hours, address or phone change.",
+    "short": "Local profile checklist: verify ownership, check hours and phone, add useful current photos, respond honestly to reviews, and align your website and directory details.",
+    "slides": [["LOCAL PROFILE CHECKLIST","Verify the correct business profile.","Check hours, phone and service area.","Add helpful current photos.","Respond to reviews in plain language.","Align key directory information."]],
+    "source": ["https://support.google.com/business/answer/7091?hl=en"]
+  },
+  {
+    "id": "08-update",
+    "date": "2026-12-23T09:00:00-08:00",
+    "channels": ["LinkedIn", "X"],
+    "format": "Text thread and cover",
+    "title": "Traffic dropped during a core update. What next?",
+    "caption": "Start with Google’s Search Status Dashboard and record the actual rollout dates. Compare similar periods after the rollout settles, then identify where the change is concentrated by page, query, country and device. Check your own release log for redirects, template edits or indexing changes. If a page still serves a clear buyer need, diagnose the evidence before deleting it. A traffic decline can have several causes. Work from the pattern you can verify.",
+    "short": "Traffic fell during a core update? Check the official dates, compare similar periods, find the affected pages and queries, and check your own release log before deleting pages.",
+    "thread": ["Check Google’s Search Status Dashboard for the rollout dates. Compare similar periods after rollout settles.", "Look for where the change is concentrated: pages, queries, countries or devices. Compare it with your own site deployment log.", "Start with the pages that lost meaningful visibility and still serve a clear buyer need. Verify the likely cause before making broad changes."],
+    "slides": [["TRAFFIC DOWN?","Check rollout dates.","Locate the affected pages.","Check what changed on your own site."]],
+    "source": ["https://status.search.google.com/","https://developers.google.com/search/docs/appearance/core-updates"]
+  },
+  {
+    "id": "09-paid-and-organic",
+    "date": "2026-12-24T09:00:00-08:00",
+    "channels": ["LinkedIn", "Facebook"],
+    "format": "Comparison graphic",
+    "title": "Give paid and organic search different jobs",
+    "caption": "Use paid search to learn which offers and search terms produce worthwhile inquiries and to reach buyers while a campaign runs. Use SEO to improve the pages customers return to over time. Both need maintenance and a clear way to count qualified outcomes. Google says paid search investment does not affect organic rankings. Review both channels against the same outcome, such as an estimator accepting a job for follow-up, before deciding where the next dollar or hour should go.",
+    "short": "Paid search can test demand. SEO can improve the pages buyers find over time. Measure both against qualified inquiries. Google says ad spend does not influence organic rankings.",
+    "slides": [["PAID SEARCH","Test offers and search terms.","ORGANIC SEARCH","Build useful pages buyers can find over time.","Compare the same outcome: qualified inquiries."]],
+    "source": ["https://support.google.com/google-ads/answer/3097241?hl=en"]
+  },
+  {
+    "id": "10-free-scan",
+    "date": "2026-12-28T09:00:00-08:00",
+    "channels": ["LinkedIn", "Instagram", "Facebook", "X"],
+    "format": "Single graphic",
+    "title": "Start with one page and one buyer action",
+    "caption": "What’s the one action you want more people to take on your website? Tell us the page and the action, whether that’s calling for service, sending a quote request or booking a visit. Use IAM’s free scan to start the conversation. We’ll focus the review on what a visitor can find, what they can understand and what they can do next.",
+    "short": "Bring one page and one buyer action. Start with IAM’s free scan.",
+    "link": "https://www.industryarmymarketing.com/scan-wizard",
+    "slides": [["START WITH ONE PAGE","What should a buyer do next?","Request an IAM free scan."]],
+    "source": ["https://www.industryarmymarketing.com/scan-wizard"]
+  }
+]
