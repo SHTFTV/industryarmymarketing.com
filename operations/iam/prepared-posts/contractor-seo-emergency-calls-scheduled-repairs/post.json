@@ -1,6 +1,6 @@
 {
   "id": "IAM-prepared-contractor-seo-emergency-calls-scheduled-repairs",
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-12T08:07:00-08:00",
   "manuscriptSha256": "c98bbe6b3b6bf4586b9f05ec5c213d9c62c201c185cf4f65999ff107dccb9ac9",
   "mediaSha256": "d870f708d4638aa34015032934d866dd59ea5c52f7a4fc34bcf17435136a6173",
@@ -148,5 +148,9 @@
         }
       ]
     }
-  }
+  },
+  "verifiedAt": "2026-12-12T16:18:22.719805+00:00",
+  "publishedAt": "2026-12-12T16:16:32+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-seo-emergency-calls-scheduled-repairs",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/48996456148"
 }
