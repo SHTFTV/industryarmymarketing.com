@@ -1,6 +1,6 @@
 {
   "id": "IAM-prepared-contractor-seo-reporting-qualified-estimates",
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-11T16:33:32-08:00",
   "manuscriptSha256": "6d097599388ce6ae9df344aad7c07f5ad2bacdc3f24b430139df8f406d4b3f2e",
   "mediaSha256": "d0eb2740ede8804b198deff3639e58b609209be47f0fdfffc7741fc367ae8a96",
@@ -137,5 +137,9 @@
         }
       ]
     }
-  }
+  },
+  "verifiedAt": "2026-12-12T00:35:17.823622+00:00",
+  "publishedAt": "2026-12-12T00:34:08+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-seo-reporting-qualified-estimates",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/48906679072"
 }
