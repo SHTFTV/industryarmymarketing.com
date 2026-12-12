@@ -1,0 +1,152 @@
+{
+  "id": "IAM-prepared-contractor-seo-emergency-calls-scheduled-repairs",
+  "status": "approved",
+  "releaseAt": "2026-12-12T08:07:00-08:00",
+  "manuscriptSha256": "c98bbe6b3b6bf4586b9f05ec5c213d9c62c201c185cf4f65999ff107dccb9ac9",
+  "mediaSha256": "d870f708d4638aa34015032934d866dd59ea5c52f7a4fc34bcf17435136a6173",
+  "media": {
+    "type": "editorial-illustration",
+    "originalArtwork": true,
+    "credit": "Industry Army Marketing",
+    "dimensions": [
+      1600,
+      900
+    ]
+  },
+  "article": {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Colin Hamilton",
+    "contactBusiness": "iam",
+    "slug": "contractor-seo-emergency-calls-scheduled-repairs",
+    "title": "Contractor SEO for Emergency Calls and Scheduled Repairs",
+    "cardTitle": "Contractor SEO for Emergency Calls and Scheduled Repairs",
+    "excerpt": "Design service pages that send urgent repair callers to dispatch and planned inquiries to estimating. Explain hours, service limits and the next step.",
+    "metaDescription": "Design service pages that send urgent repair callers to dispatch and planned inquiries to estimating. Explain hours, service limits and the next step.",
+    "imageAlt": "Editorial illustration. Urgent Call: Show who answers, the coverage limits and callback steps. Planned Estimate: Ask for the site type, affected area and a preferred window. Handoff Check: Test the call and the form from the public service page.",
+    "imageCaption": "Editorial illustration by Industry Army Marketing.",
+    "faqs": [
+      {
+        "q": "Should emergency and scheduled repairs have separate pages?",
+        "a": "Use separate pages when each route needs substantial coverage information, different eligibility or a distinct intake process. One page with clearly labelled sections can serve both when the underlying offer is the same."
+      },
+      {
+        "q": "Can we say 24/7 if someone answers the phone after hours?",
+        "a": "Describe what is available. Separate call answering, callback review and a technician’s availability, and tell readers if after-hours coverage is limited to certain customers."
+      },
+      {
+        "q": "What belongs beside the urgent phone number?",
+        "a": "Place the service area, applicable hours and any account or equipment limits nearby. Give the caller a short explanation of what the conversation will establish."
+      },
+      {
+        "q": "What should a planned estimate form ask for?",
+        "a": "Start with the municipality, site type, affected area, timing preference and a way to reply. Collect sensitive building access information through the approved service process when it becomes necessary."
+      },
+      {
+        "q": "Which events should be included in reporting?",
+        "a": "Use website events for user actions and office records for actual calls, received inquiries and estimating decisions. Compare the two to find routing issues."
+      },
+      {
+        "q": "How should we show special hours?",
+        "a": "Use the relevant business listing controls for specific dates, make the service page and voicemail agree, and check the public information when the temporary schedule ends."
+      }
+    ],
+    "richContent": {
+      "intro": "An emergency repair page should show what someone can do immediately, who answers the call and what happens outside staffed hours. A scheduled repair page should help a buyer explain the scope, share information safely and arrange an assessment. A contractor can put both routes on one service page when readers can find the right action quickly. Separate pages make sense when the services, response process or buyer questions differ enough to merit separate explanations.\n\nTake a hypothetical commercial door contractor serving part of the Lower Mainland. The shop can assess failed closers and sticking doors during the day. It has a limited after-hours call arrangement for certain existing accounts. A facilities manager with an entrance that needs attention tonight has a different decision from a strata manager collecting quotes for next month. Both might search for commercial door repair. The site needs to help them decide without assuming that every visitor with an urgent problem qualifies for immediate dispatch.",
+      "sections": [
+        {
+          "heading": "Define the work your dispatch team can actually accept",
+          "paragraphs": [
+            "Start with the people answering the calls. Ask them what they can accept without approval, what requires a callback, and what they must redirect. Write down the real rules for a few common calls. A failing door at an occupied storefront may need an immediate conversation about the situation and the available response. A closer replacement requested as part of a planned renovation can go through estimating. Two people describing a door that “won’t close” can need different routes because the building status, access arrangements or existing service agreement differ.",
+            "For the urgent route, define the difference between contact availability and field availability. A phone can be answered while technicians are unavailable. A duty person can review a request while a service visit still needs approval and travel. If the business cannot offer around-the-clock field service, describe the actual offer in plain language. “Call for current dispatch availability” is more useful than a blanket promise that the dispatcher cannot meet. If only contracted customers have a duty line, tell them where to find it and show other callers the ordinary intake route.",
+            "Review the same rules with the estimator. Some small jobs can be assessed on photos or a short call. Others require an attended site visit before anyone can give a realistic scope. Put that distinction on the planned route. It gives the buyer a realistic next step and makes the quote form less likely to look like a promise of a price or appointment."
+          ]
+        },
+        {
+          "heading": "Give urgent visitors a usable first screen",
+          "paragraphs": [
+            "Put the urgent action where a person can see it on a phone. State the service boundary close to the number. If the duty line covers selected equipment, property types or municipalities, put the relevant conditions before the visitor calls. Use ordinary descriptions that match how customers talk. An instruction to use the after-hours account contact is only useful if the page says where the customer already has that number, such as a current service agreement or site handoff.",
+            "Set expectations for what happens after a call. A caller usually needs to know whether the line goes to a dispatcher, a voicemail or a callback service. Say what the first conversation is intended to establish. This could include the municipality, the type of site, whether somebody is available to meet a technician and whether the account already has a service arrangement. Avoid asking people to place building access credentials in a voicemail or general web form. Move sensitive information into the agreed service process after identity and access are confirmed.",
+            "Keep the visibility of the action consistent along the route. A card that says “urgent service” and lands on a lengthy estimating form creates unnecessary work for both sides. A click-to-call label can include the words “urgent repair calls” so the user understands what the action does. Test the complete journey on a mobile device. Calling through a test should reach the expected line and the person covering it should know why the call is being made."
+          ]
+        },
+        {
+          "heading": "Build the planned route around an assessment",
+          "paragraphs": [
+            "A person seeking a planned estimate has time to give the contractor enough information to make a useful reply. Ask for the municipality, the kind of property, the affected opening or equipment and an appropriate way to follow up. If several openings are involved, suggest assigning simple labels such as lobby north or receiving door two. That helps the buyer reconcile the estimate with the facility list. A field for the preferred timing is useful if the response distinguishes a preferred window from a booked visit.",
+            "Tell people what a photo can usefully show. A wide view may establish how a door sits in the space, while a closer view may help identify an affected component. Provide a way to proceed if site rules or privacy restrictions prevent photographs. The first screening conversation can establish what records are available and who is authorized to share them. Keep addresses, access codes and tenant identifiers out of analytics events and public examples.",
+            "Explain how the quote moves from the first reply to a site review. A responsible answer might confirm that the request is in scope, ask for one more detail and propose a call to review access. The team can give an honest expected response window when it has evidence it can meet it. Put contact hours beside that expectation. When a request arrives on a Friday evening, the buyer should be able to tell which route will be reviewed next and when a live conversation is possible."
+          ]
+        },
+        {
+          "heading": "Decide whether to maintain one page or two",
+          "paragraphs": [
+            "Start with one service page when the business covers the same service area and equipment on both routes and the main distinction is how the request is handled. Two clearly named sections can answer the different buyer questions. Share the same service description, evidence and contact details. Repeat the relevant action in each section, especially on mobile, where the top and bottom of a page can be far apart.",
+            "Consider a dedicated urgent repair page when the contractor has a substantial, distinct offer to describe. Separate call coverage, account eligibility, service windows and a different intake path can justify it. The urgent page can then explain the dispatch decision in detail. The planned page can explain inspection, quote boundaries, approval and scheduling. Each URL should give a reader useful answers even when they enter directly from search. Linking between the two helps when someone lands on the wrong path.",
+            "A useful review is to print both rough drafts and hide the headings. Ask someone who works in dispatch and someone who estimates planned work to describe what each page lets a visitor do. If the answers are identical, the same content can usually work in one place. If the answers are genuinely different, capture those differences in the public text. Give each published page one person responsible for keeping its coverage current."
+          ]
+        },
+        {
+          "heading": "Make business hours and route coverage agree",
+          "paragraphs": [
+            "A search listing, the service page, the contact page and the outgoing voicemail can all shape the customer’s expectations. Read them in that order and notice whether they describe the same operating model. A visitor who sees a closing time in Maps and calls after 6 p.m. may be confused if the service page promises round-the-clock assistance without explaining account or duty-line conditions. Put the actual distinctions in the places buyers are most likely to see.",
+            "Google Business Profile provides tools for regular hours and special hours. Use them for the days and hours they are meant to represent and check what appears publicly after the edit. The website can carry more detail about after-hours account coverage and the planned intake process. When the business has a one-day closure or a holiday schedule, update the published route information and the live line together. A temporary source of confusion can then be corrected without rewriting the whole service page.",
+            "Keep one internal handoff record showing who updates each surface. During a staffing change, that record can list the outgoing line, the new line, the pages that link to it and the time a test call reached the correct person. Version the checklist in any system the staff already uses. The point is to avoid leaving the last working route in somebody’s memory or in a document that the duty person cannot see."
+          ]
+        },
+        {
+          "heading": "Measure whether people reached the right team",
+          "paragraphs": [
+            "Open the previous week’s intake register with the dispatcher and estimator. Count urgent calls that reached a person or got the promised callback, planned requests that were received, and transfers between the two routes. Add a concise reason when a visitor lands in the wrong place. A wrong route might result from an unclear label, an old search listing, a referral link or a service boundary that a first-time caller could not find. Count unanswered calls separately from cases where somebody answered and the company declined the work.",
+            "Web events are useful for understanding which buttons people used. If analytics records ten urgent call clicks and the dispatch register has three relevant conversations, investigate the gap with the staff who own the line. A button click may never become a conversation. A caller may use a saved number. A business that changes its recording definitions should mark the change before comparing periods. The strongest report combines consistent totals with examples the people handling the work can recognize.",
+            "Measure useful changes to the planned route separately. You might find that more requests arrive with enough information to assign an estimator, or that the office makes fewer repeat calls just to find out which opening is affected. The business can define a good result as fewer misrouted contacts and a higher share of requests somebody can act on. That provides a better basis for the next edit than judging the page on traffic alone."
+          ]
+        },
+        {
+          "heading": "Test the handoff before publishing the promise",
+          "paragraphs": [
+            "Run two clearly labelled internal tests. For the first, start at the service page with a phone and use the urgent route. Confirm the displayed availability, the destination for the call and what happens when no one picks up. For the second, submit a planned inquiry with a realistic but fictitious project description and a clearly marked internal contact. Verify that the intake system receives it, keeps the route classification and assigns it to the right person. Remove the test records from lead reporting.",
+            "Include a case near the boundary. For example, an existing customer may call during opening hours, while a non-account caller may reach the site late at night. The right result for each should follow the public rules and the agreed office process. If those rules are difficult to explain to a tester, simplify the wording and check again. The test belongs with the site launch notes so another staff member can repeat it without reconstructing what happened.",
+            "Plan for predictable exceptions. A crew may be committed to a large job, a holiday may change business hours, or a scheduled outage may temporarily move calls to another line. Assign someone to check the public page, contact buttons and voicemail when the change begins and again when it ends. Keep the change small, dated where appropriate, and easy to reverse. A year-round service page remains useful while the temporary note reflects the actual operation."
+          ]
+        },
+        {
+          "heading": "Make the distinction part of the next content review",
+          "paragraphs": [
+            "At the next service-page review, bring the current page, a recent sample of urgent and planned intake records, and the operating rules the office follows. Pick a single improvement the team can verify. A shop might move the urgent line above a long form, clarify who can use an after-hours service, or remove a premature request for an exact quantity from the planned route. Record the change, the date and the outcome you expect to see.",
+            "Review failures alongside successful connections. If people regularly use the urgent line for planned quotes, watch someone try the site without helping them, then ask what the labels meant to them. If planned requests are reaching the right team but still arrive without the details needed for a reply, review the form instructions and confirmation. The website, intake system and staff should communicate the same decision.",
+            "Useful contractor SEO starts with an accurate service offer. Treat dispatch hours and estimating steps as facts that can change. Keep them current, get real users to the correct route and make sure someone can verify the next action. That gives the service page a clear purpose even when the search queries overlap."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Business Profile Help, editing business hours",
+          "href": "https://support.google.com/business/answer/15300403?hl=en"
+        },
+        {
+          "label": "Google Business Profile Help, setting special hours",
+          "href": "https://support.google.com/business/answer/6303076?hl=en"
+        },
+        {
+          "label": "Google Search Central, helpful and people-first content",
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "Google Analytics, recommended events",
+          "href": "https://developers.google.com/analytics/devguides/collection/ga4/reference/events"
+        }
+      ]
+    }
+  }
+}
