@@ -1,4 +1,3 @@
-import JournalMediaBrand from "@/components/JournalMediaBrand";
 import CampaignContactCard from "@/components/CampaignContactCard";
 import { publicationDate } from "@/lib/publicationDate";
 import RamboContactCard from "@/components/RamboContactCard";
@@ -464,7 +463,7 @@ const BlogPost = () => {
             className="mb-8"
           />
 
-          <div className="relative mb-10">
+          <div className="mb-10">
             <img
               src={renderedHeroImage}
               alt={heroImageAlt}
@@ -516,7 +515,6 @@ const BlogPost = () => {
                 </a>
               </>
             )}
-            <JournalMediaBrand />
           </div>
 
           {post.category === "Build Journal" && <p className="text-xs text-muted-foreground mb-8 leading-relaxed">{post.imageCaption ?? post.imageAlt}</p>}
