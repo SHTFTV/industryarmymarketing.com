@@ -16,8 +16,8 @@ const Index = () => {
   return (
     <Layout>
       <Seo
-        title="Industry Army Marketing"
-        description="IAM creates and manages brands that grow into industry hubs. Brand identity, websites, apps, publishing, client qualification and distribution, supported by pSEO. Established in 2011."
+        title="Industry Army Marketing | SEO & Brand Strategy"
+        description="Industry Army Marketing builds brands and SEO-focused industry websites for service businesses, with useful content and a clear path from search to enquiry."
         path="/"
         image="/industry-army-marketing-share-v2.jpg"
         imageAlt="Industry Army Marketing — name and green logo"
