@@ -1,4 +1,3 @@
-import JournalMediaBrand from "@/components/JournalMediaBrand";
 import Layout from "@/components/Layout";
 import Seo from "@/components/Seo";
 import { SITE_URL } from "@/components/Seo";
@@ -346,9 +345,8 @@ const Blog = () => {
                     loading="lazy"
                     width={1280}
                     height={720}
-                    className={p.image.startsWith("/journal/2026-11-29/") ? "w-full aspect-video object-contain bg-black" : "w-full aspect-video object-cover"}
+                    className="w-full aspect-video object-cover"
                   />
-                  <JournalMediaBrand />
                 </Link>
                 <div className="p-5 flex flex-col flex-1">
                   <p className="text-primary text-xs uppercase tracking-widest mb-2">
