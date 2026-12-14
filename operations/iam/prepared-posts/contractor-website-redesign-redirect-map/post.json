@@ -1,0 +1,181 @@
+{
+  "id": "IAM-prepared-contractor-website-redesign-redirect-map",
+  "status": "approved",
+  "releaseAt": "2026-12-14T13:48:03-08:00",
+  "manuscriptSha256": "775780fefd738344574171a096ee3a5108d241855e2ebf2cb34131baddb0d7b7",
+  "mediaSha256": "921c71abbf1cf84a86827a3f49f11757a6df0e4ba514e9fd89d1dc5d5a788620",
+  "media": {
+    "type": "editorial-illustration",
+    "originalArtwork": true,
+    "credit": "Industry Army Marketing",
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sourceBasis": "Original AI-generated illustration for this editorial example. Supplied at 1672 by 941 pixels and downsampled to 1600 by 900. No client or site attribution."
+  },
+  "article": {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "Does a website redesign require new URLs?",
+        "a": "No. If an address still describes the same service and audience, you can often keep it while replacing the design and content. Test the existing address on the new site before you sign off."
+      },
+      {
+        "q": "Should I send every missing service page to the homepage?",
+        "a": "Use a destination that answers the original question. A general homepage can confuse visitors looking for a particular service. If the service has ended and there’s no suitable replacement, a helpful 404 or 410 page is usually clearer."
+      },
+      {
+        "q": "Can two old city pages point to one service page?",
+        "a": "Yes, if the destination covers both areas accurately and explains any differences in service. Check the available jobs, hours and booking process for each city before merging the pages."
+      },
+      {
+        "q": "What does a correct permanent redirect look like?",
+        "a": "For an ordinary moved service page, the old address should return a permanent redirect such as 301 or 308. Ideally the next response is the intended page with a 200 status and the right service details."
+      },
+      {
+        "q": "How long should a contractor keep old redirects?",
+        "a": "For site moves, Google generally recommends at least a year. Consider keeping a rule longer if a customer can still find the old address on a proposal, service sticker or maintenance document."
+      },
+      {
+        "q": "How can I check that a new page is ready for AI search?",
+        "a": "Check that the page can be found, read and indexed. State the service, location, eligibility and next step in clear text. Verify those details with the office. Inclusion in any particular AI answer remains up to the service presenting it."
+      }
+    ],
+    "slug": "contractor-website-redesign-redirect-map",
+    "title": "Contractor website redesign checklist for redirects and leads",
+    "cardTitle": "Will your old service links still work after a redesign?",
+    "excerpt": "A property manager clicks an old proposal and lands on the wrong roofing service. Follow the link through a redesign and test where the enquiry goes.",
+    "metaDescription": "Build a contractor website redirect map, test old service links and check quote forms after a redesign with a worked Surrey roofing example.",
+    "imageAlt": "AI-generated editorial illustration of a roofing contractor checking a printed brochure with a phone beside shingle samples.",
+    "imageCaption": "Original AI-generated illustration for Industry Army Marketing. The Surrey roofing company in this example is fictional.",
+    "richContent": {
+      "intro": "Before redesigning a contractor website, make a redirect map with one row per old web address. Keep useful addresses where you can. When a service moves, send the old address straight to the page that answers the same customer question, usually with a permanent 301 or 308 redirect. When the business has stopped offering a service and there’s no equivalent, return a genuine 404 or 410. Then test the old link on a phone all the way through to the right person receiving the enquiry.",
+      "sections": [
+        {
+          "heading": "Start with a link your customer still has",
+          "paragraphs": [
+            "Imagine a roofing company in Surrey, B.C., about to launch a new website. A property manager opens a two-year-old maintenance estimate, taps the link for a roof inspection and lands on a polished page headed “Residential Roof Replacement.” The page loads fast. The photos are new. The only form asks for a house address and a preferred shingle colour.",
+            "From the roofer’s side, the launch report shows a working redirect. From the property manager’s side, the company appears to have stopped doing inspections for strata buildings. The manager goes back to the list of firms the council asked for quotes. Nobody at the roofing office hears about the lost enquiry.",
+            "This is a fictional example, but the test is easy to run. Open a proposal your business actually sent last year. Pick the link a customer would use to book the next visit. Before anyone changes the website, ask the estimator who sent the proposal to describe what that person should see and what should happen next. Write that answer in the first row of the map."
+          ]
+        },
+        {
+          "heading": "Find the addresses a new menu leaves out",
+          "paragraphs": [
+            "Your current website is a good place to begin the inventory. Ask the developer for a list of pages linked from the site, the addresses in its XML sitemap and an export of published pages from the content management system. Keep the full address, including the domain. A service page on an older domain can have the same path as a very different page on the current site.",
+            "Next, look at where visitors have actually landed. In Google Search Console, export the pages that received clicks or impressions over a period that covers your busy and quiet seasons. Compare those with the landing pages in your analytics reports. A winter leak service can look expendable in a report limited to July. Make a separate note of pages that have led to booked visits, even if the traffic is modest.",
+            "Now let the office team add addresses from outside the site. Think of the QR code on a service sticker, the link in a booking reminder, the maintenance page printed on a warranty card and the web address a supplier uses for your business. Ask for one current example of each. A designer can rebuild the menu in an afternoon. Getting a printed link off a thousand service stickers is a different job.",
+            "Keep private quote portals, customer documents and links containing personal access tokens out of the shared worksheet. If a booking system is changing, give its owner a separate task to test customer access with a test account. A list of public web addresses is enough for the marketing team to do its work."
+          ]
+        },
+        {
+          "heading": "Give each row a customer question and an owner",
+          "paragraphs": [
+            "Use these column headings in a spreadsheet. Old URL, where the link appears, customer question, decision, final URL, expected response, office owner, test result and date checked. Record the address you observed before someone tidies it. A trailing slash or a capital letter can change the response on some systems. Save any public campaign parameters that change what a visitor sees.",
+            "In the Surrey example, the first row begins with /strata-roof-check. The source is a maintenance proposal. The question is “Can we book an inspection and get a report for our next council meeting?” The proposed destination is /services/strata-roof-inspections. The route should return a 301 followed by a 200, and the commercial estimator should receive the test request.",
+            "That row gets two sign-offs. The developer confirms the responses and final address. The estimator reads the page and checks the destination of the enquiry. If the company provides a photo summary only after a paid inspection, the page should say that before someone asks for a free engineering report. Our [guide to explaining service limits](https://www.industryarmymarketing.com/blog/contractor-service-page-seo-explain-where-the-scope-stops) gives the estimator a starting point for that conversation."
+          ]
+        },
+        {
+          "heading": "Choose between keeping, moving, combining and retiring a page",
+          "paragraphs": [
+            "Keep an address when the service and the audience are still the same. A redesigned page can use a new layout, better photographs and a clearer quote form at its existing location. The menu might now group inspections under maintenance. Moving the link in the menu doesn’t require changing the address printed on the proposal.",
+            "Move a page when the new address serves the same purpose and the move is meant to last. Google’s [redirect guidance](https://developers.google.com/search/docs/crawling-indexing/301-redirects) recommends permanent server-side redirects where possible. For a public service page, the developer can use a 301 or 308. Ask for the exact destination in writing, including the preferred domain and the final spelling of the path.",
+            "Combine two pages when one destination can do both jobs well. Suppose the roofer has an annual strata inspection page and a separate page describing the report. One inspection page could show the booking process, a redacted sample report and the expected delivery window. Ask someone who used each old page to find the information they needed on the new one. If either person struggles, improve the destination before combining the addresses.",
+            "Retire a page when the offer has genuinely ended and there’s no suitable equivalent. If the company no longer sells loose roofing materials, sending a parts customer to a replacement quote form creates a misleading enquiry. Ask the developer for a useful missing-page screen with a 404 or 410 response. The visitor can still see a short explanation and a link to current services. Google’s [HTTP status documentation](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes) explains how search systems interpret these responses."
+          ]
+        },
+        {
+          "heading": "Check the city and the kind of job together",
+          "paragraphs": [
+            "The same trade name can hide a meaningful change in availability. In this example, the contractor handles scheduled strata inspections in Surrey and Langley but accepts urgent residential leak calls only in Surrey. The previous Langley page had a large emergency phone button. The new site has one page titled “Roofing across the Lower Mainland.” Does it really answer the old caller’s question?",
+            "Have dispatch review three details together. Who can book, where the crew will go and when the office will respond. If Langley still has a distinct scheduled service, a page that explains the inspection scope, reporting and appointment process may earn its place. If urgent service has ended there, explain the current limits wherever that old promise is still visible.",
+            "A city name in the heading does little for a caller who needs to know whether anyone will come tonight. Put the practical answer near the top of the page and check it against the recorded phone greeting and booking form. Our [service area evidence checklist](https://www.industryarmymarketing.com/blog/service-area-evidence-audit-before-city-pages) can help a team decide which local claims it can keep making."
+          ]
+        },
+        {
+          "heading": "Follow one old link through every step",
+          "paragraphs": [
+            "Start the acceptance test with the exact address from the old proposal. Ask the developer to record the first response, each intermediate address and the final result. A browser often moves past the first response so quickly that the person checking the page never sees it. Keep those technical results in the same row as the customer question.",
+            "For example, /strata-roof-check might go to /commercial, then /roofing, and finally /services/strata-roof-inspections. All three moves could work today. A later edit to the commercial page could change where the inspection link ends up. Point the original address directly to the final page where possible. Google’s [site move guide](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) also cautions against redirecting unrelated pages to the homepage in bulk.",
+            "Next, read the first screen on a phone. Can the property manager recognise the service, see the area covered and find out how to request a report? Scroll through the sample and open the contact form. Check whether a fixed call button covers the submit button, whether the form forces a homeowner-only answer and whether the page remains usable when text is enlarged.",
+            "Arrange a labelled test with the office before submitting anything. Use approved test details and keep it out of advertising conversion totals where your setup allows. Have the estimator confirm which mailbox or work queue received it, which service was selected and whether the date request survived. A thank-you page shows the customer saw a confirmation. The office can tell you whether the enquiry arrived intact."
+          ]
+        },
+        {
+          "heading": "Make the destination easy to find again",
+          "paragraphs": [
+            "Once a page moves, change the links you control. Update the main navigation, project galleries, related articles, contact buttons and downloadable templates. Replace old links in active ads and editable business profiles. Keep the redirect in place for copies you can’t change, including attachments already sitting in a building manager’s inbox.",
+            "Ask the developer to check the preferred address in three places. The final page should load at that address, its canonical link should identify the intended version, and the current sitemap should list the page you want people to find. Google describes how [canonical signals](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) work together. A sitemap entry alone won’t resolve a page that points search engines back to an obsolete version.",
+            "Look for contradictions in the words as well. A new inspection page might correctly describe scheduled visits while a sitewide footer still advertises immediate attendance everywhere. A reader arriving through an old link should be able to understand the service without piecing together claims from several pages. Put essential conditions in readable text beside the answer they qualify."
+          ]
+        },
+        {
+          "heading": "Give answer engines something precise to quote",
+          "paragraphs": [
+            "Consider what a short answer could safely say about the fictional company. “We inspect strata roofs in Surrey and Langley by appointment. The inspection includes a photo summary for council. Ask about report timing when you book.” Each sentence can be checked by the person who delivers the service. Together they answer three common questions without pretending the company has an opening on a particular day.",
+            "Compare that with a page that promises complete roofing solutions and leaves the actual service area inside a graphic. A property manager sharing a link with council has to supply the missing details. A search system also has less explicit information to work with. Keep useful photographs and add the facts a reader needs to interpret them, including whether a sample report represents the current service.",
+            "Google’s [guidance on generative search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says its search features use established SEO practices and don’t require an llms.txt file. Other services can have their own systems. No redirect, format or markup guarantees a citation. A practical editorial test is to copy the opening paragraph into a blank email and ask dispatch whether every claim still holds when read on its own."
+          ]
+        },
+        {
+          "heading": "Give launch day a short, ranked test list",
+          "paragraphs": [
+            "Put the links that would cost the business the most to lose at the top. For the roofer, those might be the maintenance proposal, the business profile appointment link, the busiest organic service page, a paid campaign and a QR code on a printed leave-behind. Assign one person to check the addresses and another to monitor incoming tests. Keep a copy of the old routing rules and a named person who can restore them.",
+            "Agree on what would justify stopping the rollout. A quote form sending commercial enquiries to an unattended inbox deserves an immediate response. A dated photograph on a low-traffic archive page can usually wait for the next editing session. If the problem affects several important services, have the release owner decide whether to restore the previous setup while the team investigates.",
+            "Repeat the high-priority tests on the public domain after launch. A preview can show the right content while the public domain still follows older rules. Test the addresses in the original worksheet as well as the new menu. Mark a row complete only when both the technical result and the customer task pass."
+          ]
+        },
+        {
+          "heading": "Look for missing enquiries after the launch",
+          "paragraphs": [
+            "During the first week, review newly reported missing addresses alongside the questions the office actually receives. A spike in requests for materials the company no longer sells may point to a misleading redirect. Ask one caller where they found the link, then check that exact source before sending the developer a broad request to fix traffic.",
+            "Use [URL Inspection in Search Console](https://support.google.com/webmasters/answer/9012289?hl=en) to compare what Google has indexed with what its live test can access now. A successful live test doesn’t guarantee indexing. Record the date, the inspected address and the result. That makes it easier to distinguish an old indexed version from a problem that still affects visitors today.",
+            "Compare similar periods and separate traffic by service. Suppose inspection visits drop from 200 to 150 while qualified inspection requests rise from six to nine. The observed request rate moves from 3% to 6%. Those small samples can’t establish that the redesign caused the improvement. Check weather, seasonality, ad changes and whether the office counted requests the same way. The [qualified estimate reporting guide](https://www.industryarmymarketing.com/blog/contractor-seo-reporting-qualified-estimates) explains how to keep that definition useful.",
+            "Google generally recommends keeping redirects for a site move for at least a year. For a contractor, the useful life of the printed link may be longer. Before retiring a rule, check whether proposals, maintenance agreements or equipment labels still carry that address. Keep one old proposal in your launch test set. At the next redesign, someone should still be able to open it and book the right service."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Search Central on site moves and URL changes",
+          "href": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+        },
+        {
+          "label": "Google Search Central on permanent and temporary redirects",
+          "href": "https://developers.google.com/search/docs/crawling-indexing/301-redirects"
+        },
+        {
+          "label": "Google on HTTP status codes and network errors",
+          "href": "https://developers.google.com/crawling/docs/troubleshooting/http-status-codes"
+        },
+        {
+          "label": "Google Search Central on canonical URLs",
+          "href": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+        },
+        {
+          "label": "Google Search Console Help on URL Inspection",
+          "href": "https://support.google.com/webmasters/answer/9012289?hl=en"
+        },
+        {
+          "label": "Google Search Central on generative AI features",
+          "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        }
+      ]
+    }
+  }
+}
