@@ -1,6 +1,6 @@
 {
   "id": "IAM-prepared-contractor-website-redesign-redirect-map",
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-14T13:48:03-08:00",
   "manuscriptSha256": "775780fefd738344574171a096ee3a5108d241855e2ebf2cb34131baddb0d7b7",
   "mediaSha256": "921c71abbf1cf84a86827a3f49f11757a6df0e4ba514e9fd89d1dc5d5a788620",
@@ -177,5 +177,9 @@
         }
       ]
     }
-  }
+  },
+  "verifiedAt": "2026-12-14T21:50:20.768277+00:00",
+  "publishedAt": "2026-12-14T21:48:55+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-website-redesign-redirect-map",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49401265926"
 }
