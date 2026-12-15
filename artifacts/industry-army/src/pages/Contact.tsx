@@ -1,10 +1,20 @@
+import { useEffect } from "react";
 import Layout from "@/components/Layout";
 import PageHeader from "@/components/PageHeader";
 import ContactSection from "@/components/ContactSection";
 import Seo from "@/components/Seo";
 import { breadcrumbList } from "@/lib/breadcrumb";
 
-const Contact = () => (
+// Keep React's canonical when hydration adds it alongside the static contact tag.
+const Contact = () => {
+  useEffect(() => {
+    const tags = document.head.querySelectorAll<HTMLLinkElement>('link[rel="canonical"]');
+    if (tags.length === 2 && tags[0].href === tags[1].href &&
+        tags[0].href === "https://www.industryarmymarketing.com/contact") {
+      tags[0].remove();
+    }
+  }, []);
+  return (
   <Layout>
     <Seo
       title="Contact | Industry Army Marketing"
@@ -23,6 +33,7 @@ const Contact = () => (
     />
     <ContactSection />
   </Layout>
-);
+  );
+};
 
 export default Contact;
