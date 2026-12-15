@@ -1,6 +1,348 @@
 [
   {
     "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "Publishing",
+    "plural": "publishers",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "slug": "inside-iam-digital-publishing-house",
+    "title": "Why Industry Army Marketing calls itself a publishing house",
+    "cardTitle": "Why Industry Army Marketing calls itself a publishing house",
+    "excerpt": "One snowplow video can become an equipment story, a contractor profile or an ad. The difference comes down to who is asking the question and who paid for the answer.",
+    "metaDescription": "One snowplow video can become an equipment story, a contractor profile or an ad. The difference comes down to who is asking the question and who paid for the answer.",
+    "image": "/journal/inside-iam-digital-publishing-house.svg",
+    "imageAlt": "The publishing house — Four different beats",
+    "imageCaption": "Industry Army Marketing • Inside the publishing house, part 1 of 5",
+    "ogImage": "/journal/inside-iam-digital-publishing-house.svg",
+    "ogImageAlt": "The publishing house — Four different beats",
+    "richContent": {
+      "intro": "Picture a contractor sending us twenty seconds of a backplow pulling snow away from a loading bay. The operator wants credit for a clean pass. A fleet manager wants to see the mounting hardware. The property manager wants to know whether the truck can come back at four in the morning. Three people watched the same clip. Only one of them is shopping for snow removal.",
+      "sections": [
+        {
+          "heading": "Where the story belongs",
+          "paragraphs": [
+            "Industry Army Marketing is a digital publishing house. We publish industry news, practical guides and video, and we sell marketing and distribution services. Those jobs can start with the same phone call. They come with different obligations to the reader.",
+            "At [Plow.news](https://plow.news/editorial-policy/), the useful question is what the footage actually demonstrates. We can describe the pass. To identify a change in the equipment, we need a model, a date and a source. To arrange service, the reader needs a contractor who covers that property. Our [snow removal marketing page](/snow-removal-marketing) explains the business side."
+          ]
+        },
+        {
+          "heading": "Follow the work backwards",
+          "paragraphs": [
+            "This journal keeps the earlier decisions in view. Read [how UnoSnow and PlowWow got separate identities](/blog/how-unosnow-and-plowwow-got-their-own-brand-identities), then look at the [original plan for TALC.tv](/blog/talc-tv-iam-brand-creation-management). One story asks whose history a brand can claim. The other asks where a video can actually go.",
+            "The distinction matters when someone lands on a clip without ever seeing our homepage. A creator credit tells them who shot it. A publisher name tells them who chose to run it. A sponsorship label tells them whether someone bought that space."
+          ]
+        },
+        {
+          "heading": "The part we put our name on",
+          "paragraphs": [
+            "A business can hire IAM to make a film or pay for a placement. It cannot buy our conclusion about a piece of equipment. Our [publisher policy](/legal#publisher) gives readers a place to challenge a claim or flag a missing disclosure.",
+            "You can judge that approach in four different settings below. Start with the subject you know best. Read the earlier piece alongside the new one and see where the original idea holds up."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "What a 2012 snow removal page can tell us about PlowWow",
+          "href": "/blog/unosnow-plowwow-what-a-date-proves"
+        },
+        {
+          "label": "TALC.tv is publishing stories. What can a creator do today?",
+          "href": "/blog/talc-tv-where-a-video-actually-goes"
+        },
+        {
+          "label": "The Mining Minute and the week-old news problem",
+          "href": "/blog/mining-minute-read-the-date-before-the-headline"
+        },
+        {
+          "label": "What survives a sold listing at Love Our Listings?",
+          "href": "/blog/love-our-listings-after-the-listing-expires"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can a company buy a favourable review from IAM?",
+        "a": "No. Paid creative work and sponsored placements are separate from editorial decisions."
+      }
+    ],
+    "publishedAt": "2026-12-15T04:20:18.000Z",
+    "date": "December 14, 2026"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "Publishing",
+    "plural": "publishers",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "slug": "unosnow-plowwow-what-a-date-proves",
+    "title": "What a 2012 snow removal page can tell us about PlowWow",
+    "cardTitle": "What a 2012 snow removal page can tell us about PlowWow",
+    "excerpt": "An old Vancouver snow removal page gives us a date. The harder editorial decision is whose history that date belongs to.",
+    "metaDescription": "An old Vancouver snow removal page gives us a date. The harder editorial decision is whose history that date belongs to.",
+    "image": "/journal/unosnow-plowwow-what-a-date-proves.svg",
+    "imageAlt": "The snow archive — Whose history?",
+    "imageCaption": "Industry Army Marketing • Inside the publishing house, part 2 of 5",
+    "ogImage": "/journal/unosnow-plowwow-what-a-date-proves.svg",
+    "ogImageAlt": "The snow archive — Whose history?",
+    "richContent": {
+      "intro": "“Serving Vancouver since 2012” would fit neatly on a truck door. Would it be true for PlowWow? The early UnoSnow material gives us evidence of snow removal and contractor marketing work in Vancouver by February 2012. That evidence belongs to UnoSnow.",
+      "sections": [
+        {
+          "heading": "Give the year a subject",
+          "paragraphs": [
+            "The [UnoSnow and PlowWow timeline](/blog/how-unosnow-and-plowwow-got-their-own-brand-identities) separates the founder’s experience from the history of the companies. That distinction changes the sentence we can print.",
+            "Try this wording instead. “The founder’s work in snow removal marketing goes back to UnoSnow in Vancouver, documented by February 2012. PlowWow came later as a separate business.” Now a reader knows exactly what they can check."
+          ]
+        },
+        {
+          "heading": "Read an archive like a property manager",
+          "paragraphs": [
+            "Imagine you are comparing two bids for a strata complex. An old page might establish that someone understood snow routes years ago. It cannot tell you which crew has the gate code tonight or whether the current quote includes salting the ramp.",
+            "Put the dated material in the company history. Put the name of the current operator, the service area and the scope of the work beside the enquiry form. A prospective customer should be able to copy that information into a bid comparison without guessing."
+          ]
+        },
+        {
+          "heading": "Why we keep both names in the archive",
+          "paragraphs": [
+            "Our [earlier PlowWow brand story](/blog/plowwow-iam-brand-creation-management) explains what a memorable character can do for a new service. The UnoSnow record does a different job. It lets readers trace the experience behind the idea while keeping the two companies distinct.",
+            "If you are rebuilding your own [snow service pages](/snow-removal-marketing), circle every year in the copy. Write the name of the person, company or project beside it. A date you cannot assign to anyone needs another look."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Why Industry Army Marketing calls itself a publishing house",
+          "href": "/blog/inside-iam-digital-publishing-house"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Does a web archive establish a company’s founding date?",
+        "a": "An archived page shows what appeared at that address by the capture date. Establishing when a company began requires separate evidence."
+      }
+    ],
+    "publishedAt": "2026-12-15T04:20:17.000Z",
+    "date": "December 14, 2026"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "Publishing",
+    "plural": "publishers",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "slug": "talc-tv-where-a-video-actually-goes",
+    "title": "TALC.tv is publishing stories. What can a creator do today?",
+    "cardTitle": "TALC.tv is publishing stories. What can a creator do today?",
+    "excerpt": "A public journal and closed registration can coexist. Follow one video from a creator’s camera to the places a reader can actually find it.",
+    "metaDescription": "A public journal and closed registration can coexist. Follow one video from a creator’s camera to the places a reader can actually find it.",
+    "image": "/journal/talc-tv-where-a-video-actually-goes.svg",
+    "imageAlt": "The video desk — Follow the clip",
+    "imageCaption": "Industry Army Marketing • Inside the publishing house, part 3 of 5",
+    "ogImage": "/journal/talc-tv-where-a-video-actually-goes.svg",
+    "ogImageAlt": "The video desk — Follow the clip",
+    "richContent": {
+      "intro": "Open [TALC.tv’s distribution page](https://talc.tv/network) and you can watch a backplow installation credited to Full Flow Hydraulics. You can also find a music performance. Neither video tells you whether you can sign up today. TALC is in selective beta, and public registration is closed.",
+      "sections": [
+        {
+          "heading": "Three questions for a video credit",
+          "paragraphs": [
+            "Who did the work? Who recorded it? Who has permission to publish the footage? On a job site the answers might be a hydraulic shop, an independent camera operator and a contractor with permission to use one approved cut.",
+            "For a submission, include the original link, the names as they should appear and any limits on reuse. If the soundtrack is cleared for one channel only, say so before anyone cuts a second version."
+          ]
+        },
+        {
+          "heading": "A feed is one stop on the trip",
+          "paragraphs": [
+            "Our [original TALC brand brief](/blog/talc-tv-iam-brand-creation-management) raised a practical problem. A network diagram can make every destination look connected. You can check the actual route yourself.",
+            "Choose a published story, open the original and compare its link with the content package. The journal is live. RSS and JSON feeds make stories available to readers and integrations. Downloading a package leaves the next publishing decision with the person who controls the destination."
+          ]
+        },
+        {
+          "heading": "Keep the source in the short version",
+          "paragraphs": [
+            "An excerpt headed “Watch the install” loses its meaning when someone forwards it. “Full Flow Hydraulics installs a backplow” keeps the subject and the credit together. Add a link to the complete story so a viewer can find the rest of the work.",
+            "Our [guide to TALC excerpts](/blog/seo-for-talc-excerpts) walks through that edit. Check the [pre-launch note](https://talc.tv/network#publisher) for the status of registration and the policy planned for launch."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Why Industry Army Marketing calls itself a publishing house",
+          "href": "/blog/inside-iam-digital-publishing-house"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Does a story on TALC automatically appear on social accounts?",
+        "a": "No. A public story and a downloadable package do not establish that anyone posted it to another account."
+      }
+    ],
+    "publishedAt": "2026-12-15T04:20:16.000Z",
+    "date": "December 14, 2026"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "Publishing",
+    "plural": "publishers",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "slug": "mining-minute-read-the-date-before-the-headline",
+    "title": "The Mining Minute and the week-old news problem",
+    "cardTitle": "The Mining Minute and the week-old news problem",
+    "excerpt": "A Monday inbox can make a Thursday announcement look new. Here is how to date a mining brief when the same release turns up twice.",
+    "metaDescription": "A Monday inbox can make a Thursday announcement look new. Here is how to date a mining brief when the same release turns up twice.",
+    "image": "/journal/mining-minute-read-the-date-before-the-headline.svg",
+    "imageAlt": "The mining desk — Two dates, one story",
+    "imageCaption": "Industry Army Marketing • Inside the publishing house, part 4 of 5",
+    "ogImage": "/journal/mining-minute-read-the-date-before-the-headline.svg",
+    "ogImageAlt": "The mining desk — Two dates, one story",
+    "richContent": {
+      "intro": "Suppose a junior explorer announces a sampling program on Thursday. A distributor emails the release on Monday. The subject line says “News today.” What happened on Monday? So far, all we know is that an email arrived.",
+      "sections": [
+        {
+          "heading": "Put two dates on the desk",
+          "paragraphs": [
+            "Open the issuer’s original announcement and record its date. Then record when you received the copy. Compare the project name, location, scope and wording. An identical release with a different delivery time is one announcement.",
+            "Check the verbs next. “Plans to collect samples,” “has collected samples” and “has received results” describe three different stages. In this example, the company has announced a plan. A headline about results would take the reader two steps beyond the evidence."
+          ]
+        },
+        {
+          "heading": "What fits in a minute",
+          "paragraphs": [
+            "Here is a short version for the hypothetical example. “On Thursday the company announced plans to collect samples at the property. The release describes the proposed work area. It gives no collection date or laboratory results.” In a published brief, give the calendar date, name the issuer and link the original document.",
+            "If Monday brings a revised map, say what the revision changes. A correction to a boundary deserves a sentence about the boundary. Repeating Thursday’s announcement under a new date obscures the one useful change."
+          ]
+        },
+        {
+          "heading": "Why the magazine needs an archive",
+          "paragraphs": [
+            "The [first account of building The Mining Minute](/blog/mining-minute-magazine-sector-foundations) proposed using a minute to add context. A dated sequence is one way to make good on that idea. Link the later results to the earlier plan so a reader can compare what was proposed with what was done.",
+            "The [editorial standards](https://theminingminute.com/editorial/) also explain how to distinguish a company initiative from a reported piece. Readers need both the source of the information and the relationship behind its publication."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Why Industry Army Marketing calls itself a publishing house",
+          "href": "/blog/inside-iam-digital-publishing-house"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Did the sampling announcement in this article happen?",
+        "a": "The Thursday and Monday example is fictional. It demonstrates an editing decision without attributing a claim to a real issuer."
+      }
+    ],
+    "publishedAt": "2026-12-15T04:20:15.000Z",
+    "date": "December 14, 2026"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "Publishing",
+    "plural": "publishers",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "slug": "love-our-listings-after-the-listing-expires",
+    "title": "What survives a sold listing at Love Our Listings?",
+    "cardTitle": "What survives a sold listing at Love Our Listings?",
+    "excerpt": "The price changes. The photographs have an owner. The best part of a property story might still be the walk from the kitchen to the water.",
+    "metaDescription": "The price changes. The photographs have an owner. The best part of a property story might still be the walk from the kitchen to the water.",
+    "image": "/journal/love-our-listings-after-the-listing-expires.svg",
+    "imageAlt": "The property desk — Beyond the sale",
+    "imageCaption": "Industry Army Marketing • Inside the publishing house, part 5 of 5",
+    "ogImage": "/journal/love-our-listings-after-the-listing-expires.svg",
+    "ogImageAlt": "The property desk — Beyond the sale",
+    "richContent": {
+      "intro": "Imagine a waterfront home photographed from the end of its dock. From that angle the deck looks level with the shore. Walk out of the kitchen and there are three flights of stairs. Which photograph belongs in a property magazine? I’d run the view and the stairs.",
+      "sections": [
+        {
+          "heading": "Give the reader a route through the house",
+          "paragraphs": [
+            "The [original Love Our Listings brand story](/blog/love-our-listings-iam-brand-creation-management) put the experience of a property at the centre of the magazine. A sequence of three pictures can do that work. Start at the kitchen door. Show the landing where the path turns. Finish on the dock looking back.",
+            "The middle photograph is the one most likely to disappear in a tight edit. Keep it. That landing explains the slope, the distance and how the architect made room for a seat out of the wind. A wide shot from the water cannot do that alone."
+          ]
+        },
+        {
+          "heading": "Write two kinds of caption",
+          "paragraphs": [
+            "For the design story, describe what the photograph shows. “A covered landing divides the stairs between the kitchen and the dock.” For the sales information, give the source and date of the listing details and direct enquiries to the responsible agent.",
+            "Now imagine the home sells. Retire the invitation to book a showing and check the listing status with the agent. The architectural observation still makes sense. Check the image permissions separately before keeping the photographs online."
+          ]
+        },
+        {
+          "heading": "What the magazine owes a future reader",
+          "paragraphs": [
+            "A reader who opens an old feature should know when the home was photographed and whether an agent paid for the placement. Those facts still matter after the sale. The [magazine’s publisher disclosure](https://loveourlistings.com/about#publisher) explains how paid features fit alongside editorial selections.",
+            "Try reading a property story with the asking price covered. If you can still describe something distinctive about living there, you have a reason to keep the story in the archive."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Why Industry Army Marketing calls itself a publishing house",
+          "href": "/blog/inside-iam-digital-publishing-house"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can a magazine keep every listing photo after a sale?",
+        "a": "Check the permission for each photograph, including the approved use and duration. Request permission for continued publication when the original agreement does not cover the archive."
+      }
+    ],
+    "publishedAt": "2026-12-15T04:20:14.000Z",
+    "date": "December 14, 2026"
+  },
+  {
+    "brand": "Industry Army Marketing",
     "trade": "Contractor marketing",
     "tradeShort": "Contractor marketing",
     "plural": "contractors",
