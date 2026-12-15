@@ -31,6 +31,17 @@ const Legal = () => (
       highlight="Hub"
       description="IAM's legal resources portal for contractors, trades, and small businesses. Powered by lawyersadvice.co — straight answers, no jargon."
     />
+    <section id="publisher" className="scroll-mt-28 border-b border-border bg-card/30 py-14">
+      <div className="container mx-auto max-w-5xl px-4">
+        <h2 className="font-display text-4xl text-foreground mb-6">Publisher and editorial policy</h2>
+        <div className="max-w-3xl space-y-4 text-muted-foreground leading-relaxed">
+          <p>Industry Army Marketing (IAM) publishes industry news, guides and video through its own publications and channels. IAM also sells marketing services, advertising and content distribution.</p>
+          <p><strong>Editorial decisions.</strong> Editors choose what to cover and how to report it. Buying marketing services or distribution does not buy independent coverage, a favourable review or an endorsement.</p>
+          <p><strong>Commercial disclosures.</strong> We label advertising and sponsored features where they appear. When a business we cover is also an IAM client, we disclose that relationship in the coverage.</p>
+          <p><strong>Corrections.</strong> Contact the publication directly or email <a className="underline" href="mailto:partnerships@industryarmymarketing.com">partnerships@industryarmymarketing.com</a> with the page link, the statement in question and a supporting source. You can also flag a missing sponsorship label here.</p>
+        </div>
+      </div>
+    </section>
     <section className="py-20">
       <div className="container mx-auto px-4 max-w-6xl">
         <p className="text-primary uppercase tracking-[0.3em] text-xs font-semibold mb-3">For Contractors</p>
