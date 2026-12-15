@@ -1,6 +1,161 @@
 [
   {
     "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "Should I change my normal weekly schedule for one holiday?",
+        "a": "Use the temporary hours feature when it fits the change. Verify the ordinary week again once the exception ends."
+      },
+      {
+        "q": "Can a crew work while the shop is listed as closed?",
+        "a": "Yes, a crew may honour existing appointments while the public counter remains closed. Tell booked customers how to reach the right person."
+      },
+      {
+        "q": "Where should a business list pickup cutoffs?",
+        "a": "Put them beside the collection instructions and in the order confirmation. Include the location and date so a forwarded copy remains useful."
+      },
+      {
+        "q": "What if the map and website disagree?",
+        "a": "Confirm the operating plan with the branch lead, correct the affected channels and contact customers whose arrangements may have changed."
+      },
+      {
+        "q": "Are holiday hours guaranteed to appear in search results?",
+        "a": "No. Publishing consistent, dated information helps readers verify the plan, but a business cannot control every display."
+      },
+      {
+        "q": "How do I handle two locations with different closing times?",
+        "a": "Write a separate exception for each branch, include the address and have a local lead review the public entry before the change."
+      }
+    ],
+    "slug": "contractor-holiday-hours",
+    "title": "Holiday hours for contractors with a shop and a field crew",
+    "cardTitle": "Which parts of the business are open?",
+    "excerpt": "A customer can collect a part while your phone desk is closed. A single opening time cannot explain both. See how a shop can publish exceptions and retire them cleanly.",
+    "metaDescription": "Publish holiday hours that distinguish the parts counter, office phone and field crew. Check the dates on your website, business profile and booking calendar.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A shopkeeper turns a hanging card at a glass door as snow falls outside. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A shopkeeper turns a hanging card at a glass door as snow falls outside. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Give each location a dated holiday notice that says what a customer can actually do there. Include the closing time for the last ordinary day, the exceptions, the first normal opening and a way to handle existing appointments. Check the public listing, shop door, phone greeting and appointment system against that notice before sending anyone a holiday reminder.",
+      "sections": [
+        {
+          "heading": "A Saturday pickup that never should have been promised",
+          "paragraphs": [
+            "Imagine a fictional glass repair shop in New Westminster. On an ordinary Saturday the office takes calls until noon, a crew installs premeasured panels and customers can collect cut glass through the side entrance. A holiday falls on Friday. The manager gives the office a long weekend. A crew has agreed to finish a Saturday installation in a building with restricted weekday access.",
+            "A neighbour walks over on Saturday carrying the receipt for a small shelf. The website said crews were working. A map listing said the shop opened at nine. A handwritten sign at the side door says the shop is closed until Monday. Each person who updated a channel knew something true about the weekend. The customer needed the one piece of information nobody thought to put online.",
+            "Start the correction by finding out where the promise came from. A parts page may say that paid orders can be collected any Saturday morning. Changing the homepage alone leaves that answer intact. A receipt template may print the ordinary hours without exceptions. Calling the customer who complained will help one household. A better correction also reaches people who have already received the same directions.",
+            "For a small company, the most effective planning meeting may happen beside the outgoing order shelf. Pick up three real orders with different collection dates. Ask the person responsible for each one how they expect the customer to get possession of it. Look for a gap between the staff arrangement and the instructions the customer can see."
+          ]
+        },
+        {
+          "heading": "Decide who can authorize a change",
+          "paragraphs": [
+            "The employee who edits the website might know which calendar to change and still have no authority to commit somebody to a shift. Give the person responsible for each public service one question to answer. When will a member of the public be able to complete this specific task at this location?",
+            "The shop lead answers for walk-ins and material collection. Dispatch answers for vehicles already assigned to visits. The office lead answers for calls, messages and changes to bookings. Where a supplier delivers directly, check the handoff with that supplier before putting a delivery expectation in your notice. A shop opening time tells a homeowner little about when a third party will arrive.",
+            "Record the answers together with the name of the person who confirmed each one and the time of confirmation. Separate your working notes from the public notice. Staff names, phone extensions and customer references belong in the internal record. The public version needs a responsible business contact and a dependable instruction.",
+            "Give the dispatcher a useful way to say that the answer is uncertain. A crew can have confirmed jobs while the capacity for new requests remains undecided. In that case, tell new callers how to leave a request and when the office expects to consider it. Avoid advertising an open appointment window until someone has agreed to staff it."
+          ]
+        },
+        {
+          "heading": "Write the exception in the language of a visit",
+          "paragraphs": [
+            "Here is a sample notice for the fictional shop. The dates are examples for demonstrating how a Friday closure can affect the surrounding days. They carry no implication about a company's legal obligations or the status of any holiday.",
+            "“New Westminster pickup counter and office phone. Thursday, December 24, 2026, close at noon Pacific. Friday, December 25, through Sunday, December 27, closed for pickups and calls. Collections resume Monday, December 28, at 9 a.m. Pacific. Please wait for your ready notice before coming to collect glass.”",
+            "Add a separate line for field work. “If you already have a confirmed Saturday installation, keep the arrival window in your confirmation. For changes, use the contact printed on that confirmation. We will review new installation requests when the office reopens on Monday.”",
+            "The two paragraphs let a reader distinguish an existing promise from a new request. Somebody who lands directly on the parts page can read the first paragraph in isolation. A building manager can forward the second paragraph to a caretaker who needs to let the crew into a common area. Neither reader needs to interpret a slogan about being available all weekend.",
+            "Spell out the year when the notice can survive in a forwarded message or an indexed page. Write out noon and midnight when a numerical time might cause doubt. Put the location beside the affected service, particularly if a single website covers several branches across time zones."
+          ]
+        },
+        {
+          "heading": "Keep the ordinary schedule intact",
+          "paragraphs": [
+            "Google Business Profile Help describes special hours for temporary changes, including closures of up to six consecutive days. That distinction helps an editor choose between entering a short exception and accidentally rewriting the normal weekly pattern. Check the current guidance for longer closures before entering a series of short exceptions.",
+            "For the example shop, review the public-facing function of the listing first. If the profile represents the customer counter, the Saturday installation crew does not make that counter available to visitors. Enter the customer hours appropriate to the profile. Explain other service arrangements on the business website, where there is room to distinguish them clearly.",
+            "A second branch can introduce an easy copying mistake. Suppose the New Westminster counter closes Thursday at noon while a Burnaby branch takes pickups until four. Print the two addresses on separate review sheets. Have the branch leads compare the exact public place names and map positions with their own entrances. A correct time under the wrong branch name can be harder to spot than a missing date.",
+            "After submitting the changes, record what the public sees. A saved setting gives you evidence that somebody entered a time. It cannot tell you when every visitor will see it. If a listing still shows the former hours, make the website notice prominent, contact affected customers directly through their established channels and check the public view again before opening day."
+          ]
+        },
+        {
+          "heading": "Put a durable answer where the decision happens",
+          "paragraphs": [
+            "A useful hours page has a stable address, the regular schedule, a dated exception near the top and specific contact options. A customer returning from an old receipt should be able to find the current answer at the same address next year. Keep the latest information in ordinary readable text so it remains useful when images are blocked or enlarged.",
+            "Use short references to that page at points where a visitor decides to travel. Good places include the pickup instructions, the page explaining how to order cut glass, the directions beneath the map and the confirmation shown after an order. A direct link labelled “Check this week’s pickup hours” can do more work than a banner that visitors dismiss before choosing a service.",
+            "Decide where the dates will be maintained. If the website lets one editor update a shared notice and display it on several pages, the editor has fewer opportunities to leave an obsolete copy behind. Where each page is handwritten, keep a list of the exact addresses that contain the exception. That list becomes the removal checklist after the holiday.",
+            "Consider a visitor who searches for the company name and a neighbourhood. They may enter through an old project article that still contains a permanent footer describing Saturday service. Include the current hours link in that footer. Avoid letting a fixed line about Saturday collection compete with the dated information on the location page."
+          ]
+        },
+        {
+          "heading": "Match machine-readable hours to the visible promise",
+          "paragraphs": [
+            "If the site publishes structured data, ask the developer which business or location each record represents. Google's Local Business documentation describes fields for regular business hours. Schema.org also defines a property called specialOpeningHoursSpecification for exceptions. The existence of a vocabulary term does not guarantee how a particular search service will display the information.",
+            "Start with a single location. Place the ordinary opening schedule, the proposed exception and the visible notice side by side. Check the start and end dates of the exception, the service represented by each time and the interpretation of any interval that crosses midnight. If the developer cannot identify which branch owns the record, resolve that ambiguity first.",
+            "On the glass shop's page, a record describing closed pickup hours would conflict with a prominently displayed claim of all-day public access. Resolve that disagreement in the text and the underlying facts before attempting to improve the markup. A perfectly formatted record can still contain the wrong answer.",
+            "Ask for a sample of the rendered page after the update. Some sites combine data supplied by a theme, a location directory and a booking tool. Each may generate a separate business description. Make the location name, street address and customer-facing hours consistent wherever they refer to the same public service. Do not assign invented hours to the crew to fill a missing field."
+          ]
+        },
+        {
+          "heading": "Test the handoff to a real customer",
+          "paragraphs": [
+            "Choose three test cases before the date arrives. One person wants a new order. A second has already paid for an item. A third needs the field crew to use a different entrance. Use fictional records in a test environment or review the wording with staff. Keep real customer names and addresses out of screenshots.",
+            "For the new buyer, start with a phone and look up the store without using administrative access. Read the first result, then follow its directions link. Can the buyer work out the last time to collect an order? Is there a clear distinction between placing an order and receiving a ready notice? If the page promises immediate pickup, test whether the order system can honour it.",
+            "For the buyer who has paid, open the email template that went out before the holiday policy changed. A banner added this morning cannot reach the old message. Decide who will contact customers whose planned collection now falls inside the closure. Use the order register to confirm that every affected order has an owner for that follow-up.",
+            "For the building contact, try the stated route for changing access details. Check which desk receives the message and whether that desk will actually be staffed. A voicemail that nobody checks until Monday cannot convey a gate change to the Saturday crew. Agree on a workable route before issuing the final message."
+          ]
+        },
+        {
+          "heading": "Decide what to do if the plan changes again",
+          "paragraphs": [
+            "A last-minute change needs a shorter decision process than the original plan. Imagine the Saturday crew loses access to the building. The dispatcher should first determine which existing appointments are affected. A closed gate at a single building offers no evidence that every installation in the region has been cancelled.",
+            "Use the narrowest accurate update. Contact the building representative through the agreed channel. If other customers need to know about a wider change, publish the affected area and service, the time the message was checked and the next point at which dispatch expects to have an answer. Keep the previous wording in your internal notes so staff can understand what a customer may have read.",
+            "When someone reports a disagreement, ask where they saw the time. An old photograph of a door sign, a business directory entry and a checkout message have different owners. Asking the caller to quote the wording can be more useful than assuming that the map is wrong again. Collect only the information needed to find the obsolete instruction."
+          ]
+        },
+        {
+          "heading": "Close out the exception on the first regular morning",
+          "paragraphs": [
+            "Have a member of staff follow the customer route before the first pickup of the new week. Verify the entrance, the hours page, a new confirmation and the greeting on the public number. Check whether queued appointment requests have an assigned person. A calendar can roll forward automatically while the office greeting stays on holiday.",
+            "Keep a brief record of avoidable trips, unanswered requests and late corrections. If four people arrived during the closure and three relied on a receipt, changing that template may be the most useful improvement for the next holiday. The small sample tells you where those customers looked. It does not establish how everybody uses the website.",
+            "Save the next holiday planning date beside the normal staff roster. Reuse the list of channels and responsible roles. Make fresh decisions about the actual hours each time. A branch may have moved, an installer may now handle pickups by appointment, or the shop may have changed its supplier arrangements. The next notice should reflect the business that will greet the customer when they arrive.",
+            "An especially useful handover is the first customer question that took more than one call to resolve. Copy the wording without names into the next planning sheet. For example, a buyer might have asked whether a friend could collect a paid order on Thursday. The opening hours answered only half the question. Before the next closure, agree on how the shop will handle collection by someone else and place that instruction next to the pickup cutoff. It can save a caller from arranging two unnecessary trips."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Business Profile Help, How to set special hours",
+          "href": "https://support.google.com/business/answer/6303076?hl=en"
+        },
+        {
+          "label": "Google Search Central, Local business structured data",
+          "href": "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+        },
+        {
+          "label": "Schema.org, Special opening hours specification",
+          "href": "https://schema.org/specialOpeningHoursSpecification"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A shopkeeper turns a hanging card at a glass door as snow falls outside. Credit: Industry Army Marketing.",
+    "image": "/journal/prepared/contractor-holiday-hours.jpg",
+    "ogImage": "/journal/prepared/contractor-holiday-hours.jpg",
+    "publishedAt": "2026-12-15T23:41:46.174529+00:00",
+    "date": "December 15, 2026",
+    "preparedQueueId": "IAM-prepared-contractor-holiday-hours"
+  },
+  {
+    "brand": "Industry Army Marketing",
     "trade": "Industry publishing",
     "tradeShort": "Publishing",
     "plural": "publishers",
