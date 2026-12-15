@@ -1,5 +1,5 @@
 """Release reviewed IAM packages through the repository's production branch."""
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 import os
@@ -21,6 +21,9 @@ PUBLIC = ROOT / 'artifacts/industry-army/public'
 ORIGIN = 'https://www.industryarmymarketing.com'
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 PT = ZoneInfo('America/Los_Angeles')
+MIN_INTERVAL = timedelta(hours=1)
+# Absorb small fluctuations in scheduled start times within the existing job timeout.
+MAX_WAIT = timedelta(seconds=90)
 
 
 def read(path):
@@ -32,14 +35,22 @@ def fetch(path):
         return response.read()
 
 
+def instant(value):
+    # Journal entries include UTC Z as well as explicit offsets.
+    result = datetime.fromisoformat(value[:-1] + '+00:00' if value.endswith('Z') else value)
+    if result.tzinfo is None:
+        raise ValueError('Missing time zone in publication history or release time')
+    return result.astimezone(timezone.utc)
+
+
 def due_packages(now):
     packages = []
     for path in QUEUE.glob('*/post.json'):
         package = read(path)
-        release_at = datetime.fromisoformat(package['releaseAt'])
-        if release_at.tzinfo is None:
-            raise ValueError(f'Missing time zone: {path}')
-        if package.get('status') == 'approved' and release_at <= now:
+        if package.get('status') != 'approved':
+            continue
+        release_at = instant(package['releaseAt'])
+        if release_at <= now:
             packages.append((release_at, path, package))
     return sorted(packages)
 
@@ -64,19 +75,39 @@ def validate(path, package):
     return post, source
 
 
-def prepare(now):
+def prepare(now, *, scheduled=False):
+    now = now.astimezone(timezone.utc)
     waiting = due_packages(now)
     if not waiting:
         return ''
+    journal = read(JOURNAL)
+    # A previous push can outlive its runner. Finish its verification first,
+    # even if an older dated package has since been added to the queue.
+    existing = {item['slug']: item for item in journal}
+    for _, path, package in waiting:
+        slug = package['article']['slug']
+        if slug in existing:
+            if existing[slug].get('preparedQueueId') != package['id']:
+                raise ValueError(f'Slug already exists in the journal: {slug}')
+            validate(path, package)
+            return slug
+
+    # The committed journal survives fresh runners and manual redispatches.
+    # Consider every journal writer, time zone and row order. Never consume
+    # missed time slots or use the scheduled releaseAt as the last publication.
+    if journal:
+        ready = max(instant(item['publishedAt']) for item in journal) + MIN_INTERVAL
+        delay = ready - now
+        if scheduled and timedelta(0) < delay <= MAX_WAIT:
+            time.sleep(delay.total_seconds())
+            now = datetime.now(timezone.utc)
+        if now < ready:
+            print(f'Hourly interval active until {ready.isoformat()}', file=sys.stderr)
+            return ''
+
     _, path, package = waiting[0]
     post, source = validate(path, package)
     slug = post['slug']
-    journal = read(JOURNAL)
-    existing = next((item for item in journal if item['slug'] == slug), None)
-    if existing:
-        if existing.get('preparedQueueId') != package['id']:
-            raise ValueError(f'Slug already exists in the journal: {slug}')
-        return slug  # An earlier push succeeded. Recheck production before releasing another article.
 
     try:
         fetch('/blog/' + slug)
@@ -94,7 +125,7 @@ def prepare(now):
     image = '/' + destination.relative_to(PUBLIC).as_posix()
     local = now.astimezone(PT)
     post.update(image=image, ogImage=image, ogImageAlt=post['imageAlt'],
-                publishedAt=now.isoformat(timespec='seconds'),
+                publishedAt=now.isoformat(),
                 date=f'{local:%B} {local.day}, {local.year}', preparedQueueId=package['id'])
     JOURNAL.write_text(json.dumps([post, *journal], indent=2, ensure_ascii=False) + '\n')
     return slug
@@ -138,7 +169,7 @@ def verify(slug):
 
 if __name__ == '__main__':
     if sys.argv[1:] == ['prepare']:
-        print(prepare(datetime.now(timezone.utc)))
+        print(prepare(datetime.now(timezone.utc), scheduled=os.environ.get('GITHUB_EVENT_NAME') == 'schedule'))
     elif len(sys.argv) == 3 and sys.argv[1] == 'verify' and SLUG.fullmatch(sys.argv[2]):
         verify(sys.argv[2])
     else:

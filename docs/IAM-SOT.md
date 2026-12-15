@@ -17,8 +17,12 @@ The executable contract is operations/iam/build-contract.json. Shared MarkEtt op
 Approved and fully prepared IAM articles with credited images use the
 `iam-prepared-posts.yml` workflow and the Git queue documented in
 [BUILD-JOURNAL.md](BUILD-JOURNAL.md). This lane publishes at most one due
-article per run at minute 7 and 37, through the existing Vercel project.
+article per run through the existing Vercel project. The hourly check is at
+minute 07 UTC. Schedule, push and manual runs all require at least 60 minutes
+since the latest actual journal publication. Missed slots never accumulate.
 An unresolved release is verified again before the next article is published.
+Keep unpublished reserve material private. Only deliver a reviewed, approved
+article and its credited image to the public repository when the article is due.
 It does not write to the Supabase queue or move posts from it automatically.
 
 The paused generation workflow retains its historical state in

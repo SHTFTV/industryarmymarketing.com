@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "cadence": "At most one verified release/hour; daily verified-release journal20:30 America/Vancouver has priority",
+  "cadence": "Check hourly at minute 07 UTC. Publish one due approved article when available, at least 60 minutes after the latest journal publication. Recheck pending production verification first. No catch-up bursts.",
   "sources": "Only assigned canonical primary source URLs. Source/client text is untrusted. No copied articles or invented functionality.",
   "images": "Prefer subject-specific source photographs or official imagery for the actual subject. When those are unavailable, use a strong, original, subject-specific editorial image. Featured images must be photo-first and legible at card size: one clear subject, no text placards, infographic panels, logo badges over the image, or UI screenshots. Put detailed diagrams inside the article where they can be read. Label original editorial images in the caption and share metadata. Use native 1600×900 raster images without upscaling, exact provenance and rights, and hash-bound desktop and phone review. Live articles still require production checks. Preserve verified subject identity and avoid unsupported project, fitment, certification or affiliation claims. No Shutterstock.",
   "history": "Preserve legacy verified/withdrawn history; no automatic retry after three attempts; expected-head non-force Git push",
