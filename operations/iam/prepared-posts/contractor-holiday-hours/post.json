@@ -150,7 +150,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A shopkeeper turns a hanging card at a glass door as snow falls outside. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-15T23:41:01+00:00",
   "mediaSha256": "fbf9041923121445d6d6d324bde831dc7e7a316d330c564bb73e40b1d3eb63d0",
   "media": {
@@ -186,5 +186,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "fbf9041923121445d6d6d324bde831dc7e7a316d330c564bb73e40b1d3eb63d0"
-  }
+  },
+  "verifiedAt": "2026-12-15T23:43:06.162153+00:00",
+  "publishedAt": "2026-12-15T23:41:46.174529+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-holiday-hours",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49676227897"
 }
