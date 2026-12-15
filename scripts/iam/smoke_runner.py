@@ -13,6 +13,7 @@ import base64
 import io
 import html
 from readonly_proof import notice
+from runtime import digest
 from prebuild import rules
 from media_contract import CONFIG, JOURNAL, coverage, inventory
 
@@ -168,6 +169,29 @@ def verify_hourly_page(page,bound,response,width,output,checked_assets):
         card.screenshot(path=str(output/(bound['slug']+'-card-'+str(width)+'.png')))
     finally:card_page.close()
     return {'campaignId':bound['campaignId'],'bodySha256':bound['bodySha256'],'runtimeBodyHeaderMatched':True,'bodyProbesMatched':True,'titleMatched':True,'imageHashMatched':True,'heroCardSocialMatched':True,'faqPairsMatched':6,'imageGeometry':geometry,'heroCardSocialSha256':bound['imageSha256'],'visibleDisclosureMatched':True,'articleAgeSeconds':bound['ageSeconds'],'visualReviewStatus':'mechanical-pass-taste-review-not-inferred'}
+def latest_prepared_binding(root, journal):
+    """Bind only the newest published Git package. Never enumerate private drafts."""
+    latest = max((post for post in journal if post.get('preparedQueueId')),
+                 key=lambda post: instant(post['publishedAt']), default=None)
+    if latest is None:
+        return None
+    slug = latest['slug']
+    if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
+        raise ValueError('Invalid prepared article slug')
+    package = json.loads((Path(root) / 'operations/iam/prepared-posts' / slug / 'post.json').read_text())
+    article = package['article']
+    if (latest['preparedQueueId'] != package['id'] or article['slug'] != slug
+            or article['title'] != latest['title']):
+        raise ValueError('Published journal entry differs from the prepared package')
+    image = '/journal/prepared/' + slug + '.jpg'
+    if latest.get('image') != image or latest.get('ogImage') != image:
+        raise ValueError('Prepared hero and share paths differ from the journal')
+    asset = {'path': image, 'sha256': package['mediaSha256']}
+    return {'slug': slug, 'title': article['title'], 'sourcePostSha256': digest(latest),
+            'caption': article['imageCaption'], 'disallowInlineMedia': False,
+            'requiredLiveParagraphs': [], 'hero': asset, 'share': asset}
+
+
 def canonical_for(route):
     return BASE+route.split('?',1)[0]
 def assert_scope(config):
@@ -183,7 +207,8 @@ def main():
     media=coverage(ROOT,journal,registry,media_config)
     media_inventory=inventory(ROOT,journal,registry)
     (output/'journal-media-inventory.json').write_text(json.dumps(media_inventory,indent=2)+'\n')
-    routes=list(dict.fromkeys(ROUTES+list(media['browserPosts'])))
+    browser_posts = dict(media['browserPosts'])
+    routes=list(dict.fromkeys(ROUTES+list(browser_posts)))
     loaded=rules(ROOT,remote=os.environ.get('GITHUB_ACTIONS')=='true')
     config=json.loads((ROOT/'operations/iam/build-contract.json').read_text())
     role_ref=assert_scope(config)
@@ -194,6 +219,17 @@ def main():
     result['journalAssetCounts']=media_inventory['assetCounts']
     result['journalArticleCount']=media_inventory['articleCount']
     result['errors'].extend({'stage':'media-contract',**error} for error in media['errors'])
+    try:
+        latest = latest_prepared_binding(ROOT, journal)
+        if latest:
+            route = '/blog/' + latest['slug']
+            # Preserve any stronger existing registered contract on this route.
+            if route not in browser_posts:
+                browser_posts[route] = latest
+                routes.append(route)
+            result['preparedArticleRoute'] = route
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        result['errors'].append({'stage': 'prepared-article', 'reason': str(exc)[:240]})
     checked_assets={}
     hourly_by_route={}
     result['hourlyPipeline']={'status':'unknown','reason':'Public discovery has not completed','coverageCadenceAssumed':False}
@@ -253,8 +289,8 @@ def main():
                             if route.startswith('/contact'):
                                 check['enquiryMode']=page.locator('[data-enquiry-mode]').get_attribute('data-enquiry-mode')
                                 if 'Article submissions are closed' not in page.locator('body').inner_text():raise AssertionError('Guest interest notice missing')
-                            if route in media['browserPosts']:
-                                bound=media['browserPosts'][route]
+                            if route in browser_posts:
+                                bound=browser_posts[route]
                                 image_path=bound['hero']['path']
                                 if page.locator('h1').inner_text()!=bound['title']:raise AssertionError('Article title differs from reviewed post')
                                 if bound['disallowInlineMedia'] and page.locator('[data-iam-journal-article]').evaluate('''article=>[...article.querySelectorAll('img')].some(i=>(i.getAttribute('src')||'').split(/[?#]/)[0].toLowerCase().endsWith('.svg'))'''):raise AssertionError('Removed decorative SVG images remain in the live article')
@@ -288,7 +324,7 @@ def main():
                                 check['hourlyBinding']=verify_hourly_page(page,hourly_by_route[route],response,width,output,checked_assets)
                             if route=='/blog':
                                 check['registeredCards']=[]
-                                for article_route,bound in media['browserPosts'].items():
+                                for article_route,bound in browser_posts.items():
                                     card=page.locator('a[href="'+article_route+'"] img').first
                                     if not card.count():
                                         check['registeredCards'].append({'route':article_route,'status':'not-in-current-listing'});continue
