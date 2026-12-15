@@ -207,7 +207,9 @@ def main():
             try:
                 with urllib.request.urlopen(BASE+'/source-version.json',timeout=15) as response:identity=json.load(response)
                 if identity.get('repository')=='SHTFTV/industryarmymarketing.com' and identity.get('sotSha256')==result['loadedHash']:
-                    converged=True
+                    converged = (os.environ.get('GITHUB_EVENT_NAME') != 'push' or
+                                 not os.environ.get('GITHUB_SHA') or
+                                 identity.get('sourceCommit') == os.environ['GITHUB_SHA'])
                     for route,expected in media['browserPosts'].items():
                         with urllib.request.urlopen(BASE+route,timeout=15) as article_response: article_html=article_response.read().decode()
                         if expected['hero']['path'] not in article_html:converged=False;break
@@ -246,7 +248,7 @@ def main():
                             if page.locator('h1').count()!=1:raise AssertionError('Expected one visible page heading')
                             page.wait_for_function('''() => [...document.images].filter(i=>{const r=i.getBoundingClientRect();return r.width>0&&r.height>0&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth}).every(i=>i.complete&&i.naturalWidth>0)''',timeout=15000)
                             layout=page.evaluate('''() => ({width:innerWidth,overflow:document.documentElement.scrollWidth>innerWidth,broken:[...document.images].filter(i=>{const r=i.getBoundingClientRect();return r.width>0&&r.height>0&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth&&(!i.complete||!i.naturalWidth)}).length})''')
-                            if layout['overflow'] or layout['broken']:raise AssertionError('Overflow or visible broken image')
+                            if layout['overflow'] or layout['broken']:raise AssertionError(f'Overflow or visible broken image: {layout}')
                             if route=='/guest-post' and 'Guest article submissions are currently closed' not in page.locator('body').inner_text():raise AssertionError('Guest article gate missing')
                             if route.startswith('/contact'):
                                 check['enquiryMode']=page.locator('[data-enquiry-mode]').get_attribute('data-enquiry-mode')

@@ -1,6 +1,6 @@
 import { trackEvent } from "@/lib/analytics";
 import { captureReferral, referralNote } from "@/lib/enquiryAttribution";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { motion } from "framer-motion";
 import { z } from "zod";
@@ -71,11 +71,15 @@ const ContactSection = ({
   successDescription = "We'll review your enquiry and contact you about the next step.",
 }: ContactSectionProps) => {
   const [params] = useSearchParams();
+  // The static page has no query string. Add the guest notice after hydration.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
   const tierParam = (params.get("tier") || "").toLowerCase();
   const tier: "directory" | "exclusive" | null =
     tierParam === "directory" || tierParam === "exclusive" ? tierParam : null;
   const marketIsVancouver = params.get("market") === "vancouver";
   const request = ["marketing", "branding", "guest-post", "partnership"].includes(params.get("request") || "") ? params.get("request")! : "";
+  const guestInterest = mounted && request === "guest-post";
   const requestMessages: Record<string, string> = {
     marketing: marketIsVancouver
       ? "I would like to discuss Vancouver SEO and industry marketing.\nWebsite:\nIndustry and main service:\nCustomers I want to reach:\nWhat I want to improve:\n"
@@ -184,16 +188,16 @@ const ContactSection = ({
           animate={{ opacity: 1, y: 0 }}
           className="text-center mb-16"
         >
-          {request === "guest-post" && <p className="rounded-lg border border-primary p-4 mb-6 text-sm text-foreground">Article submissions are closed. This is an interest enquiry, with optional reopening updates. Include only public business information; do not send identity documents or confidential records.</p>}
+          {guestInterest && <p className="rounded-lg border border-primary p-4 mb-6 text-sm text-foreground">Article submissions are closed. This is an interest enquiry, with optional reopening updates. Include only public business information; do not send identity documents or confidential records.</p>}
           <p className="text-primary uppercase tracking-[0.3em] text-sm font-semibold mb-3">{eyebrow}</p>
           <h2 className="font-display text-5xl md:text-6xl text-foreground">{title}</h2>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
           {/* Info */}
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
             className="flex flex-col gap-8"
           >
             <p className="text-muted-foreground leading-relaxed">{intro}</p>
@@ -216,11 +220,11 @@ const ContactSection = ({
 
           {/* Form */}
           <motion.form
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
             onSubmit={handleSubmit}
             noValidate
-            className="flex flex-col gap-4"
+            className="min-w-0 flex flex-col gap-4"
           >
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
@@ -257,7 +261,7 @@ const ContactSection = ({
               </div>
               <div>
                 <Input
-                  placeholder={request === "guest-post" ? "City (optional)" : "City *"}
+                  placeholder={guestInterest ? "City (optional)" : "City *"}
                   value={form.city}
                   onChange={(e) => set("city", e.target.value)}
                   aria-invalid={!!errors.city}
@@ -272,9 +276,9 @@ const ContactSection = ({
                 value={form.trade}
                 onChange={(e) => set("trade", e.target.value)}
                 aria-invalid={!!errors.trade}
-                className="w-full h-10 rounded-md bg-card border border-border focus:border-primary focus:outline-none px-3 text-sm text-foreground"
+                className="min-w-0 max-w-full w-full h-10 rounded-md bg-card border border-border focus:border-primary focus:outline-none px-3 text-sm text-foreground"
               >
-                <option value="">{request === "guest-post" ? "Select your industry (optional)" : "Select your trade *"}</option>
+                <option value="">{guestInterest ? "Select your industry (optional)" : "Select your trade *"}</option>
                 {trades.map((t) => <option key={t} value={t}>{t}</option>)}
               </select>
               {errors.trade && <p className={errCls}>{errors.trade}</p>}
