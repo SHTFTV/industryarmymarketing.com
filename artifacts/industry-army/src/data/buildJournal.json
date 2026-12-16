@@ -16,6 +16,160 @@
     "contactBusiness": "iam",
     "faqs": [
       {
+        "q": "Why can a correct phone number on screen call the wrong office?",
+        "a": "The displayed text and the link destination can come from different settings. Call forwarding can also route a correct number to the wrong desk."
+      },
+      {
+        "q": "Should a website display the full number beside a call button?",
+        "a": "Yes. A visible number gives someone using a second device a way to call and helps staff identify discrepancies."
+      },
+      {
+        "q": "Can I test a mobile phone link on a laptop?",
+        "a": "You can inspect its address there. Confirm the actual calling experience on a phone as well."
+      },
+      {
+        "q": "What should I check after changing phone providers?",
+        "a": "Test direct dialling, website links, branch menus, scheduled forwarding, voicemail greetings and any tracking numbers that lead into the new system."
+      },
+      {
+        "q": "How can I test a campaign without paying for another click?",
+        "a": "Ask the campaign manager for an approved preview or test route that uses the same number replacement settings."
+      },
+      {
+        "q": "Does a tap prove somebody reached the business?",
+        "a": "No. A tap can open a dialler that the visitor closes. Use separate evidence for answered calls and completed requests."
+      }
+    ],
+    "slug": "service-business-phone-link-audit",
+    "title": "When the phone number looks right but the call goes elsewhere",
+    "cardTitle": "Audit every tap-to-call link on a service website",
+    "excerpt": "A new branch number can appear in every visible heading while an old number still receives calls. A short field test uncovers the difference.",
+    "metaDescription": "Test a service website’s phone links from the screen to the answering desk. Trace a wrong extension, stale mobile button or silent forwarding mistake.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A coordinator compares a mobile phone with the call reaching a plumbing office landline. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A coordinator compares a mobile phone with the call reaching a plumbing office landline. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "To check a tap-to-call link, compare the number a visitor reads, the number the link sends to a dialler and the destination that actually answers. Test all three from a public page on a phone outside the office system. Include the fixed button that appears after scrolling. That button can have a separate destination from the number at the top of the page.",
+      "sections": [
+        {
+          "heading": "The mystery of the old reception desk",
+          "paragraphs": [
+            "Picture a fictional appliance repair business that has opened a second service desk in Abbotsford. Staff in the original office answer calls from people who insist they tapped the new branch number. The webmaster checks the new location page on a laptop. Every digit appears correct.",
+            "A receptionist notices the pattern the following afternoon. The callers had all read a long page about commercial laundry repairs. Near the end, a floating button appeared that said “Call this branch.” Nobody remembered seeing the phone number itself. The button had been copied from a regional service template and still pointed to the first office.",
+            "This is a useful kind of failure to investigate because the website can pass several reasonable checks. The new number is visible on the branch page. A search for the old number in the page editor finds nothing. A call made by typing the displayed number reaches the right person. Each test answers a narrower question than the customers are asking.",
+            "Before touching any settings, ask a colleague to reproduce the customer's route from a clean browser. Write down which page they opened, what they tapped, what their phone displayed next and which desk received the call. A description such as “mobile is broken” gives a developer little to reproduce. A page address, a visible label and an exact outcome give them a short investigation."
+          ]
+        },
+        {
+          "heading": "Agree on what a successful call sounds like",
+          "paragraphs": [
+            "Begin with the person who answers. A business might deliberately route all calls to a central office. Two branches might share a switchboard during lunch. A franchise may use one number nationwide and ask for a postal code before transferring the call. Decide which of these arrangements is meant to apply before classifying a route as wrong.",
+            "For the appliance company, suppose the branch desk takes requests for residential repairs. A regional coordinator handles commercial laundry equipment, including work in Abbotsford. Sending the commercial page to the local desk may be a step backwards if that person must transfer every caller. The misleading part of the existing experience might be the words “this branch.”",
+            "Write a one-sentence expectation for each type of link. “A customer on the Abbotsford home appliance page reaches the local service desk during office hours.” “A customer viewing commercial laundry service reaches the regional equipment coordinator.” “A caller after office hours hears when the desk next reviews messages.”",
+            "Include whether a caller should expect a menu and which option fits the request. If an extension is necessary, give it visibly so a person calling from a desk phone can use it. Check that the greeting names a business the visitor recognizes. A perfectly routed call to an unfamiliar trading name can sound like a wrong number, especially when a caller is about to describe a problem at home."
+          ]
+        },
+        {
+          "heading": "Find the links that live outside the editor",
+          "paragraphs": [
+            "Make a small inventory by page type. Start with the home page, a branch page, a service page, a dated article, a paid campaign destination and the contact page. Add any directory listing or customer portal the company manages. Use a short list of representative pages first. Expand the review when you find a common problem.",
+            "For each page, check the header before scrolling, the menu after opening it, the body beside the service description and the footer. On a narrow display, scroll to the middle and wait for any contact bar to appear. Turn the phone sideways if the business has a different layout in landscape mode. A button can disappear at one width while its replacement has a different destination.",
+            "Now ask the site maintainer where each instance is stored. The body number might come from a location record. A menu may be maintained in a theme. A mobile button might be inserted by a booking company. A paid campaign can have its own contact block left over from a previous season. Knowing the owner of each component saves an editor from changing the same paragraph repeatedly.",
+            "Keep the test sheet small enough for a receptionist to use. Useful fields include the public URL, the label seen on screen, the expected desk, the number offered by the phone, the actual answer and the date checked. Use a separate internal reference when a provider account needs attention. Keep passwords and customer records out of the sheet."
+          ]
+        },
+        {
+          "heading": "Read the destination without placing a call",
+          "paragraphs": [
+            "A telephone link usually has a destination beginning with tel followed by a colon and a telephone number. The words or digits the reader sees can be different from that destination. A maintainer can inspect the rendered link in the browser. On many phones, activating it opens a dialler or a confirmation prompt. Device behaviour varies, so agree on a test window with the desk before tapping.",
+            "The IETF specification for telephone addresses, RFC 3966, describes global and local number forms. For an ordinary public number that can be written in international form, ask the developer to use a plus sign, country code and subscriber number in the link. Keep the printed version easy for a local reader to copy. A specialist should check any extension or private numbering arrangement with the provider.",
+            "Compare meaningful digits before worrying about spaces and parentheses. A country code can appear in one view and be implicit in another. A missing area code, two digits transposed or an extension appended as ordinary subscriber digits can change the result. Ask the maintainer to explain the intended representation rather than guessing from how the device groups numbers.",
+            "MDN's documentation for the HTML anchor element describes how telephone links depend on device capabilities. A desktop computer may present an application chooser. A work laptop may have no calling software configured. Leave the number visible as selectable text on the page so someone using a second device can complete the call."
+          ]
+        },
+        {
+          "heading": "Test the point at which the network takes over",
+          "paragraphs": [
+            "A correct number on the screen moves the investigation to a different layer. Ask the business to authorize a short test call on an ordinary line. Arrange a time when the answering team can identify the call without interrupting a busy dispatch period. Do not place test calls to emergency services or consume a line dedicated to urgent incidents.",
+            "Use a colleague's agreed business test phone outside the office extension system. Identify the call as a website check immediately. Ask the person answering which desk they represent and how they would normally handle the service named on the page. There is no need to simulate a distressed customer, invent an address or record the conversation.",
+            "If the right number reaches the wrong desk, compare the direct route and the linked route. Type the public number into the same handset and call again at an agreed time. If both tests go astray, the telecom administrator may need to inspect forwarding, an old menu rule or an answering service instruction. Editing the link text would leave the underlying issue untouched.",
+            "Suppose the branch answers correctly at ten in the morning but calls reach a regional office at noon. Ask whether lunch coverage is part of the intended plan. If it is, check whether that office can see the day's schedule and accept changes. A transfer can reach a real person while still failing the task that brought the customer to the phone."
+          ]
+        },
+        {
+          "heading": "Give tracking numbers their own test",
+          "paragraphs": [
+            "Some businesses show different numbers according to how a visitor arrived. A customer who followed a paid advertisement may see a temporary number that forwards to the same desk as the ordinary branch number. The system can be useful for measuring campaigns. It also introduces a second source of phone information on the page.",
+            "Ask whoever manages the campaign to provide an approved preview or test route. Avoid repeatedly clicking your own paid advertisement. Compare the branch page reached directly with the same page reached through the test route. Check the words, the visible number and the dialler destination after the page has finished loading. If the display changes but the link underneath stays fixed, the reports may describe the wrong channel.",
+            "Ask what happens when the tracking service is unavailable or a visitor declines optional tracking. The customer still needs a dependable way to reach the intended desk. Have the maintainer demonstrate the ordinary contact path under those conditions and make it part of the acceptance check. A change in reporting preferences should never leave a blank space where the only usable number belongs.",
+            "Before retiring any campaign number, find out whether it escaped into a printed flyer, a public directory or a saved email template. A number intended for a brief campaign can remain in circulation for months. Ask the provider what retirement arrangements are available and correct the durable references while the company still controls the destination."
+          ]
+        },
+        {
+          "heading": "Let the label carry useful information",
+          "paragraphs": [
+            "A page with a separate number for repairs, spare parts and administration should tell the reader which task belongs to each destination. The W3C explanation of link purpose covers how readers use link wording and its available context to understand what selecting a link will do. This is especially useful when several identical phone icons appear close together.",
+            "Listen to the page with a screen reader or ask someone experienced with one to review the links. A series of identical “Call now” announcements can make it difficult to find the parts desk. Use a label such as “Call Abbotsford parts pickup” and keep the number available alongside it. Confirm that a hidden accessibility label has not retained the name of a different branch.",
+            "A caller may have a reason to avoid a phone conversation entirely. Provide a genuine written route where the office can support it. State when that route is monitored and which requests staff can handle there. Test it with the receiving team. Advertising a mailbox that nobody opens simply moves the lost request from one system to another.",
+            "If the company serves customers in several languages, check the greeting against the page language. A translated page that leads to an unannounced language change can leave callers unsure whether they have reached the right department. Tell visitors when language assistance is available and how to request it, based on current staffing."
+          ]
+        },
+        {
+          "heading": "Turn the correction into a repeatable check",
+          "paragraphs": [
+            "In the appliance shop example, the company decides to keep the regional number for commercial work. The mobile label now says “Call the commercial service desk.” The residential location button reads its destination from the branch record. The receptionist tries both routes on a phone and confirms that each greeting matches the page.",
+            "Keep the old and corrected results together. If another branch reports the same symptom, the developer can identify the component that was repaired and determine whether the affected page shares it. Where several pages use one contact bar, check a second branch after fixing the first. A hardcoded local number can resolve the original report while sending everyone else to Abbotsford.",
+            "Agree on triggers for another check. A phone provider change, a new answering service, a redesign, a campaign launch and a branch opening all justify testing the routes they touch. A manager taking over a location should be able to find the inventory without asking the previous agency for a password or a private notebook."
+          ]
+        },
+        {
+          "heading": "Measure how often callers have to start again",
+          "paragraphs": [
+            "For one ordinary working week, ask the receiving desks to tally calls that require an unexpected transfer. Keep a separate mark for an intended central intake followed by a normal handoff. If staff cannot tell where the caller found the number, let them record that uncertainty. A clean count depends on a shared definition.",
+            "Compare the same kinds of calls after the repair. If the regional team previously received eight residential requests out of forty calls and now receives two out of thirty, the change is worth investigating. The smaller sample and a different mix of callers make it unsafe to credit every improvement to the website. Ask the team which wrong turns still happen.",
+            "A helpful final question for the branch lead is whether a caller who read the repaired page can finish the task with the first person they reach. If the answer is still no, the next improvement might involve a change in desk responsibility or access to the appointment book. The website audit has done useful work by making that decision visible.",
+            "Return the final test sheet to the reception team and ask them to keep it near the directory of extensions. The next time a caller describes an unexpected greeting, the employee who hears the report can identify the exact button and send a useful correction request while the details are still fresh."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "IETF, RFC 3966 on telephone addresses",
+          "href": "https://www.rfc-editor.org/rfc/rfc3966"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative, Understanding link purpose in context",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html"
+        },
+        {
+          "label": "MDN, The HTML anchor element and telephone links",
+          "href": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A coordinator compares a mobile phone with the call reaching a plumbing office landline. Credit: Industry Army Marketing.",
+    "image": "/journal/prepared/service-business-phone-link-audit.jpg",
+    "ogImage": "/journal/prepared/service-business-phone-link-audit.jpg",
+    "publishedAt": "2026-12-16T03:00:21.829962+00:00",
+    "date": "December 15, 2026",
+    "preparedQueueId": "IAM-prepared-service-business-phone-link-audit"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
         "q": "How big should a QR code on a van be?",
         "a": "Choose the size through a full-size trial at the intended viewing distance. Include the clear margin, final surface finish and actual panel shape in the test."
       },
