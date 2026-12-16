@@ -150,7 +150,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A customer compares a quote table on a phone with flooring samples and a printed estimate. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T08:42:36-08:00",
   "mediaSha256": "2ca15d097714c7e4ba9a09d984cf053d9aca5fdccb116916a25fedcb8d02ebb5",
   "media": {
@@ -186,5 +186,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "2ca15d097714c7e4ba9a09d984cf053d9aca5fdccb116916a25fedcb8d02ebb5"
-  }
+  },
+  "verifiedAt": "2026-12-16T16:44:53.276339+00:00",
+  "publishedAt": "2026-12-16T16:43:33.208500+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/service-business-quote-table-mobile",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49849667558"
 }
