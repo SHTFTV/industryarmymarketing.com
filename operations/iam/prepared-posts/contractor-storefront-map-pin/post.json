@@ -152,7 +152,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A visitor checks a map pin outside a row of workshop entrances. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T04:42:06-08:00",
   "mediaSha256": "6f2b152dc84de2e453874a33be4812785c521678a2467eea43c03db9aab0e008",
   "media": {
@@ -188,5 +188,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "6f2b152dc84de2e453874a33be4812785c521678a2467eea43c03db9aab0e008"
-  }
+  },
+  "verifiedAt": "2026-12-16T12:44:25.663923+00:00",
+  "publishedAt": "2026-12-16T12:43:05.745192+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-storefront-map-pin",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49799255147"
 }
