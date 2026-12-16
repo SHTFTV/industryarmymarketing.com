@@ -1,3 +1,4 @@
+import ProgrammaticSearchArticle from "@/components/ProgrammaticSearchArticle";
 import VancouverSeoArticle from "@/components/VancouverSeoArticle";
 import CampaignContactCard from "@/components/CampaignContactCard";
 import { publicationDate } from "@/lib/publicationDate";
@@ -277,7 +278,7 @@ const BlogPost = () => {
 
   const schemas: Record<string, unknown>[] = [
     articleSchema,
-    faqSchema,
+    ...(post.faqs.length ? [faqSchema] : []),
     breadcrumbSchema,
     ...(videoSchema ? [videoSchema] : []),
   ];
@@ -580,7 +581,7 @@ const BlogPost = () => {
             </figure>
           )}
 
-          {post.slug === "vancouver-seo-aeo-geo" ? <VancouverSeoArticle slugifyHeading={slugifyHeading} /> : <>
+          {post.slug === "programmatic-search-ai-visibility-vancouver" ? <ProgrammaticSearchArticle slugifyHeading={slugifyHeading} /> : post.slug === "vancouver-seo-aeo-geo" ? <VancouverSeoArticle slugifyHeading={slugifyHeading} /> : <>
           {post.richContent ? (
             <BlogRichContentView
               content={post.richContent}
