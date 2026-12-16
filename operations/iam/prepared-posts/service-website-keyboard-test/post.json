@@ -153,7 +153,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A tester uses the keyboard to navigate a website showing a service van. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T05:48:14.328960+00:00",
   "mediaSha256": "e83e3b55b6d7d8cd074df6dcec185c2b6b0d423b6e94b2f5807a58f28e0beb32",
   "media": {
@@ -189,5 +189,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "e83e3b55b6d7d8cd074df6dcec185c2b6b0d423b6e94b2f5807a58f28e0beb32"
-  }
+  },
+  "verifiedAt": "2026-12-16T05:51:20.051874+00:00",
+  "publishedAt": "2026-12-16T05:49:30.480080+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/service-website-keyboard-test",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49729546910"
 }
