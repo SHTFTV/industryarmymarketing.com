@@ -16,6 +16,161 @@
     "contactBusiness": "iam",
     "faqs": [
       {
+        "q": "What belongs in a receptionist’s website question log?",
+        "a": "Record the general decision, relevant stage, page, frequency and person who can confirm the answer. Keep customer details in the appropriate private system."
+      },
+      {
+        "q": "Should every repeated question become an FAQ?",
+        "a": "Some questions are better answered by changing a heading, a preparation list or a message that already reaches the customer."
+      },
+      {
+        "q": "How often should a contractor review the log?",
+        "a": "A short weekly review is a reasonable starting point. Bring urgent operational confusion to the responsible person as soon as it appears."
+      },
+      {
+        "q": "Who should approve technical instructions?",
+        "a": "Use the person responsible for the work or an authorized delegate who understands the conditions and exceptions."
+      },
+      {
+        "q": "What if the answer differs at another branch?",
+        "a": "Identify which location the answer covers and have the other branch confirm its own instructions before sharing wording."
+      },
+      {
+        "q": "How can we tell whether an edit helped?",
+        "a": "Compare similar periods, the number of relevant appointments and the decisions callers still find unclear. Check other changes that could explain the pattern."
+      }
+    ],
+    "slug": "contractor-reception-faq-log",
+    "title": "Turn the questions at a contractor’s front desk into better website answers",
+    "cardTitle": "A question log for the front desk",
+    "excerpt": "The receptionist who hears the same question every afternoon can tell an editor exactly where a service page leaves a decision unfinished.",
+    "metaDescription": "Learn which customer questions deserve a page edit, how to record them without personal details and how a contractor can verify the answer before it goes live.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A parts desk receptionist takes notes on a call as a customer waits. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A parts desk receptionist takes notes on a call as a customer waits. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Keep a short private log of the decisions customers struggle to make. Record the question in ordinary language, the page involved and who can verify the answer. Each week choose one issue to investigate with a contractor. The best outcome may be a better sentence on an existing page.",
+      "sections": [
+        {
+          "heading": "Listen for the work hidden inside a simple question",
+          "paragraphs": [
+            "At a fictional countertop shop in Kelowna, the receptionist hears a familiar question about sinks. A caller asks whether the shop needs the sink before it can measure a kitchen. The obvious response is to explain the company’s current practice. A more useful editorial response begins by finding out which stage of the job the caller means.",
+            "One homeowner has a sink model in mind and wonders whether to place an order. Another already owns a sink and wants to know whether to leave it at the property for a scheduled appointment. A third is arranging a replacement after the counter has been installed. The shared word “sink” disguises three different decisions and potentially three different answers.",
+            "Invite the receptionist to finish the phrase “The person was trying to decide whether to…” immediately after the conversation. The resulting note usually tells the editor more than a topic label. “Leave the new sink on site for measuring” points to an appointment preparation page. “Choose a sink that fits an existing opening” points somewhere else.",
+            "Give the team permission to record uncertainty. If the caller used the term measuring and nobody established which appointment they meant, record that ambiguity. At the next opportunity staff can clarify whether a customer is asking about the first planning visit or the final template. This improves the conversation even before anyone touches the website."
+          ]
+        },
+        {
+          "heading": "Design a log people can fill in between calls",
+          "paragraphs": [
+            "Use a small approved internal document with a row for each distinct decision. The first few columns can hold a short paraphrase, the stage of work, the relevant public page and a running count. Leave room for the employee who owns the answer, the next check and the result. A busy desk can begin with only the decision and stage.",
+            "In this example a useful entry would say that customers with a final template appointment are unsure whether the sink needs to be physically present. The page is the appointment preparation guide. The measuring lead owns the operational answer. Staff can add a mark each time a separate conversation raises the same uncertainty during the chosen observation period.",
+            "Keep the editorial record separate from individual project files. Omit names, addresses, telephone numbers, order identifiers, private correspondence and descriptions detailed enough to reveal a particular household. When a person needs an individual response, use the normal authorized customer process. The writing team needs the general problem and an approved explanation of how the shop handles it.",
+            "Agree on how to count a conversation that moves between subjects. A caller asking about the sink and then about access to an apartment can add one mark to each decision. A caller repeating the sink question in different words during the same conversation should contribute one mark to that row. Consistency makes a modest sample easier to interpret."
+          ]
+        },
+        {
+          "heading": "Spend a week separating questions from website failures",
+          "paragraphs": [
+            "Keep a second short note about how the customer reached the desk when that information comes up naturally. Someone may have found the relevant page, received a printed instruction card, followed a link from a builder or called immediately without visiting the website. Avoid assuming that every repeated question proves that a page has failed.",
+            "Suppose the desk records twelve sink questions over two weeks. Five people mention an appointment message, four mention the public guide and three give no source. The appointment message uses the phrase “have fixtures ready.” The guide says “provide specifications.” Neither text explains whether the actual sink belongs at the property for that particular visit.",
+            "Inspect both pieces together. The message might have been written by the scheduling team years before the current guide appeared. Updating a public answer alone would leave the more frequently mentioned instruction unchanged. A single approved sentence, adapted to the space available in each location, could resolve both sources of uncertainty more effectively than a new FAQ page.",
+            "Save a small number of examples where the existing answer worked. If callers say they already checked the guide and are confirming an unusual model, the standard instructions may be doing their job. An exception that needs a specialist deserves a clear route to that person. The web editor need not turn every individual decision into a universal rule."
+          ]
+        },
+        {
+          "heading": "Choose the next edit by consequence as well as frequency",
+          "paragraphs": [
+            "Place three questions from the log beside each other. Perhaps the desk heard about the sink twelve times, accepted parking arrangements seven times and access to the measuring room twice. Ask the contractor what happens when a visitor acts on a mistaken assumption. One rare misunderstanding might require a second trip or disrupt several trades working to a schedule.",
+            "In the fictional shop, a missing item could prevent the final template from proceeding. A parking question may be easier to answer once someone arrives. The first issue deserves prompt attention even if next week’s counts reverse. Write down the reason for choosing it so the employee who reported the parking problem knows their observation still matters.",
+            "Consider how certain the team is about the answer. If the responsible contractor is away and a second employee remembers a conflicting practice, keep the disputed instruction out of the draft. Work on the well established parking information in the meantime. An unresolved operational question is useful to management even when it cannot yet become website content.",
+            "Make the first review small enough to complete. Select one page and one decision, assign the technical answer to a named role and set a date for the editor to show the draft. A long list of potential topics can look productive while the most consequential sentence on the appointment page stays exactly as it was."
+          ]
+        },
+        {
+          "heading": "Interview the person who has to act on the answer",
+          "paragraphs": [
+            "Give the measuring lead two concrete situations. In the first, the customer has the model number and a manufacturer drawing. In the second, the actual sink is present but the paperwork is missing. Ask what the lead would check, which differences change the decision and who can authorize an exception. Take notes on the limits of the answer.",
+            "The installer may distinguish a final template from an early visit and one type of sink from another. Ask the lead to explain the reason in language the office can use. A customer who understands that the shop needs to confirm the actual item for a specific appointment can plan more effectively than someone handed an unexplained rule.",
+            "For illustration, assume this shop requires a customer supplied undermount sink to be present for a final template unless the measuring lead has confirmed another arrangement. This is an invented business practice for the exercise. The actual contractor should verify its own scope, applicable products and process before any employee gives comparable advice in public.",
+            "Read the draft back to the lead using a difficult case. What if the shop itself is supplying the sink? What if the appointment covers only a bathroom vanity? A technically correct answer about one kitchen process can become misleading if the heading promises instructions for every appointment. Narrow the heading or provide a separate route for other cases."
+          ]
+        },
+        {
+          "heading": "Put the answer where a visitor will need it",
+          "paragraphs": [
+            "A heading such as “Do I need my new sink at the final template appointment?” places the decision and stage together. A brief answer for the example shop might read, “Bring your customer supplied undermount sink to the property for the final kitchen template. If it will arrive later, contact the measuring team before the appointment to confirm the next step.”",
+            "Follow the answer with the reason when that information helps a customer act. Explain what type of confirmation the shop needs and what to do if the shop ordered the product itself. Put any accepted alternatives in the order a visitor is likely to encounter them. Avoid hiding an important exception in an unrelated section at the bottom of the guide.",
+            "Review the page above the new heading. If it already contains a list of items to prepare, add the verified instruction there or link directly to the new answer using descriptive words. Someone working through a list should encounter the condition before reaching the end. A visitor who searches the page for “sink” should also reach it quickly.",
+            "Check the title and introduction for the right scope. A guide specifically about a final kitchen template in the company’s Kelowna operation should establish that context. The same business may use a different process for another branch. Include geographic details where they genuinely change the instructions or help the visitor establish that they have found the right service."
+          ]
+        },
+        {
+          "heading": "Give the answer back to reception before releasing it",
+          "paragraphs": [
+            "Ask one person who missed the interview to play the customer. Give them a realistic prompt involving a sink arriving the day after a final template appointment. Let them read the preview on a phone and tell the receptionist what they intend to do. Listen for the decision and the timing in their own words.",
+            "The test succeeds if the reader understands the relevant condition and knows whom to contact before the appointment. A reader who decides to cancel the appointment immediately has encountered a different implication from the one the shop intended. Change the language so the measuring team’s role in confirming the arrangement is unmistakable.",
+            "Then let the receptionist use the same draft to answer a mock call. Spoken language often reveals a clause that looked elegant in writing and becomes confusing out loud. A sentence containing three product types and two exceptions may need separate headings. The receptionist can also flag trade terms that routinely prompt a second explanation.",
+            "Keep the final review narrow. The contractor checks that the scope and operational instructions are accurate. The front desk checks that a visitor can follow the language. The editor checks the placement, links and consistency across the appointment message and public page. Record the approval and the date alongside the original problem in the private log."
+          ]
+        },
+        {
+          "heading": "Measure whether the confusion changed",
+          "paragraphs": [
+            "Use a comparable observation period after the revised instructions begin reaching customers. Count questions about the same decision using the original rule. Also note how many relevant appointments occurred, if that figure is available in a suitable aggregate. A busier month can produce more conversations even while a smaller proportion of customers need help.",
+            "For example, twelve questions during sixty relevant appointments amount to twenty questions per hundred appointments. Eight during eighty appointments amount to ten per hundred. These illustrative rates describe the activity the desk observed. They do not establish that unique customers were confused at those exact percentages or that the website alone caused a change.",
+            "Look closely at what people ask next. A desk that once heard “Do I need the sink?” might now hear “Which team confirms the exception?” The first edit has exposed a missing contact route. Address that specific gap before rewriting the whole explanation. A change in the substance of calls often matters more than a small change in their number.",
+            "If the question persists unchanged, ask which instruction the customer saw. An old attachment, an uncorrected appointment reminder or a builder’s printed handout might still be circulating. The next editorial task can be to replace the source people actually use. Keep a record of what the company can correct directly and what must go through a partner."
+          ]
+        },
+        {
+          "heading": "Build a weekly review that survives a busy season",
+          "paragraphs": [
+            "Give the desk a short recurring opportunity to nominate a question and bring the relevant supervisor into the discussion when needed. End the review with one concrete decision about the item. It might be ready for editing, waiting for confirmation, already answered in the right place or better handled individually. Assign the next action where one exists.",
+            "Retire old working notes according to the company’s policies and keep a concise record of current approved instructions. An employee opening the log should be able to distinguish the wording someone once suggested from the wording a contractor approved. A stale internal answer can spread through phone calls just as quickly as an obsolete public paragraph spreads through saved links.",
+            "Set triggers for checking the answer again. A change in supplier, measurement process, appointment type or branch coverage could alter what customers need to prepare. Include the public guide in the same review that updates the operational instructions. The cheapest time to catch a mismatch is while the person making the change is still explaining it to colleagues.",
+            "The most useful result for the countertop shop is a customer who understands what to have at the property and what to do when that arrangement falls through. The desk gains a clear answer to use, the measuring lead sees fewer preventable surprises and the website earns its place in the ordinary work of preparing for an appointment."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Search Central, Creating helpful reliable content for people",
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "Government of Canada, Canada.ca Content Style Guide",
+          "href": "https://www.canada.ca/en/treasury-board-secretariat/services/government-communications/canada-content-style-guide.html"
+        },
+        {
+          "label": "Office of the Privacy Commissioner of Canada, Fair information principles",
+          "href": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A parts desk receptionist takes notes on a call as a customer waits. Credit: Industry Army Marketing.",
+    "image": "/journal/prepared/contractor-reception-faq-log.jpg",
+    "ogImage": "/journal/prepared/contractor-reception-faq-log.jpg",
+    "publishedAt": "2026-12-16T19:41:30.731035+00:00",
+    "date": "December 16, 2026",
+    "preparedQueueId": "IAM-prepared-contractor-reception-faq-log"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
         "q": "Should I delete the original page after cancelling an open house?",
         "a": "Keep an informative destination for existing invitations so people can confirm the change and find any registration instructions."
       },
