@@ -151,7 +151,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A phone and laptop show the same pergola photo beside a camera and memory card. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T05:45:28-08:00",
   "mediaSha256": "bce3fcef1182a9e8742619376a3b8f40d9bfb4cc14d37126356d32ed8f8bebcf",
   "media": {
@@ -187,5 +187,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "bce3fcef1182a9e8742619376a3b8f40d9bfb4cc14d37126356d32ed8f8bebcf"
-  }
+  },
+  "verifiedAt": "2026-12-16T13:48:07.725878+00:00",
+  "publishedAt": "2026-12-16T13:46:38.802282+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-website-image-speed",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49811359608"
 }
