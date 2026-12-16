@@ -16,6 +16,162 @@
     "contactBusiness": "iam",
     "faqs": [
       {
+        "q": "Should I delete the original page after cancelling an open house?",
+        "a": "Keep an informative destination for existing invitations so people can confirm the change and find any registration instructions."
+      },
+      {
+        "q": "When is a gathering postponed rather than rescheduled?",
+        "a": "A postponement leaves the replacement date open. A rescheduled gathering has a confirmed new time that people can plan around."
+      },
+      {
+        "q": "What if the showroom is still open that day?",
+        "a": "Explain the event change separately from ordinary business hours. Identify the affected room or session if that helps visitors."
+      },
+      {
+        "q": "Do saved calendar entries update with the website?",
+        "a": "A downloaded copy may remain unchanged. Check how the original invitation was distributed and explain how guests can update it."
+      },
+      {
+        "q": "Should I promise that reservations carry over?",
+        "a": "Confirm the arrangement and capacity with the registration owner before making that commitment."
+      },
+      {
+        "q": "Why is the old date still visible in the page code?",
+        "a": "For certain changed event statuses Google recommends keeping original identifying details. Verify the status and the visible explanation together."
+      }
+    ],
+    "slug": "contractor-event-cancellation-page",
+    "title": "What to put on a contractor’s event page when an open house is postponed",
+    "cardTitle": "When an open house changes date",
+    "excerpt": "The person standing outside a closed showroom needs a clear answer from the invitation already on their phone.",
+    "metaDescription": "Keep the original event link useful, distinguish a postponement from a cancellation and check calendars, registration links and search information.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A coordinator checks a phone beside empty chairs sheltered from rain at an outdoor demonstration. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A coordinator checks a phone beside empty chairs sheltered from rain at an outdoor demonstration. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Keep the original event page available and put the confirmed change beside the event name, original date and location. Explain what happens to reservations and when the organizer will provide the next update. Then test every route someone could use to book, save or travel to the old date.",
+      "sections": [
+        {
+          "heading": "Establish exactly which appointment with the public has changed",
+          "paragraphs": [
+            "Imagine a tile installer in Chilliwack planning a Saturday showroom open house with two demonstrations. Access to the demonstration room becomes unavailable. The public counter will still open, the morning open house will move to a later date and a separate afternoon consultation for an existing client will proceed in another room. A general announcement that the shop is closed would mislead almost everyone.",
+            "Before editing the website, write the organizer’s decision in one sentence. Name the event, the affected session and the location. Specify whether the original gathering has been cancelled, postponed without another date or moved to a confirmed replacement date. The difference determines what people should do with their existing plans and whether they should expect further information.",
+            "Ask who has authority over the venue, the event and the registration list. In the example, the building manager can confirm the room is unavailable. The shop owner decides whether the gathering will go ahead somewhere else. The registration coordinator can explain what will happen to names on the list. Each person supplies one part of the public answer.",
+            "Record when the decision was made and who will handle a later change. If someone is still looking for another venue, keep that conversation private until a location is approved. Publishing a possible address can create a second set of travellers who need to be reached if the arrangement falls through."
+          ]
+        },
+        {
+          "heading": "Write the words a visitor needs before leaving home",
+          "paragraphs": [
+            "Start with a short statement a person can read without opening a menu or playing a video. For the fictional showroom, a useful version might read, “The tile open house planned for Saturday, April 10, 2027, at our Chilliwack showroom has been postponed. Please do not travel to the showroom for the demonstration that morning. We will post an update here by Thursday, April 8, 2027, at 3 p.m. Pacific.”",
+            "Use complete dates including the year on the actual event page, particularly where the same open house recurs. Give the time and local time zone when they distinguish one session from another. If the ordinary shop counter remains available, put its separate hours under a clear heading so a visitor can tell what business continues that day.",
+            "Make the next promised update both specific and realistic. An organizer may be able to promise a report on Thursday without being able to promise a replacement date. A short update explaining that the venue is still being confirmed can keep that commitment. Assign the update to a person whose schedule allows them to check with the organizer first.",
+            "Keep the explanation of the reason proportionate to what visitors need. “The demonstration room is unavailable” may answer the practical question. Details about an employee, a supplier dispute or a private booking rarely help a member of the public decide whether to travel. Get approval for the language and keep speculation out of the announcement."
+          ]
+        },
+        {
+          "heading": "Keep the link printed on the invitation useful",
+          "paragraphs": [
+            "Find the original address in a real invitation or a saved copy of the registration confirmation. Open it as a visitor. This may be a distinct event page, an external registration record or a section on a general showroom calendar. Make a list of the exact places where a person can land without seeing the company’s home page.",
+            "Whenever practical, update the original public event record in place. Deleting it can leave people with a missing page that says nothing about their reservation. Creating a new announcement elsewhere may help regular readers while leaving the people with the old link staring at a bright invitation to attend on Saturday morning.",
+            "If the original page has already been removed, restore a useful status page at that address or arrange an appropriate direct route to the same event’s current information. Preserve enough identifying information for a visitor to recognize it. A general list of future open houses can be confusing when two branches hold events with nearly identical names.",
+            "Review the page title, opening heading, calendar card and visible summary. A red banner above a large unchanged “Join us this Saturday” heading gives two opposite instructions. Replace the invitation with current language, keep the former time clearly identified as the original plan and remove decorative countdowns that could make an old date look active."
+          ]
+        },
+        {
+          "heading": "Deal with reservations as a separate piece of work",
+          "paragraphs": [
+            "Ask the coordinator what a person with a confirmed place needs to do. For a free event, the organizer might retain a place pending confirmation, ask for a new registration or close the original list entirely. Each arrangement calls for different instructions. The availability of a new date alone tells the guest very little about their seat.",
+            "Suppose the open house has 16 places and the new room can take only 12. A cheerful promise that every existing reservation will carry over would create an immediate problem. Have the organizer settle the arrangement and decide how affected guests will be contacted privately. Until then, state when the next registration update will be available and where questions belong.",
+            "When tickets involve payment, obtain the exact approved instructions from the responsible organizer or ticket provider. Confirm the route a guest should use, any relevant deadline and the information they should have ready. Send individual cases through the proper private channel. A general event page is an unsuitable place to collect order details in public comments.",
+            "Test the booking experience from start to finish in a suitable preview. A disabled website button may coexist with an active third party listing, a direct reservation link saved in a message or a reminder sequence scheduled to invite people in the morning. Have the account owner check each of those settings and preserve the registration records needed for follow up."
+          ]
+        },
+        {
+          "heading": "Look for calendars that live outside the main website",
+          "paragraphs": [
+            "Make a quick inventory of every place the event was deliberately distributed. The local business association might carry a community calendar entry. A supplier may have listed the demonstration under training opportunities. A designer could have shared the event through a project page. Record who can correct each listing and whether the change is visible after they act.",
+            "Give partners a short, accurate replacement notice with a link to the original event record. Identify the session that changed and any confirmed replacement information. A partner whose site displays only the first sentence should still be able to show a useful warning. Ask them to remove graphics that continue to advertise the old gathering without the correction.",
+            "Check the company’s add to calendar control separately. A downloaded calendar file can survive long after the website changes. A guest who saved a static copy may still have a reminder for the old morning. If the organizer uses a managed invitation system, confirm with its administrator how updates will reach people who already accepted.",
+            "Where a calendar entry cannot be updated centrally, explain the practical action the guest can take. Once a replacement date is confirmed, invite them to remove the earlier entry and save the revised one. Label the revised calendar file clearly and open it on a second device to verify the date, time, time zone and venue."
+          ]
+        },
+        {
+          "heading": "Make the search information match the visible decision",
+          "paragraphs": [
+            "Ask the developer whether the site publishes Event structured data. This is information in the page code that can describe an individual event to search systems. It may come from a calendar extension even when nobody at the office remembers adding it. Check the rendered output for the actual event address and identify which tool controls it.",
+            "Google Search Central gives a specific approach for a cancelled event. The EventCancelled status communicates the decision while original identifying details such as the start date and location remain in place. This helps associate the cancellation with the gathering people previously saw. The visible content still needs a clear statement that the event will no longer take place.",
+            "For a postponement where the new date remains unknown, Google’s guidance describes using EventPostponed and retaining the original start information until the organizer has confirmed the replacement. Resist the temptation to invent a date at the end of the month to satisfy a calendar field. A made up date can travel into another system where the accompanying explanation disappears.",
+            "When the event is rescheduled, update the start and end information to the confirmed values and apply the relevant status. Google also describes using previousStartDate to identify the former time. Have the developer check the current documentation for the implementation, inspect the result and explain any difference between the calendar system’s internal labels and the information it emits."
+          ]
+        },
+        {
+          "heading": "Plan for a revised date without creating two active events",
+          "paragraphs": [
+            "Suppose the Chilliwack shop secures a new demonstration room for a Saturday three weeks later. Before the new invitation appears, confirm the accessible public entrance, room capacity, format, arrival time and registration arrangements. A change of venue can alter all of these even when the speaker and the demonstration remain the same.",
+            "Update the original event record with a clear current date and a smaller explanation of which earlier gathering it replaces. If the scheduling tool creates another record automatically, inspect both addresses and the calendar listing. Anyone who follows an older link should find the connection to the new information without choosing between two apparently active opportunities.",
+            "Give returning guests a short list of changes that affect their plans. A different room in the same building may require using another entrance. A shorter demonstration could mean that the question period has moved. Put the relevant changes near the revised time and directions so someone who already remembers the rest of the invitation can find them quickly.",
+            "Ask the registration owner to reconcile the old and new lists through the approved system. Check how a returning guest confirms their place and what happens when the new room reaches capacity. Keep the public status accurate while the office resolves individual exceptions. A page that says “spaces available” should reflect the booking arrangement that a visitor can actually use."
+          ]
+        },
+        {
+          "heading": "Test the correction from the position of three different visitors",
+          "paragraphs": [
+            "Give a colleague the original invitation and ask them to decide whether they should leave home. Let them follow the link naturally. If they need to visit the main website separately, open a social account or call the showroom to figure out the answer, identify what the invitation’s destination failed to communicate.",
+            "Give another colleague a saved registration link and ask whether their existing place is secure. Their answer should include what to do next and when to expect a further update. If they can still book the cancelled session, treat that as a separate operational issue and send the exact working address to the person responsible for the registration system.",
+            "The third visitor should start at the business calendar and look for the next opportunity to attend. Check the month view, compact mobile view and any featured event card. A calendar entry with the right status on the detail page can still appear to be an ordinary available date on the shorter listing.",
+            "Capture what remains beyond the company’s immediate control. A search result can continue to display an earlier description while systems revisit the page. A partner may have limited editing hours. Record the last check and the person following up. Accurate information at the original destination gives visitors a reliable answer while other surfaces catch up."
+          ]
+        },
+        {
+          "heading": "Close the old date with a useful record",
+          "paragraphs": [
+            "On the morning originally scheduled for the gathering, have the front desk check the public notice once more. If the premises are open, brief the person who will greet anyone who missed the update. Arrange appropriate signage through the venue. A person who travelled deserves a clear explanation and a practical way to receive further information.",
+            "Keep the page available long enough to answer questions arising from the original invitation and the organizer’s follow up process. The appropriate period depends on the event and any remaining commitments. When the gathering has passed, label the record accordingly and link to current opportunities in a way that makes the distinction obvious.",
+            "Review the work while the details are fresh. Which partner listing took longest to find? Which reminder had to be changed manually? Did a calendar automatically restore a booking button when the new date was entered? Put those observations beside the event template so the next organizer knows what the publishing system will do after a change.",
+            "A useful event record can carry its own history in very few words. It tells the reader which gathering they found, whether it is going ahead, what their reservation means and where to find the next confirmed information. Everything else on the page should support those answers, including the tools that once encouraged people to turn up.",
+            "Give the next organizer a copy of the corrected notice with the guest information removed. A concrete example makes it much easier to prepare accurate wording when a decision arrives shortly before the doors were due to open."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Search Central, Event structured data and changes in event status",
+          "href": "https://developers.google.com/search/docs/appearance/structured-data/event"
+        },
+        {
+          "label": "Schema.org, EventCancelled",
+          "href": "https://schema.org/EventCancelled"
+        },
+        {
+          "label": "Schema.org, EventPostponed",
+          "href": "https://schema.org/EventPostponed"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A coordinator checks a phone beside empty chairs sheltered from rain at an outdoor demonstration. Credit: Industry Army Marketing.",
+    "image": "/journal/prepared/contractor-event-cancellation-page.jpg",
+    "ogImage": "/journal/prepared/contractor-event-cancellation-page.jpg",
+    "publishedAt": "2026-12-16T17:47:49.044424+00:00",
+    "date": "December 16, 2026",
+    "preparedQueueId": "IAM-prepared-contractor-event-cancellation-page"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
         "q": "How many columns should a mobile service table have?",
         "a": "Use the fewest that preserve the comparison. A service description and a clearly labelled amount may cover a simple visit and additional item arrangement."
       },
