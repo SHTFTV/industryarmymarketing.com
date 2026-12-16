@@ -155,7 +155,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated view of a glass café entrance and fixed storefront panel on a rainy Vancouver street."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T09:08:35.571Z",
   "mediaSha256": "bb946d31215adf8e147660e7602a1cbf8163e65a6f213ea696dae9d9b661adaf",
   "media": {
@@ -190,5 +190,9 @@
     "imageSha256": "bb946d31215adf8e147660e7602a1cbf8163e65a6f213ea696dae9d9b661adaf",
     "sourceCheckRecord": "Glaziers.io footer confirms IAM network. Homepage controls confirm browser-only copy, download and print, access options and no uploads. Quote and storefront guides checked. Café is fictional. IAM client invitation based on publisher request and live site. No outcomes claimed.",
     "hashBasis": "UTF-8 JSON.stringify(article) plus LF"
-  }
+  },
+  "verifiedAt": "2026-12-16T09:10:35.145056+00:00",
+  "publishedAt": "2026-12-16T09:09:15.075880+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/industry-army-marketing-welcomes-glaziers-io",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49760591251"
 }
