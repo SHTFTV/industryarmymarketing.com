@@ -1,0 +1,192 @@
+{
+  "id": "IAM-prepared-contractor-storefront-map-pin",
+  "article": {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "Should I move a map pin when customers arrive at the back door?",
+        "a": "Check the actual location first. If the marker is correct, investigate the route, directions link and entrance description before moving it."
+      },
+      {
+        "q": "Can a mobile contractor use a storage yard as a customer destination?",
+        "a": "Only describe locations according to their actual use and the platform’s eligibility rules. Keep a nonpublic yard out of customer directions."
+      },
+      {
+        "q": "What makes a useful entrance photograph?",
+        "a": "Show a verified public door, the unit identifier and a lasting landmark. Avoid private access details and identifiable bystanders."
+      },
+      {
+        "q": "Why test from a device outside the office?",
+        "a": "Saved locations and familiar routes can hide ambiguous results. A new visitor may receive a different destination choice."
+      },
+      {
+        "q": "Should a delivery driver use the showroom directions?",
+        "a": "Confirm the receiving arrangements first. Deliveries can require a distinct approach and direct instructions from the warehouse."
+      },
+      {
+        "q": "How do I know a submitted correction worked?",
+        "a": "Check the public listing and follow the route again. Ask the receiving staff whether visitors still arrive at the former problem location."
+      }
+    ],
+    "slug": "contractor-storefront-map-pin",
+    "title": "How to fix a map pin that sends customers to the wrong entrance",
+    "cardTitle": "Help customers find the correct workshop door",
+    "excerpt": "A route can finish at the right building and still leave a customer on the wrong street. Find out which instruction led them there before moving the pin.",
+    "metaDescription": "Trace directions from a map listing to the right shop entrance. Check the address, map pin, directions link and last few metres on foot.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A visitor checks a map pin outside a row of workshop entrances. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A visitor checks a map pin outside a row of workshop entrances. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Start with the exact link the customer used and identify where its route ends. Compare that destination with the verified business address, unit number, public entrance and permitted approach. Correct the source of the error, then test the route from more than one direction. A pin in the right place cannot explain every entrance to a large building.",
+      "sections": [
+        {
+          "heading": "Listen for the landmark in the complaint",
+          "paragraphs": [
+            "A fictional tile showroom in Edmonton occupies the corner of a long industrial building. Its postal address belongs to the main avenue. The showroom door faces a side street. The warehouse has a separate loading area behind the unit. All three sides of the building display a version of the same company name.",
+            "Customers keep phoning from a lane beside the loading area. Each says the navigation app has announced that they have arrived. The manager searches for the showroom from a computer in the office. The marker sits over the right roof, so the manager concludes that customers must be following the wrong instructions.",
+            "A more useful question is what the customer can see when the route ends. A number painted on a loading door, a neighbouring storefront or a row of marked stalls can tell the receptionist which side of the property the caller has reached. Ask only when the person is safely stopped. Avoid coaching someone to operate a phone or read a message while moving.",
+            "Record the observation in plain words. “The map ended beside the loading doors on the west side. The visitor expected the showroom.” Include whether the person used the website button, a saved listing or an address copied from a confirmation. A handful of reports with that level of detail can expose a pattern an office map view will never show."
+          ]
+        },
+        {
+          "heading": "Confirm that the location is meant to receive visitors",
+          "paragraphs": [
+            "Before publishing directions, ask the business owner what a member of the public can do at the address. A flooring warehouse may accept trade deliveries and provide no public counter. A mobile repair company might store its vehicles at the owner's home. A staffed showroom can have limited appointment hours.",
+            "Google Business Profile Help distinguishes businesses that serve customers at their own location from businesses that travel to customers and businesses that do both. Consult the current profile guidance for the actual operation. A public map problem can begin with an address that should never have been offered as a customer destination.",
+            "For the tile business, the showroom receives visitors and the warehouse receives scheduled deliveries. Give each audience the appropriate level of information. A showroom page needs the customer entrance, unit identifier and visiting arrangements. A supplier making a delivery may need separate instructions supplied directly by the receiving department.",
+            "Do not turn an internal storage address into an additional office simply to give a neighbourhood a stronger presence in search. A visitor who arrives at an unstaffed yard has a practical problem regardless of how persuasive the page looked online. Where visits require appointments, make that condition visible beside the directions link.",
+            "Ask about occasional exceptions. A trade counter might receive customers on weekdays while a display area opens only on Saturdays. If the entrances change with the event or day, write the condition next to the affected destination. Keep a staff contact for cases in which the visitor cannot identify the right arrangement."
+          ]
+        },
+        {
+          "heading": "Check the address, the marker and the destination separately",
+          "paragraphs": [
+            "Use a business record approved by the owner or property manager to establish the street name, municipal number, unit, municipality and postal code. Compare the wording with the sign at the property. If the proper address differs from an informal name staff use, print the official address and explain the familiar name as a landmark where appropriate.",
+            "Open the public map listing next. Check the business name, category, selected location and any information identifying the unit. Look for another branch with a similar name in the same city. A map search can return a plausible result for the company while selecting a different counter from the one the customer needs.",
+            "Now inspect the marker itself. A point over a neighbouring property, a former unit or an unrelated building suggests a different problem from a point over the right storefront with a poor vehicle approach. Google provides instructions for editing an address and adjusting a pin where appropriate. Use the business's legitimate management access and preserve a record of what was submitted.",
+            "Finally, follow the website’s directions button. It may open an old destination independently of the current listing. A link created years ago can contain an obsolete address, an incorrect coordinate or a reference to a former place. If the map listing alone is correct, repairing the button may solve the problem without touching the profile at all."
+          ]
+        },
+        {
+          "heading": "Walk the last part of the visit",
+          "paragraphs": [
+            "Ask a person unfamiliar with the premises to help with a controlled arrival test during public opening hours. Have them start from a suitable public place and follow the ordinary route. Agree where they can stop safely to describe the experience. The goal is to understand the information available at the decision point, without encouraging anyone to enter a restricted area.",
+            "At the fictional showroom, the first useful landmark might be a permanent unit number over a glass door. A straight approach along the main avenue reveals the side sign late. A person arriving on foot from the other direction sees a row of identical units. A photograph taken from the doorway looking out can help staff understand those different views.",
+            "Choose landmarks that will remain useful after a season changes. A numbered building sign or permanent entrance canopy is more dependable than a parked truck, a temporary banner or a plant display. If the business cannot confirm that an adjacent tenant will remain there, avoid making that tenant the only reference.",
+            "Verify any statement about available parking or pedestrian access with the people who manage the property. A stall that happens to be empty today could be reserved. A clear route during a summer visit may have different arrangements in winter. State the observed features accurately and explain how a visitor can confirm current conditions.",
+            "If the team discovers a conflict between published directions and posted restrictions, let the on-site restrictions govern the test. Ask the property manager for the appropriate public route. Avoid putting a shortcut through a working yard into a public guide simply because an employee uses it."
+          ]
+        },
+        {
+          "heading": "Write directions that work without a map",
+          "paragraphs": [
+            "A useful location page gives a visitor enough information to recognise the destination after closing the map application. Lead with the business and unit, then state which side of the building contains the public entrance. Follow with a short confirmation landmark and any appointment requirement.",
+            "For the fictional shop, a line might read “The showroom entrance is on the side street under the blue Unit 14 sign. Look for the glass door marked Showroom. The loading doors behind the building receive scheduled deliveries only.” These details belong to the example. Replace them with observations the local staff have checked before using a similar description.",
+            "Include a readable address people can select and copy. A customer arranging a ride or forwarding instructions to a colleague may prefer to use a different map service. If the page uses an interactive map, keep the text instructions outside it so the destination remains clear when the map takes time to load or the visitor chooses to skip it.",
+            "A current exterior photograph can help where the building has many similar units. Obtain permission for the photograph and avoid including identifiable customers, private access details or vehicle information. Describe the public feature that makes the door recognisable in the alternative text. A caption can also tell visitors which entrance the image shows and when it was checked."
+          ]
+        },
+        {
+          "heading": "Ask the developer to test the directions link as a visitor",
+          "paragraphs": [
+            "Google Maps documentation describes URLs that launch searches and directions, including ways to specify a destination by address or place identifier. Ask the developer which information the current button sends. Keep the human-readable location details with the technical record. A long identifier alone is difficult for branch staff to verify during a future move.",
+            "Where the link identifies a particular place, have the developer demonstrate that it opens the intended branch. An exact place selection can reduce confusion between similarly named businesses. It does not guarantee that every routing system will select the same vehicle approach. Keep the public entrance description even after improving the link.",
+            "Test from a phone using its normal map application and from a browser that has no saved route to the business. A staff member's recent destinations can make an ambiguous search feel correct. A new visitor may see a choice between several results or an unexpected prompt to select an address.",
+            "Look at each source of the link. The main contact page, a branch card, an email signature and a printed code might all open maps through different addresses. Make a short list of the places the business controls. Mark which ones have been updated and which ones still need a replacement. Include any templates used by the appointment desk so new messages stop carrying the obsolete destination."
+          ]
+        },
+        {
+          "heading": "Decide when the map provider needs a correction",
+          "paragraphs": [
+            "If a route repeatedly ends beside an unsuitable approach while the verified business point is accurate, collect the evidence a map provider would need to understand the issue. Record the public destination, the general direction of arrival, the observed end point and the official public approach. Keep customer addresses and personal trip histories out of the report.",
+            "Ask the property manager whether a recent change could explain the discrepancy. An entrance may have closed, a new barrier may separate two lots, or the site may have replaced a shared driveway. Locate any public information that explains the change. Use the map service's current feedback route for the relevant problem.",
+            "Avoid moving a legitimate business marker to an arbitrary point in a road to force a preferred journey. That action can distort the place customers are trying to find and create a new problem for someone approaching from another direction. A correction to the road information and a clearer instruction on the website may be the appropriate combination.",
+            "Keep a dated note of the report and assign someone to check the public result later. A confirmation that a suggestion was received is evidence of submission. The practical outcome is a route that works for the visitor. Continue to provide the tested written directions while the outside record remains unresolved."
+          ]
+        },
+        {
+          "heading": "Test the first appointment after a move",
+          "paragraphs": [
+            "When a showroom moves across a business park, the city and postal address can remain almost identical. A customer who has visited for years may go directly to the old unit without opening a map. Give repeat customers a clear statement of the new unit and the date the change takes effect.",
+            "Check the first outgoing confirmations produced after the change. An automated message may pull its address from an appointment system that nobody thought to update. An old saved reply in a shared mailbox can keep sending people to the former door even after the website and business profile agree.",
+            "Ask a colleague to compare the new listing with the previous one from a public device. Watch for an old branch name, a stale photograph or a directory page describing the old entrance. Correct information the company controls. For other publishers, keep a record of the correction requested and the evidence supplied.",
+            "Where the property manager permits a temporary notice at the former location, use it to direct visitors to the current public entrance. Give the notice a removal date. A temporary sign left in place after another tenant moves in can cause exactly the kind of conflict the original change was meant to prevent."
+          ]
+        },
+        {
+          "heading": "Judge the result from the front counter",
+          "paragraphs": [
+            "For the next few weeks, ask staff to mark calls about finding the door separately from calls about hours, stock or appointment availability. If visitors still struggle, record the landmark where they stopped and which instructions they followed. A single number for all incoming enquiries will hide the distinction.",
+            "Compare the next few arrival reports with the original pattern. If nobody calls from the loading lane any more but visitors now ask whether the glass door is open to the public, the most useful next improvement may be a clearer sign. A digital correction sometimes reveals a physical problem that was harder to see before.",
+            "Keep the address record with the name of the local person who can verify it. Review it whenever a door moves, the building changes signage, the workshop changes its public hours or the company adds a directions button to a new campaign. A short walk around the property remains one of the best ways to answer a question a map cannot settle on its own.",
+            "If the property manager changes the entrance during renovations, date the temporary instructions and book a fresh walk before the original entrance reopens. Removing a temporary sign and retiring a temporary web direction belong on the same work order."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Business Profile Help, Manage your business address",
+          "href": "https://support.google.com/business/answer/2853879?hl=en"
+        },
+        {
+          "label": "Google Business Profile Help, Manage service areas for service and hybrid businesses",
+          "href": "https://support.google.com/business/answer/9157481?hl=en"
+        },
+        {
+          "label": "Google Maps Platform, Maps URLs for searches and directions",
+          "href": "https://developers.google.com/maps/documentation/urls/get-started"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A visitor checks a map pin outside a row of workshop entrances. Credit: Industry Army Marketing."
+  },
+  "status": "approved",
+  "releaseAt": "2026-12-16T04:42:06-08:00",
+  "mediaSha256": "6f2b152dc84de2e453874a33be4812785c521678a2467eea43c03db9aab0e008",
+  "media": {
+    "mediaType": "editorial-illustration",
+    "originalArtwork": true,
+    "credit": "Industry Army Marketing",
+    "rightsStatus": "original-generated",
+    "rightsEvidence": "Created with OpenAI ImageGen for Industry Army Marketing for editorial use with this article. Original fictional scene. No external photograph, identifiable client or endorsement.",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "upscaled": false,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "6f2b152dc84de2e453874a33be4812785c521678a2467eea43c03db9aab0e008",
+    "originalSha256": "4f30cd36b492e65556d8d6eb57d87d371a70ccc024fd1d1239e45243dffaa1d6",
+    "createdWith": "OpenAI ImageGen",
+    "visualReview": "Private source preview only. Production verification pending.",
+    "type": "editorial-illustration",
+    "illustrationDisclosure": "Editorial illustration. AI-generated scene. A visitor checks a map pin outside a row of workshop entrances.",
+    "sourceUrl": "https://support.google.com/business/answer/2853879?hl=en",
+    "sourceBasis": "Subject grounded in the accompanying article and its listed reference. The reference is not the provider of the image."
+  },
+  "manuscriptSha256": "a85659b72170ff6daebe69b81a52339508909e6cdd563c6a9209ebd98865a12e",
+  "privateReview": {
+    "date": "2026-12-15",
+    "text": "passed",
+    "image": "passed",
+    "release": "unassigned",
+    "approvalInherited": false,
+    "sourceCheckRecord": "editorial.json",
+    "imageSha256": "6f2b152dc84de2e453874a33be4812785c521678a2467eea43c03db9aab0e008"
+  }
+}
