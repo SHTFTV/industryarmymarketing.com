@@ -1,0 +1,189 @@
+{
+  "id": "IAM-prepared-contractor-qr-code-print-test",
+  "article": {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "How big should a QR code on a van be?",
+        "a": "Choose the size through a full-size trial at the intended viewing distance. Include the clear margin, final surface finish and actual panel shape in the test."
+      },
+      {
+        "q": "Does a QR code need a white border?",
+        "a": "It needs a clear margin of four modules on each side. A plain light field around a dark code is a practical starting point."
+      },
+      {
+        "q": "Can I put my logo in the middle?",
+        "a": "That changes the symbol a camera must read. Keep branding outside the clear margin and test the complete artwork."
+      },
+      {
+        "q": "Can the website address change after printing?",
+        "a": "The encoded text stays fixed. If you control the address it contains, you can usually change the page served there or its forwarding destination."
+      },
+      {
+        "q": "Do I need separate codes for two vehicles?",
+        "a": "Only if the destinations or measurement goals differ. Record which artwork went on which vehicle either way."
+      },
+      {
+        "q": "How can a customer get the information without scanning?",
+        "a": "Print a short web address and a readable contact option near the code. Check both on the installed vehicle."
+      }
+    ],
+    "slug": "contractor-qr-code-print-test",
+    "title": "How to test a contractor’s QR code before printing a van wrap",
+    "cardTitle": "Test the code before the van leaves the shop",
+    "excerpt": "A clean scan in a designer’s office tells you very little about a decal beside a wheel arch. A full-size proof can save a second trip to the sign shop.",
+    "metaDescription": "Check a QR code at real size, under glare and on the actual van panel. Keep the destination useful when the offer, designer or website changes.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A signmaker aims a phone at a mock QR code proof taped to a parked van. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A signmaker aims a phone at a mock QR code proof taped to a parked van. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Print a full-size proof of the QR code and its surrounding artwork. Test it on the intended panel with several phones, from the position of a person standing safely beside the parked vehicle. Follow the entire journey to the correct service page. Ask for a short, readable web address alongside the code so customers can still reach you without scanning.",
+      "sections": [
+        {
+          "heading": "Ask what the person beside the van needs",
+          "paragraphs": [
+            "A contractor can put only a small fraction of a website on a vehicle. Choosing a useful destination for the square on the door is an editorial decision. A prospective customer sees a logo, a description of the work and perhaps a finished project nearby. What would that person like to establish before contacting the company?",
+            "Take a fictional flooring installer in Nanaimo. The van carries samples, two names of manufacturers and the phrase “Ask about refinishing.” A passerby with an older wood floor is probably trying to decide whether the business handles occupied homes, which towns it serves and what information to gather before calling. A page dedicated to those decisions gives the scan a purpose.",
+            "The installation crew has a different request. They want existing customers to find the care instructions for a finished floor. Those instructions can depend on the product, the work completed and the date of application. A permanent code on a public van is a poor place to direct individual clients to job-specific information. Put the appropriate instructions in the handover material for each customer.",
+            "If the sign shop has left room for one line beside the symbol, use it to describe the result. “See our wood floor refinishing process” gives the reader a reason to open the link. A generic invitation to scan leaves them guessing whether they will see a menu, a discount, a video or a booking request."
+          ]
+        },
+        {
+          "heading": "Choose a destination you can keep",
+          "paragraphs": [
+            "Look at the address the scanner will read before discussing colour or size. A QR symbol can carry a web address directly. A service that offers a changeable destination may encode an intermediate address and forward each visit. The second arrangement can be useful, but it adds another place where a future change can interrupt the journey.",
+            "Ask the designer for the exact text encoded in the proof. Read the domain aloud. Can the company maintain it after an agency contract ends? Will the link continue working if a subscription expires? Who can change the destination, and who can confirm where the next scan will go? Find the answers in the service terms and account records before ordering a fleet of decals.",
+            "A short path under a business domain can be a practical choice. The flooring installer could print example.com/floors as a placeholder in the design mockup. Before production, the company would substitute a real address that it controls and has tested. The short path could serve a lasting guide directly or forward to the current refinishing page.",
+            "The W3C essay on durable web addresses explains why tying a public address to a temporary implementation makes future maintenance difficult. Apply the principle to a van that might work through several website redesigns. A change of website software, project manager or autumn campaign should leave the printed route intact. Give that route an owner in the same record as the vehicle artwork."
+          ]
+        },
+        {
+          "heading": "Understand what the black squares require",
+          "paragraphs": [
+            "The tiny squares that form a QR symbol are called modules. DENSO WAVE's guidance on code area specifies a clear margin four modules wide on each side. Printers often call this the quiet zone. It belongs to the working space of the code. A logo, phone number, outline or decorative stripe that enters it can interfere with reading.",
+            "Consider a hypothetical symbol that has 29 modules across. Adding four modules at each edge brings the full width to 37 modules. If the printer proposes a module width of three millimetres, the total square requires 111 millimetres, including the blank area. That arithmetic checks a drawing. It does not establish that someone across a parking lot will be able to scan the finished vinyl.",
+            "When a sign shop quotes a square of a particular size, ask whether that dimension includes the clear margin. Two proofs described as the same size can have different usable module widths if one designer counted the surrounding space and another did not. Compare the finished print at the scale that will actually reach the vehicle.",
+            "Changing the encoded address can also change the pattern. Long tracking strings may require more modules than a shorter address under the same settings. If the total area stays fixed and the module count rises, each square becomes smaller. Run the print check again after a marketing colleague adds tracking information, even if the code looks much the same in an email attachment."
+          ]
+        },
+        {
+          "heading": "Give the printer a physical test to pass",
+          "paragraphs": [
+            "Request the code in a format the sign shop can place without blurring its edges. Include the intended background colour, the surrounding copy and a generous clear area. Ask how the shop will maintain clean module boundaries when it scales the artwork. A picture copied from a message thread is a poor master for a large print run.",
+            "Start with dark modules on a light, plain field. A brand palette may look attractive on a screen yet produce disappointing contrast behind reflective laminate. Obtain a sample of the proposed material. If two finishes are available, compare them side by side in daylight and ask which finish will cover the final print. A successful unlaminated test cannot reveal a reflection introduced later.",
+            "DENSO WAVE also documents the error correction available in QR codes. It allows some lost information to be recovered. The percentages in technical descriptions concern data recovery. Using them to justify covering a particular fraction of the picture with a logo is a different claim. Keep the symbol clear and treat reliable scanning as a property to demonstrate on the finished piece.",
+            "The flooring installer could order one small production sample before committing to both vans. Ask for the same material, inks and finishing steps expected on the main order. A home printer proof remains useful for a first size comparison. The production sample answers a second question about the actual surface and printing process."
+          ]
+        },
+        {
+          "heading": "Try the square where it will live",
+          "paragraphs": [
+            "Park the van in a suitable private area and arrange access with the owner. Have the sign installer position the proof without damaging the finish. Look for a sliding door seam, a trim strip, a recess or a panel that bends away from the viewer. The straight sides of a square on the drawing may wrap around a curve in the installed position.",
+            "Mark two realistic standing positions while the vehicle is stationary. One might be beside the passenger door at a customer appointment. The other might be near a display at a home show. Choose places a visitor can occupy without stepping into a lane, blocking an entrance or leaning over equipment. Do not encourage anybody to scan from a moving vehicle.",
+            "Use an older phone and a newer one if available. Ask two people who have never seen the proof to find the symbol and open the destination. Give them the same instruction a passerby would see. If you have to explain that they should zoom, tilt the phone or move a foot to the left, write down what happened before offering help.",
+            "Repeat the trial when light falls across the door at an angle. Open and close the sliding door while the vehicle remains parked and observe whether another part of the wrap obscures the code. A van at a trade booth might keep its cargo doors open all afternoon. A concealed invitation contributes very little in that setting."
+          ]
+        },
+        {
+          "heading": "Separate a scan problem from a page problem",
+          "paragraphs": [
+            "Keep a simple observation sheet. For each attempt, note the proof version, phone, position, lighting, whether an address appeared, what address appeared, whether the page opened and whether the visitor completed the intended task. Each observation points to a different person who can help fix the problem.",
+            "Suppose the camera repeatedly fails to offer a link on a glossy sample but reads an identical matte proof. Ask the printer to investigate the finish. If the scanner displays the wrong address consistently, compare the approved destination with the data encoded in the artwork. Increasing the print size will do nothing to correct a link to last year's home show.",
+            "When a link appears but the destination stays blank, test the printed web address by typing it into a browser. Try the page on a normal mobile connection outside the office network. A preview link available only to staff can look perfect during an internal demonstration. Check whether an unfamiliar visitor is interrupted by an account prompt or an offer covering the whole screen.",
+            "Finally, ask the visitor to find the answer promised beside the code. On the flooring page, can they identify the service area and the next step for an occupied house? If three people open the page and all ask where to find the refinishing information, the code has done its job. The page needs editing."
+          ]
+        },
+        {
+          "heading": "Decide how to measure a result",
+          "paragraphs": [
+            "A visit to a short address tells you that someone or something requested it. The person might have scanned the van, typed the address, followed a shared message or returned to a saved page. Some requests can also come from software checking a link. Label the count as requests or visits according to what your measurement system actually records.",
+            "If the shop wants to compare a vehicle decal with a printed leaflet, give the two placements distinct addresses. Keep them short enough to type. Both can lead to the same useful guide. Record where each address was printed and when the material entered use. Otherwise a high count months later might be attributed to the wrong campaign.",
+            "Pair that information with a question your staff can ask naturally. “Where did you first see our refinishing work?” leaves room for a caller to mention the van, a neighbour or a supplier. Keep the answer optional. A customer who saw the logo in a driveway and searched the company name at home can be a genuine vehicle enquiry without a recorded scan.",
+            "At a monthly review, compare the questions callers asked with the promise on the van. A steady stream of requests for furniture repairs could indicate that the phrase “wood refinishing” is too broad. Changing the landing page and the next print run might produce fewer visits and more relevant enquiries. Decide how to evaluate that trade before spending money on another design."
+          ]
+        },
+        {
+          "heading": "Sign off the file and the installed decal separately",
+          "paragraphs": [
+            "The final proof can change after a successful trial. A designer may adjust the address for a reporting request or move the square to fit a new line of text. Keep the dated proof, a copy of the encoded text, the print dimensions and the approved position with the purchase order. Give the printer one named person who can authorize a replacement file.",
+            "When the vehicle comes back, scan the installed decal on each side. Compare the address shown by the phone with the one on the approval sheet. Check the readable address by typing it manually. A production operator could have updated the small text without replacing the encoded square. Look closely at the blank margin where a stripe crosses the panel.",
+            "Store a photograph of the accepted result with the business records. Frame it tightly enough to identify the decal without recording customer information, people or unrelated vehicles. The photograph can help a replacement sign shop reproduce the location and proportions if a door is repaired. Keep the original print artwork too. A photograph of vinyl on a curved panel makes an unreliable production master."
+          ]
+        },
+        {
+          "heading": "Plan for the day the van changes hands",
+          "paragraphs": [
+            "Include the decal in vehicle maintenance and website change checklists. Inspect it after panel work or a wrap repair. Ask a staff member to take the public route again whenever the destination page moves. Where an offer has ended, replace the old pitch with a truthful current explanation and a useful next step for anyone holding an old photograph.",
+            "At disposal, agree who removes the branding and confirms the work. A future owner should not have to explain why a flooring company's enquiry link is still on the door. Older photos of the vehicle may circulate long after the sale, so keep the short address under control.",
+            "For the next vehicle, carry forward the dimensions, stock and positions that worked in your trials. Check the new panel before copying the old drawing. A different door handle, paint colour or window height can change the decision. The useful asset from the first job is a repeatable way to judge the print before the next invoice arrives.",
+            "A two-person acceptance check works well for a small fleet. The installer confirms what was printed and where. A member of the service desk confirms that the page answers the question and that any promised contact route reaches the right team. Ask each to initial their part of the order record before accepting the remaining copies."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "DENSO WAVE, Determining the QR code area and margin",
+          "href": "https://www.qrcode.com/en/howto/code.html"
+        },
+        {
+          "label": "DENSO WAVE, QR code error correction",
+          "href": "https://www.qrcode.com/en/about/error_correction.html"
+        },
+        {
+          "label": "W3C, Tim Berners-Lee on persistent web addresses",
+          "href": "https://www.w3.org/Provider/Style/URI"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A signmaker aims a phone at a mock QR code proof taped to a parked van. Credit: Industry Army Marketing."
+  },
+  "status": "approved",
+  "releaseAt": "2026-12-16T00:43:30.413199+00:00",
+  "mediaSha256": "5e48b54298998d86ef2e0d23814470e2ab6460d63bf586b4342cfda1e626a272",
+  "media": {
+    "mediaType": "editorial-illustration",
+    "originalArtwork": true,
+    "credit": "Industry Army Marketing",
+    "rightsStatus": "original-generated",
+    "rightsEvidence": "Created with OpenAI ImageGen for Industry Army Marketing for editorial use with this article. Original fictional scene. No external photograph, identifiable client or endorsement.",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "upscaled": false,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "5e48b54298998d86ef2e0d23814470e2ab6460d63bf586b4342cfda1e626a272",
+    "originalSha256": "966315144010fe32622a578bf4890589f6a320060ab0383532575c1c7a9bfb5d",
+    "createdWith": "OpenAI ImageGen",
+    "visualReview": "Private source preview only. Production verification pending.",
+    "type": "editorial-illustration",
+    "illustrationDisclosure": "Editorial illustration. AI-generated scene. A signmaker aims a phone at a mock QR code proof taped to a parked van.",
+    "sourceUrl": "https://www.qrcode.com/en/howto/code.html",
+    "sourceBasis": "Subject grounded in the accompanying article and its listed reference. The reference is not the provider of the image."
+  },
+  "manuscriptSha256": "43b0a0b8364384117b2427d70ad5621c611c9458cb99223758d090306de17b70",
+  "privateReview": {
+    "date": "2026-12-15",
+    "text": "passed",
+    "image": "passed",
+    "release": "unassigned",
+    "approvalInherited": false,
+    "sourceCheckRecord": "editorial.json",
+    "imageSha256": "5e48b54298998d86ef2e0d23814470e2ab6460d63bf586b4342cfda1e626a272"
+  }
+}
