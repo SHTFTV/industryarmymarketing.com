@@ -16,6 +16,160 @@
     "contactBusiness": "iam",
     "faqs": [
       {
+        "q": "Whose time should appear on a site visit?",
+        "a": "Use the local time at the job address and name the city. A remote organizer can also receive a clearly labelled equivalent."
+      },
+      {
+        "q": "Should a website rely on the phone’s time zone?",
+        "a": "It can suggest a display for the visitor. Confirm the work location separately before assigning an on-site visit."
+      },
+      {
+        "q": "What is an arrival window?",
+        "a": "It is the interval during which the crew expects to arrive. Explain the likely duration separately when access must continue after arrival."
+      },
+      {
+        "q": "Can a calendar show the same meeting at two local times?",
+        "a": "Yes. Applications can display a single instant differently according to the selected zone. Include the date in both views."
+      },
+      {
+        "q": "What should a rescheduling test cover?",
+        "a": "Check the old entry, replacement, reminders, dispatch list and any building access arrangements. Confirm that the former appointment cannot be mistaken for the new one."
+      },
+      {
+        "q": "Who should investigate a missed visit?",
+        "a": "Start with the person who can arrange a replacement. Then compare the original booking, customer messages and crew assignment to locate the first disagreement."
+      }
+    ],
+    "slug": "contractor-appointment-time-zones",
+    "title": "Which time zone should a contractor use for an appointment?",
+    "cardTitle": "Make the site visit time clear from booking to arrival",
+    "excerpt": "A property manager can book from another province. A phone can travel before the meeting. Agree on what the appointment means and carry that decision into every message.",
+    "metaDescription": "Use the job location to anchor site visits. Test time zones across booking screens, calendar invitations and reminders before a crew drives out.",
+    "imageAlt": "Editorial illustration. AI-generated scene. An office coordinator writes in a diary beneath two clocks set an hour apart. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. An office coordinator writes in a diary beneath two clocks set an hour apart. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "For an on-site appointment, give the arrival window in the local time of the job address. Print the city, date and zone beside the window wherever the customer makes or changes the booking. A remote consultation can also display the participant’s local time. Show which clock belongs to whom and keep the underlying invitation tied to one agreed meeting.",
+      "sections": [
+        {
+          "heading": "A key holder, an owner and a technician",
+          "paragraphs": [
+            "Consider a fictional business that measures windows in Halifax. A property owner living in Calgary books an appointment for a tenant. The owner wants to join briefly by video. A building representative in Halifax has to let the technician into the unit. Three people now need to understand one visit, and two of them may receive a forwarded copy of the original message.",
+            "The website offers Tuesday at nine in the morning. The owner reads that as the time on the laptop. The building representative reads it as the time at the entrance. The technician receives a work order that says nine without any other explanation. When the office asks which person has made a mistake, it starts the discussion in the wrong place. The business offered a choice without explaining the unit of time.",
+            "Ask the dispatcher to write out the appointment as an instruction to the person opening the door. Include the local day, the full date, the start and end of the access window, the city and the purpose of the visit. Take that line to the person responsible for the website. It is the reference against which every other version can be checked.",
+            "Give the owner a separate answer about the video call. If the technician will phone only after entering the property, a fixed remote meeting at the start of the arrival window may be impossible. The company may need to offer a separate consultation later in the day. A clearer explanation of the work often resolves a scheduling problem before anybody changes software."
+          ]
+        },
+        {
+          "heading": "Decide what the customer is reserving",
+          "paragraphs": [
+            "A time can represent a guaranteed start, a period during which someone may arrive, a collection cutoff or a deadline for submitting information. These are different commitments. The booking screen should use a noun that tells the customer which one applies before asking them to choose a day.",
+            "For the measuring business, suppose the technician may arrive any time from nine until eleven and expects to spend about forty minutes in the unit. If the building books its elevator only until eleven, a late arrival will leave too little time. The customer needs the difference between arrival and estimated duration while arranging access. A two-hour block on a calendar cannot explain it alone.",
+            "Ask what happens at the edges. Can the technician arrive five minutes before the window? Will the office contact the customer if a previous job runs long? How long should the key holder stay? Keep uncertain estimates clearly identified. Make a firm statement only where the dispatcher has a process for keeping it.",
+            "A remote planning call may be much simpler. Two people agree to join at a particular instant and finish after a fixed duration. The scheduling system can translate that instant into different local clocks. A visit involving access to a building also needs the instruction that remains true at the property if the organizer changes devices or travels."
+          ]
+        },
+        {
+          "heading": "Choose a location before offering a clock",
+          "paragraphs": [
+            "A business serving several regions may ask for the service area before displaying on-site availability. Use the least detail that establishes the correct calendar. A branch selector or municipality may be enough for browsing. The exact address can follow in a suitable private step once the customer is ready to request the visit.",
+            "Explain what the choice controls. If a customer selects Halifax, the next heading could read “Arrival windows at the Halifax property.” Keep the location visible as the customer moves through available days. If they return to change the location, refresh the choices and ask them to confirm the new appointment. Retaining a selected time from the wrong calendar can create a plausible but impossible visit.",
+            "A browser's time zone is a useful convenience for some remote appointments. It is weak evidence of where a technician should travel. A property manager can be at a conference, a relative can help from a different province and an office computer can have an incorrect clock. Give the person arranging the work an obvious way to verify the selection.",
+            "When the location falls near a boundary, check the zone used by the actual business system for that address. An assumed region based on a provincial label can miss local differences. Give uncertain locations to dispatch for confirmation before offering an automatic commitment. A clear explanation of when the office will respond is more useful than an invented choice."
+          ]
+        },
+        {
+          "heading": "Ask the software provider how it keeps a future appointment",
+          "paragraphs": [
+            "A region-based time zone contains information about how local civil time is defined. IANA maintains a time zone database that software uses to track changes in those rules. A fixed difference from coordinated universal time describes an offset. It cannot, by itself, explain whether the local authority will change the clock before a future visit.",
+            "Ask whether a future local appointment retains its intended region as well as the date and time. A provider might show an identifier such as America/Halifax in its settings. The public label can be much friendlier. The useful question is whether the software can explain how a nine o’clock appointment in that city will be displayed on the day of the visit.",
+            "The iCalendar specification in RFC 5545 describes several ways to express dates and times. A calendar time can be associated with a time zone, represented in universal time or expressed as a floating local time. A floating reminder can suit a personal routine that should happen at the same local hour wherever a person is. A shared call across cities requires an agreed instant.",
+            "Request a demonstration using a real invitation sent to test accounts in two different zones. Ask the provider to explain why the two views represent the same visit. Then change the test date to a different season. Notice whether the local property instruction still says what the dispatcher intended. A screenshot of a settings menu is less useful than seeing the resulting appointments side by side."
+          ]
+        },
+        {
+          "heading": "Write a confirmation that can survive forwarding",
+          "paragraphs": [
+            "Begin the confirmation with the service, the city and the local appointment. A sample line for the fictional business could read “Window measurement in Halifax, Tuesday, January 12, 2027. Please arrange access for arrival between 9 a.m. and 11 a.m. Halifax local time.” Include the expected visit length on the next line, with the qualifications the business can support.",
+            "Give the customer an instruction they can forward to a building representative without sharing a private account link. Keep any access codes, personal notes or sensitive property details within the approved booking system. If a tenant needs to change the appointment, explain who can request a change and how the office confirms it.",
+            "Where a reminder also shows the organizer's local time, label it explicitly and explain which location the software used. A line that says “your time” can become misleading when forwarded to a third person. The owner may also change time zones between booking and receiving the reminder. Retain the local property window in every version.",
+            "Check the email subject and the first lines of the message on a small screen. A busy building manager may read only the notification preview. If that preview includes a bare time while the location appears several paragraphs below, consider moving the city into the subject or putting the full local instruction first. A short message with a clear time can be more helpful than a long confirmation containing three competing clocks."
+          ]
+        },
+        {
+          "heading": "Test a change instead of stopping at the first invitation",
+          "paragraphs": [
+            "Make a test reservation using a fictional property and a controlled inbox. Record what appears on the booking page, in the confirmation email, in the calendar application, on the work order and on the list used by the dispatcher. Compare all five with the intended local window. Include the date as well as the time.",
+            "Move the visit to the following week. Check whether the old calendar entry was updated, replaced or left beside the new one. Ask the receiving office to find both entries by searching for the original reference. An appointment that looks correct on a customer’s screen can leave two assignments on the crew schedule.",
+            "Now cancel the replacement through the supported route. Verify what the customer sees and what happens to the dispatched work. If an automatic reminder was already waiting to be sent, check whether the cancellation suppresses it. A reminder for an obsolete appointment can undo the clarity of an otherwise excellent message.",
+            "Google Calendar Help describes how the application handles event time zones and local displays. Other applications can present the same invitation differently. Test the calendar applications your customers and staff actually use, including a phone that travels between offices. Record each result along with the device setting that produced it. Avoid treating a successful test on one application as evidence about every other service."
+          ]
+        },
+        {
+          "heading": "Handle recurring work and unusual dates",
+          "paragraphs": [
+            "A property manager may request a visit on the first Tuesday of every month at the same local hour. Confirm whether the important requirement is that local hour, a consistent interval between visits or attendance by a particular person joining remotely. Those requirements can lead to different arrangements as the year progresses.",
+            "For regularly scheduled maintenance, compare several future occurrences in the property's calendar with the corresponding entries in the coordinator's calendar. Include months on opposite sides of any applicable clock changes. Ask who will review existing appointments if the scheduling provider updates its time zone information. Keep the answer with the account owner’s operating notes.",
+            "Some regions have local times that occur twice or fail to occur on a clock-change date. If the business offers overnight windows, ask the provider to demonstrate what happens when a customer selects an affected hour. Choose an ordinary daytime alternative where practical. Where a precise overnight service matters, require a person familiar with the local operation to confirm the interpretation.",
+            "A change of date can matter even when the clocks themselves seem easy to reconcile. A late evening request from one location may appear on the following calendar day elsewhere. Write the day and date beside both times in the confirmation. Give customer support a way to find the booking by its reference rather than relying solely on the date a caller remembers."
+          ]
+        },
+        {
+          "heading": "Investigate a missed visit without blaming the customer",
+          "paragraphs": [
+            "Ask the person reporting the problem which message they used. A forwarded appointment, a calendar reminder and an old screenshot may each show a different version. With appropriate permission, compare the relevant lines while keeping personal details out of the general issue report. Note when the customer received the message and whether the appointment had changed.",
+            "Find the earliest place the information diverged. If the booking screen already showed the wrong property zone, the calendar invitation may have faithfully preserved a bad choice. If the screen and email agree but the crew sheet differs, focus on the dispatch handoff. If every time is correct but the customer expected the visit to finish before the window closed, improve the explanation of duration.",
+            "The measuring company could resolve its fictional appointment by agreeing on a new local window with the key holder and arranging a separate remote call with the owner. Confirm both in writing and withdraw the obsolete invitation. The customer's immediate need is a workable arrangement. The software investigation can continue after the visit has an owner."
+          ]
+        },
+        {
+          "heading": "Keep one example that the whole office understands",
+          "paragraphs": [
+            "Save a fictional booking with the agreed wording, the two calendar views and the expected dispatch entry. Give it a short name the team can recognize. Ask a new coordinator to explain the appointment without looking at the original test plan. Their interpretation will reveal which labels still rely on office knowledge.",
+            "Repeat that example after a booking tool replacement, a change of branch territory or an update to reminder templates. Include at least one appointment that gets moved and one that gets cancelled. The extra work is small compared with asking a tenant and a technician to repeat a visit because a calendar entry survived its replacement.",
+            "At the next operations meeting, ask how often staff have to explain which time a message means. Review a few anonymized questions. A recurring request for clarification about “your local time” may justify replacing those words with a city. A recurring concern about when the crew will finish may justify changing the booking choices themselves. The right repair depends on the question customers are actually asking.",
+            "Give the person who updates the public calendar a copy of that example as well. The next time a provider asks the business to approve a template, the calendar owner can request a demonstration with the same cities and compare the messages line by line."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "IANA, Time Zone Database",
+          "href": "https://www.iana.org/time-zones"
+        },
+        {
+          "label": "IETF, RFC 5545 on calendar dates and times",
+          "href": "https://www.rfc-editor.org/rfc/rfc5545"
+        },
+        {
+          "label": "Google Calendar Help, Use Google Calendar in different time zones",
+          "href": "https://support.google.com/calendar/answer/37064?hl=en"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. An office coordinator writes in a diary beneath two clocks set an hour apart. Credit: Industry Army Marketing.",
+    "image": "/journal/prepared/contractor-appointment-time-zones.jpg",
+    "ogImage": "/journal/prepared/contractor-appointment-time-zones.jpg",
+    "publishedAt": "2026-12-16T07:51:15.011932+00:00",
+    "date": "December 15, 2026",
+    "preparedQueueId": "IAM-prepared-contractor-appointment-time-zones"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
         "q": "Can I test keyboard navigation without installing software?",
         "a": "Yes. Begin with an ordinary browser and keyboard. Check device settings first and record any adjustments needed to reach links and buttons."
       },
