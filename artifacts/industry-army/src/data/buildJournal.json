@@ -1,6 +1,160 @@
 [
   {
     "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "Does a zero-result search mean I need a new page?",
+        "a": "No. First look for a relevant existing page, a restrictive filter, a vocabulary mismatch or a search service problem."
+      },
+      {
+        "q": "Can I rely on a site search count to identify empty results?",
+        "a": "A count of searches alone cannot show how many returned nothing. Verify which outcome the reporting system records."
+      },
+      {
+        "q": "Should I give raw search terms to a writer?",
+        "a": "Avoid sharing private or identifying text. Use approved anonymized topic groups or fictional examples that preserve the relevant question."
+      },
+      {
+        "q": "How should a page describe a search outage?",
+        "a": "Explain that search is temporarily unavailable and offer ordinary links to useful departments or support."
+      },
+      {
+        "q": "What is the risk of adding many synonyms?",
+        "a": "Broad matching can bury useful results and confuse terms with several meanings. Retest queries that worked before the change."
+      },
+      {
+        "q": "How can a small business judge whether the repair helped?",
+        "a": "Repeat the original task, inspect the results and compare relevant questions reaching staff. Record other changes that might affect the comparison."
+      }
+    ],
+    "slug": "service-site-search-zero-results",
+    "title": "What to do when customers search your site and find nothing",
+    "cardTitle": "Learn from empty search results",
+    "excerpt": "Someone searching a flooring shop for “stairs” may need an existing repair guide filed under “treads.” A useful investigation separates vocabulary problems from missing services.",
+    "metaDescription": "Use failed searches to find missing service terms, broken filters and genuine gaps. Protect private queries and test each repair against the visitor’s task.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A customer with a worn tap cartridge searches a website on a tablet near a sink. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A customer with a worn tap cartridge searches a website on a tablet near a sink. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Review a small sample of unsuccessful searches alongside the pages that should have answered them. Decide whether each visitor used an unfamiliar term, selected a restrictive filter, hit a search fault or asked for something the business does not offer. Fix the relevant route, then repeat the original task on the public site before deciding that a new article is necessary.",
+      "sections": [
+        {
+          "heading": "An empty page can hide a perfectly good answer",
+          "paragraphs": [
+            "Imagine a flooring shop in Regina that sells replacement stair treads and arranges repairs to existing hardwood stairs. A recent project guide explains the service clearly. A customer types “fix squeaky stairs” into the website search and sees no matches. A week later, an employee suggests commissioning a second article about noisy stairs.",
+            "Begin by finding out what the search feature can see. Perhaps it indexes product names but excludes editorial pages. Perhaps the project guide uses the phrase “loose tread” throughout and never mentions a sound. A customer may also have started in a vinyl category, where the search system silently limited results to that material.",
+            "These possibilities point to different repairs. An additional guide will accomplish very little if the search feature overlooks every article. Adding the word “squeak” to a service page can mislead customers if the company declines work involving that symptom. Removing a category restriction can overwhelm a shopper who intentionally narrowed the catalogue.",
+            "Ask the service lead what an employee would say if someone used the same words at the counter. In this fictional case, staff first ask whether the customer needs a replacement component or a visit to investigate a problem. The website could offer those same two starting points before attempting to match a particular product. That small design change may answer more searches than a longer catalogue description."
+          ]
+        },
+        {
+          "heading": "Find out what the search report actually measures",
+          "paragraphs": [
+            "A search performed, a results page displayed and a search that returned no matches are three different events. Ask the person who maintains the website which of those events the current report captures. If the answer is unclear, run a controlled search for an existing product and another for a made-up phrase. Compare what appears in the report after its normal processing period.",
+            "Google Analytics Help describes how enhanced measurement can recognise some site searches using parameters in the page address. A website that updates a list without changing the address may behave differently. The presence of a search entry in a report does not by itself tell you the number of results the visitor received.",
+            "Ask the developer to distinguish a completed search with zero items from a search that failed to complete. A network error, an unavailable index and a request still being processed have different implications. Sending all three to the same empty state can persuade customers that a business has discontinued an entire service when the catalogue is simply unavailable.",
+            "A useful starting report might record the search area, a broad topic category, the number of matches in bands and whether the visitor selected a result. Keep the design proportionate to the business. A small shop can often learn enough by observing a few searches with permission and asking staff which terms they hear over the phone. A large data collection project is rarely the first requirement."
+          ]
+        },
+        {
+          "heading": "Keep personal information out of the investigation",
+          "paragraphs": [
+            "Visitors sometimes treat a search box as a message to the office. They enter a phone number, an order reference, an address or a detailed description of a problem at home. A public search feature can place that text in a page address, where other systems may receive it. Understand the route before asking a marketing team to export raw queries.",
+            "Google's Analytics guidance on personally identifiable information specifically calls for care with information users type into a site. Review the current requirements of any measurement service the shop uses. Involve the person responsible for privacy before adding new collection or sharing a sample outside the team. A company can diagnose search issues without distributing entire customer requests.",
+            "For a first review, work with fictional phrases based on situations the service desk recognises. Replace names and numbers with invented examples. Where real observations are necessary, limit access and let the responsible person remove identifying details before the phrases reach a general editorial meeting. Do not paste a raw list of customer searches into an outside writing service.",
+            "Consider whether the search screen itself encourages mistakes. A label such as “Search products and guides” sets clearer expectations than “How can we help?” Give customers with private order questions a separate, appropriate route. A reminder beside the field can explain that order numbers and contact information belong in the designated support channel."
+          ]
+        },
+        {
+          "heading": "Group the words by what the customer is trying to do",
+          "paragraphs": [
+            "Take a dozen harmless example searches and read them aloud with a person who serves customers. Group the requests by outcome. A homeowner asking about a stair cap may want to buy a component. A landlord asking about a broken edge may want a visit. Someone searching for a particular finish number may be trying to identify the product used in an earlier job.",
+            "Record the best current destination for each group. Include the address of the page, the section that answers the question and any missing qualification. If the destination exists, ask a colleague who did not write the page to locate the answer. A technically relevant page that requires knowledge of an internal product code may still leave the visitor stuck.",
+            "Separate words that look similar but mean different things. A shop might use “landing” for the flat area beside a staircase. The same word can occur in marketing instructions or in a supplier's product name. A broad synonym rule that sends every occurrence to the stair page can create more confusion than the original failed search.",
+            "Give each group a next action. Examples include adding a common name to a product description, including repair guides in the search index, offering a choice of categories or explaining a service boundary. Keep an option for a query the team cannot interpret. A handful of unclear searches should prompt another observation before an editor rewrites dozens of pages."
+          ]
+        },
+        {
+          "heading": "Repair the smallest useful part of the experience",
+          "paragraphs": [
+            "For “fix squeaky stairs,” suppose the service lead confirms that the shop will discuss the problem but cannot identify the cause from a sound alone. The existing page could add a short passage describing what happens when a person calls about a noisy step, what information the desk needs and what an assessment can establish.",
+            "Pair the customer's words with the terms used by staff. A phrase such as “the part you step on, often called the tread” lets a visitor recognise an unfamiliar product name. Keep the explanation in the body where it helps a reader. A long list of search phrases hidden at the bottom of the page offers little assistance when the customer finally arrives.",
+            "If the feature searches titles alone, changing the body may leave the original route untouched. Ask the developer which fields participate in matching. A carefully chosen alternate label in a maintained product record can be more effective than changing a clear public heading to include every possible synonym. Keep a short note explaining why the alternate label belongs there.",
+            "Where the problem is a filter, show the current restriction near the search field and offer a way to remove it. “No stair guides in vinyl. Search all materials” gives the user a choice. If the person clears a filter, preserve the words they already entered when appropriate. Requiring them to start from a blank screen can make a simple recovery unnecessarily difficult."
+          ]
+        },
+        {
+          "heading": "Design the empty state as a useful destination",
+          "paragraphs": [
+            "An empty results page should explain what happened in language a visitor can act on. A heading that says “No matching products in this category” tells the reader much more than a decorative apology. Give the next action equal prominence. Depending on the situation, that action could be a broader search, a service guide or an appropriate contact route.",
+            "Do not claim that an item is unavailable just because search returned nothing. A special-order product may be absent from the public catalogue. A workshop may repair a component that it never sells separately. Explain which collection the search covers and tell visitors where to ask about work that falls outside it.",
+            "If the search service itself is unavailable, offer a route that does not depend on the same feature. A small list of ordinary links to common departments can remain useful when the search index is down. Ask the maintainer to demonstrate what visitors see during a controlled test of that condition. Separate the technical problem from a genuine zero-result response in the staff report.",
+            "When results change on the page without moving focus, check how someone using a screen reader learns that the search has finished. The W3C guidance on status messages describes the importance of making relevant updates available to assistive technology. Ask an experienced tester to confirm that the result count or absence of results is announced without disrupting the person’s next action."
+          ]
+        },
+        {
+          "heading": "Test good matches as carefully as failed ones",
+          "paragraphs": [
+            "Build a small collection of queries that already work before adding any new matching rules. For the flooring shop it might include a product number, a brand name, a short phrase about repairs, a common material and a term that should return nothing. Note the best expected result for each one and why it belongs there.",
+            "After the repair, repeat the original failed search and those existing examples. Open the first few results instead of stopping at a nonzero count. A rule that returns every product containing the word “floor” can make an error chart look better while pushing the correct item out of view. Ask the tester to find the answer within the returned pages.",
+            "Include a spelling variation, a singular and plural form, and a phrase customers use without the trade term. Check a narrow phone display with an active filter. A result can be present in the data while the page hides it beneath an expanded menu or an oversized announcement. Observe what a visitor can actually select.",
+            "Record the date the new content entered the search index. A website can publish a corrected page before its search system processes the update. If the public page contains the new paragraph but a search still returns nothing, ask when indexing takes place and check again after that interval. Avoid repeatedly rewriting a page while waiting for the first change to appear."
+          ]
+        },
+        {
+          "heading": "Use a fair comparison for the next meeting",
+          "paragraphs": [
+            "Suppose the shop records 160 completed searches in one week and 32 of them produce no matches. That is one in five. During the following week, it sees 250 completed searches and 40 empty results. The number of unsuccessful searches has risen while the proportion has fallen to sixteen per cent.",
+            "Neither number tells the whole story. A promotion might have brought visitors seeking a product the company never sold. One person might have repeated the same query several times. A newly indexed service guide might now answer the stair question while an unrelated category has developed a problem. Compare examples from each group alongside the overall counts.",
+            "Ask the front desk whether it has heard fewer versions of the specific question the repair was meant to resolve. A small number of calls is useful qualitative evidence. It cannot prove what happened across all visitors. Keep notes about other changes in the same period, including product launches and temporary catalogue outages.",
+            "A particularly useful measure is whether an independent tester can complete a named task from a previously unsuccessful query. A staff member can demonstrate that result to the owner. The observation stays meaningful even if the traffic volume is too small for a reliable trend."
+          ]
+        },
+        {
+          "heading": "Know when a new article deserves the work",
+          "paragraphs": [
+            "A new guide becomes a good candidate when several related searches expose a genuine decision the existing pages cannot answer. The flooring shop may discover a recurring need to distinguish decorative stair coverings from replacement components. If the business can explain the differences accurately and show what customers should bring to the workshop, a focused guide can earn a place in the catalogue.",
+            "Give the proposed article a specific assignment. Identify the question it should answer, the employee who can verify the scope, the existing pages it should connect and the searches that should find it. Check that the company has permission to use any illustrations or examples. Include a clear next step for people whose situation needs individual attention.",
+            "After publication, repeat the original searches and open the guide from the results. Ask someone at the counter to use the new page during an ordinary explanation. Where they still have to translate an unfamiliar term or point out an exception, capture that detail for the next revision. A productive search review ends with a customer finding a dependable answer in the words they brought to the site."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Analytics Help, Enhanced measurement events",
+          "href": "https://support.google.com/analytics/answer/9216061?hl=en"
+        },
+        {
+          "label": "Google Analytics Help, Avoid sending personally identifiable information",
+          "href": "https://support.google.com/analytics/answer/6366371?hl=en"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative, Understanding status messages",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A customer with a worn tap cartridge searches a website on a tablet near a sink. Credit: Industry Army Marketing.",
+    "image": "/journal/prepared/service-site-search-zero-results.jpg",
+    "ogImage": "/journal/prepared/service-site-search-zero-results.jpg",
+    "publishedAt": "2026-12-16T11:39:51.756121+00:00",
+    "date": "December 16, 2026",
+    "preparedQueueId": "IAM-prepared-service-site-search-zero-results"
+  },
+  {
+    "brand": "Industry Army Marketing",
     "trade": "Local search marketing",
     "tradeShort": "SEO",
     "plural": "businesses",
