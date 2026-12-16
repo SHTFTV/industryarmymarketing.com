@@ -16,6 +16,161 @@
     "contactBusiness": "iam",
     "faqs": [
       {
+        "q": "Which campaign fields should a small shop start with?",
+        "a": "Record a clear source, medium and campaign for each incoming placement. Add further detail only for comparisons you plan to make."
+      },
+      {
+        "q": "Do two links to the same guide need separate campaigns?",
+        "a": "They can share a campaign while using distinct sources or content values to identify where each link appears."
+      },
+      {
+        "q": "Should I put a customer reference in a campaign URL?",
+        "a": "Keep private customer information and job references out of public analytics links. Identify the public placement instead."
+      },
+      {
+        "q": "Why does the report show two spellings of one source?",
+        "a": "Case differences or an older label may be responsible. Inspect the actual distributed links before combining records."
+      },
+      {
+        "q": "Is a working destination proof that measurement works?",
+        "a": "Landing correctly confirms navigation. Check the intended reporting dimensions separately under appropriate test conditions."
+      },
+      {
+        "q": "What happens to old campaign links after an update?",
+        "a": "Keep the original record, check any redirects and mark when the placement changed. Saved copies may continue to bring visitors."
+      }
+    ],
+    "slug": "contractor-campaign-tag-register",
+    "title": "How to keep a campaign link register for a local service business",
+    "cardTitle": "One register for campaign links",
+    "excerpt": "A small register can tell a contractor which link was supplied, where it appeared and what its campaign labels actually mean.",
+    "metaDescription": "Give partners and staff the right campaign URL, prevent messy tracking labels and test which links reach the right page in Google Analytics.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A coordinator marks a campaign log beside colour-coded garden postcards. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A coordinator marks a campaign log beside colour-coded garden postcards. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Create one row for each distinct placement of an incoming campaign link. Save its destination, approved tracking values, owner, test date and final distributed URL together. When a report shows an unfamiliar source, the register should take you straight to the placement and the person who can verify it.",
+      "sections": [
+        {
+          "heading": "Begin with the decision the report must support",
+          "paragraphs": [
+            "Imagine a Kamloops flooring company has written a useful guide to arranging furniture before a floor refinishing visit. A property management association offers a link from its member resources page. A flooring supplier offers space on its care page. The office also wants to share a link through its own social account. Everyone will send readers to the same guide.",
+            "The owner wants to know which partnerships bring people who actually use the preparation instructions. That question suggests two separate pieces of work. The campaign labels should distinguish the three placements. The website also needs a sensible way to recognize use of the guide, such as opening the printable checklist, if that action is measured appropriately.",
+            "Discuss what the company can reasonably infer. A visit carrying the association label shows that a tagged address reached the site under the conditions the reporting tool recorded. Someone might have copied that address into a separate conversation. A visitor might have read every instruction without opening the checklist. Both possibilities matter when staff interpret a small report.",
+            "Write the question at the top of the register and agree when someone will review it. If the only decision is whether to keep supporting a partner resource, a source for each partner and a label for this particular guide might be enough. More detail is useful only when somebody can explain what they would do differently with it."
+          ]
+        },
+        {
+          "heading": "Keep the destination independent of the campaign",
+          "paragraphs": [
+            "Save the plain public address in its own column. Open that link and confirm the page contains the intended instructions, loads without a staff account and reflects the current version of the service. A campaign builder will happily attach tidy labels to an outdated page. Check the editorial destination before making a single tracking decision.",
+            "Next record the visible link text and the location supplied by the partner. The words “prepare for refinishing” and “download the checklist” create different expectations even if both links reach the same place. Keeping the promise beside the address gives the office a way to investigate reports that readers arrived successfully and still could not find what they expected.",
+            "In the flooring example the association can link to an introduction covering furniture, pets and building access. The supplier might prefer a specific section about movable appliances. Verify that the intended section has a reliable anchor and that the heading remains visible after the jump. The shared article can serve both audiences without duplicating its contents in two nearly identical pages.",
+            "Give each placement an internal reference such as FLOOR014. This reference belongs in the register. Put it into a public parameter only if it serves an agreed reporting purpose and is suitable for anyone to see. A private note about a partner negotiation has no place in a link a reader can copy."
+          ]
+        },
+        {
+          "heading": "Decide how source, medium and campaign fit together",
+          "paragraphs": [
+            "Google Analytics supports manual campaign parameters including utm_source, utm_medium and utm_campaign. Think of source as the referring publisher or platform, medium as the kind of distribution and campaign as the effort that connects multiple placements. Write one local example for each term so a new employee can distinguish the publisher of a link from the subject of the guide.",
+            "For this fictional arrangement, the office chooses strata_association and floor_supplier as source values for the partner sites. Both use referral as the medium. The company’s organic social post uses its platform name as the source and social as the medium. All three use floor_prep_guide as the campaign so the team can look at the guide as a whole.",
+            "Choose lower case and a single separator for internal consistency. Google Analytics treats differences in case as distinct parameter values. If one person enters Floor_Supplier and another enters floor_supplier, staff can end up combining values manually when they review the report. Copying from an approved list prevents that repair job from becoming a recurring feature of the monthly meeting.",
+            "Test how each chosen medium appears in the reporting system you actually use. A label that makes intuitive sense to a human can fall into an unexpected channel grouping. Keep the original campaign fields available for inspection alongside grouped channels. A change in grouping should be explainable without having to reconstruct the link from a screenshot of a chart."
+          ]
+        },
+        {
+          "heading": "Add detail where two placements really differ",
+          "paragraphs": [
+            "Suppose the association places the same resource in a text list and a large image tile. The source, medium and campaign can remain identical. The office could distinguish the links through utm_content values such as resource_text and resource_tile. The register should describe the physical location of each so the labels remain understandable after the partner refreshes the page.",
+            "Ask whether the comparison can support the conclusion someone hopes to draw. A tile at the top of a page may receive more interaction because readers encounter it sooner. A lower text link might appear only after a detailed explanation that attracts more committed readers. Observed differences can inform a follow up discussion without establishing which design caused them.",
+            "If the partner uses exactly the same address in both places, record that limitation. The office can still report combined traffic from the partner. It cannot calculate how much came from the image using those campaign fields alone. Crediting the honest combined result is more useful than adding an extra column full of guesses.",
+            "Avoid giving each employee a personal tracking label for the same shared post. It creates a long list of sources that may reveal internal identities and makes the underlying placement harder to understand. If the company needs to know who created or approved a link, give that information an appropriate private column with limited access."
+          ]
+        },
+        {
+          "heading": "Build the final address and inspect every part",
+          "paragraphs": [
+            "Use a consistent builder or a checked spreadsheet process to produce the final URL. Enter the approved destination, source, medium and campaign. Add the optional content distinction only where required. Keep the exact output as a separate value so a later edit to the list of approved campaign names cannot silently rewrite the history of links already distributed.",
+            "Pay particular attention to a destination with an existing question mark. It may already contain a parameter that selects a language or location. A second question mark pasted into the wrong position can change how the site interprets that value. Have someone inspect the resulting page as well as the address, especially when regional instructions differ.",
+            "A fragment beginning with a number sign normally identifies a location within the page. The query carrying the campaign information should come before that fragment. Test the association link from an ordinary browser and confirm that it both reaches the correct heading and carries the expected query through any intermediate redirects. These are independent checks.",
+            "Review each visible value for personal information. Google’s Analytics guidance cautions against passing personally identifiable information into the service. Keep customer names, email addresses, phone numbers, property addresses, private job references and free text from enquiries out of these links. A sensible campaign can identify a public resource and placement without identifying the person who received it."
+          ]
+        },
+        {
+          "heading": "Test the version that actually leaves the office",
+          "paragraphs": [
+            "Send an approved test link through the same kind of publishing process the partner will use, using a private preview where possible. A content editor can convert punctuation, shorten a long address, insert its own redirect or drop part of a query. A clean result from the builder tells you little about the version that emerges from that process.",
+            "Try the link on a phone and a desktop. Confirm that the destination is correct, the right language or section appears and the page offers the promised next action. If the URL changes during the journey, note which stage changes it. Some sites deliberately remove tracking parameters after processing them, so the final address alone may leave an incomplete picture.",
+            "With the appropriate permissions and consent in place, check the reporting or debugging tools for the expected data. Ask the analyst which report and dimensions should show the test. A first user acquisition report and a session acquisition report answer different questions. A returning tester can make a perfectly good link look wrong if someone expects it to rewrite the original acquisition source.",
+            "Record the testing method, result and date beside the final link. Clearly distinguish a successful landing page test from confirmed measurement. If the tester declined optional analytics or used a browser that blocked the reporting request, leave the measurement check unresolved and use an appropriate test environment. Respect the choice the visitor made."
+          ]
+        },
+        {
+          "heading": "Read one modest report without overselling it",
+          "paragraphs": [
+            "Take an illustrative month with 80 recorded sessions under the association source, 40 under the supplier and 20 under the social platform. Suppose 16 association sessions, 12 supplier sessions and three social sessions included a checklist open. The shares are 20 percent, 30 percent and 15 percent respectively when each session counts once.",
+            "The association produced more observed sessions involving the checklist. The supplier produced a higher share within a smaller group. Those are different findings, and both may matter. If the owner wants the greatest number of readers using the material, the association is useful. If the supplier audience appears closely aligned, the company might ask where else the guide would fit.",
+            "Before calling the figures comparable, confirm the dates each placement was live and whether the checklist measurement worked consistently. A partner added during the final week had less opportunity to send visitors. A phone layout that hid the checklist link during half the month could depress results for a source whose audience mostly uses mobile devices.",
+            "Keep numerator and denominator together. Three checklist opens in twenty sessions can change dramatically with a handful of additional visits. Avoid presenting a small difference as a stable preference. Write a decision proportionate to the evidence, such as keeping both placements for another comparable period and asking the social editor whether the description clearly mentions the checklist."
+          ]
+        },
+        {
+          "heading": "Repair inconsistent labels without erasing their history",
+          "paragraphs": [
+            "If two spellings for the supplier appear in a report, find the exact links that generated them. Compare the register, partner page and reporting period. A misplaced capital letter is one possibility. A different supplier branch, an old relationship or a forwarded address with an earlier campaign label may explain a distinction that deserves to survive.",
+            "When two labels genuinely refer to the same placement, keep both raw values in a mapping note and assign a common reporting name. Record the period for which that mapping applies. A corrected link on the partner site can improve future collection while the mapping allows a reader to understand historical figures without pretending the original values were identical.",
+            "Check for links within your own website carrying acquisition campaign tags. If a button takes readers from the flooring guide to another page on the same site, use an appropriate internal interaction measurement where needed. Introducing incoming campaign labels halfway through a journey can complicate interpretation of the route that brought someone to the site in the first place.",
+            "For paid campaigns using automatic tagging, ask the person responsible for the advertising integration to review any proposed manual values. Keep the approved rule beside those placements. Extending a simple partner naming convention into an advertising account without checking how its tracking works can create a second reporting problem while solving the first."
+          ]
+        },
+        {
+          "heading": "Make retirement part of the original handoff",
+          "paragraphs": [
+            "When the office supplies the final address, include the promised link text, a short description of the destination and a way to report problems. Ask the partner to use that version and to share the public placement when available. Record the actual location after checking it. A link approved for a sidebar sometimes ends up in an archive.",
+            "Give the guide an owner who can respond when the service changes. If the shop stops moving appliances, revise the relevant instructions and review the partner description at the same time. Readers arriving through a well tracked link deserve accurate information. A reliable report cannot compensate for a guide that tells them to leave the wrong items in the room.",
+            "If a placement ends, mark the date and retain its record according to the company’s data practices. Distinguish the date the partner removed the link from the date the website retired the guide. Copied links can keep producing visits after a placement disappears, especially when a resource is useful enough for property managers to save.",
+            "The final register should let a colleague answer a practical question during a short call. Which partner received this version, what did the link promise, where was it tested and who owns the next correction? If the answers require someone to remember a conversation from last spring, add the missing fact while the people involved can still verify it."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Analytics Help, Collect campaign data with custom URLs",
+          "href": "https://support.google.com/analytics/answer/10917952?hl=en"
+        },
+        {
+          "label": "Google Analytics Help, Avoid sending personally identifiable information",
+          "href": "https://support.google.com/analytics/answer/6366371?hl=en"
+        },
+        {
+          "label": "Google Analytics, Campaign URL Builder",
+          "href": "https://ga-dev-tools.google/campaign-url-builder/"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A coordinator marks a campaign log beside colour-coded garden postcards. Credit: Industry Army Marketing.",
+    "image": "/journal/prepared/contractor-campaign-tag-register.jpg",
+    "ogImage": "/journal/prepared/contractor-campaign-tag-register.jpg",
+    "publishedAt": "2026-12-16T14:49:30.644088+00:00",
+    "date": "December 16, 2026",
+    "preparedQueueId": "IAM-prepared-contractor-campaign-tag-register"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
         "q": "What should I check first when the opening photo loads slowly?",
         "a": "Identify the measured page element, the requested image file and the moment its download begins. That separates a large transfer from a late request."
       },
