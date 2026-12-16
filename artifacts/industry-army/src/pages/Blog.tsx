@@ -15,6 +15,7 @@ import { Search, X, ChevronLeft, ChevronRight } from "lucide-react";
 import { trackEvent, BLOG_EVENTS } from "@/lib/analytics";
 import NewsletterSignup from "@/components/NewsletterSignup";
 
+const FEATURED_SLUG = "vancouver-seo-aeo-geo";
 const PAGE_SIZE = 12;
 const SEARCH_DEBOUNCE_MS = 300;
 
@@ -25,10 +26,11 @@ const Blog = () => {
   // list so crawler HTML matches what react-snap captured.
   const { posts: overlayPosts } = useBlogPostsOverlay();
   const networkPosts = useNetworkPosts();
-  // Uniform grid: no featured card, no pinned override — every post appears
-  // in the same left-to-right chronological roll (newest first).
+  // Pin the editorial selection before filtering and pagination. Keep publication dates intact.
   const rest = [...mergePosts(buildJournalPosts, networkPosts), ...overlayPosts.filter(p => p.category !== "Build Journal")]
-    .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.slug.localeCompare(b.slug));
+    .map(p => p.slug === FEATURED_SLUG ? { ...p, cardTitle: "Vancouver SEO, AEO and GEO for Local Businesses" } : p)
+    .sort((a, b) => Number(b.slug === FEATURED_SLUG) - Number(a.slug === FEATURED_SLUG)
+      || Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.slug.localeCompare(b.slug));
   // Persist search state in URL so filtered views are shareable and
   // survive page reloads. Empty/default values are stripped so the URL
   // stays clean ("/blog" instead of "/blog?q=&city=all&category=all").
@@ -196,10 +198,10 @@ const Blog = () => {
             "@context": "https://schema.org",
             "@type": "ItemList",
             "@id": `${SITE_URL}/blog#latest`,
-            name: "Latest Industry Army Intel posts",
+            name: "Featured and recent Industry Army posts",
             itemListOrder: "https://schema.org/ItemListOrderDescending",
             numberOfItems: Math.min(blogPosts.length, 10),
-            itemListElement: blogPosts.slice(0, 10).map((p, i) => ({
+            itemListElement: rest.slice(0, 10).map((p, i) => ({
               "@type": "ListItem",
               position: i + 1,
               url: `${SITE_URL}/blog/${p.slug}`,
@@ -350,7 +352,7 @@ const Blog = () => {
                 </Link>
                 <div className="p-5 flex flex-col flex-1">
                   <p className="text-primary text-xs uppercase tracking-widest mb-2">
-                    {p.category} · {p.brand}
+                    {p.slug === FEATURED_SLUG ? "Featured" : p.category} · {p.brand}
                   </p>
                   <h4 className="font-display text-xl text-foreground mb-2 leading-tight">
                     <Link to={`/blog/${p.slug}`} className="hover:text-primary transition-colors">
