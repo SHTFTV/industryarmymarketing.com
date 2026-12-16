@@ -1,3 +1,4 @@
+import VancouverSeoArticle from "@/components/VancouverSeoArticle";
 import CampaignContactCard from "@/components/CampaignContactCard";
 import { publicationDate } from "@/lib/publicationDate";
 import RamboContactCard from "@/components/RamboContactCard";
@@ -579,6 +580,7 @@ const BlogPost = () => {
             </figure>
           )}
 
+          {post.slug === "vancouver-seo-aeo-geo" ? <VancouverSeoArticle slugifyHeading={slugifyHeading} /> : <>
           {post.richContent ? (
             <BlogRichContentView
               content={post.richContent}
@@ -712,6 +714,8 @@ const BlogPost = () => {
               </section>
             );
           })()}
+
+          </>}
 
           <div className="mt-16">
             <AIIndexing

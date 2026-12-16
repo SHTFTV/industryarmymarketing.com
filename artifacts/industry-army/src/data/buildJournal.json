@@ -1097,170 +1097,136 @@
     "city": "Vancouver",
     "province": "BC",
     "category": "Build Journal",
-    "pain": "",
+    "pain": "Search in Metro Vancouver no longer happens in a single list of ten blue links. When a homeowner in Kitsilano looks for a roof replacement estimate, a strata council in Burnaby compares commercial snow removal contractors, or a resource investor in downtown Vancouver checks junior mining assays, their journey moves across Google Search, Google AI Overviews, Google Maps, ChatGPT, Gemini, Perplexity, and Claude.",
     "detail": "",
     "process": "",
     "authorName": "Industry Army Marketing",
     "contactBusiness": "iam",
     "faqs": [
       {
-        "q": "Can a small business start with one service page?",
-        "a": "Yes. Pick the service that generates the most questions and document scope, coverage, exclusions and the next step."
+        "q": "What is the difference between SEO, AEO, and GEO for a Vancouver business?",
+        "a": "SEO optimizes your website to rank in traditional search engine results and Google Maps. AEO (Answer Engine Optimization) formats your content with direct answers, tables, and schema so Google AI Overviews and Featured Snippets extract your exact response. GEO (Generative Engine Optimization) strengthens your brand's entity signals, factual authority, and third-party citations so LLMs like ChatGPT, Gemini, and Perplexity recommend your company in conversational answers."
       },
       {
-        "q": "Does every Metro Vancouver city need a page?",
-        "a": "Create a separate page when the location changes a practical decision, such as dispatch availability or access. Otherwise a shared coverage page can serve several cities."
+        "q": "Why do LLMs and AI search engines prefer pre-rendered HTML websites?",
+        "a": "Many AI retrieval bots and search crawlers operate on strict crawl budgets and do not execute heavy client-side JavaScript. Pre-rendered static or server-side rendered (SSR) HTML delivers complete text, headings, tables, and JSON-LD schema on the first pass, maximizing crawl efficiency and citation accuracy."
       },
       {
-        "q": "Can structured data guarantee an AI citation?",
-        "a": "No. Use structured data to describe what visitors can see. Google does not require special markup for generative search."
+        "q": "How does E-E-A-T impact AI search citations?",
+        "a": "Large language models and search ranking systems evaluate Experience and Trustworthiness to filter out generic AI-generated spam. Businesses that demonstrate real operational history, named experts, transparent pricing, and verified third-party citations are much more likely to be trusted, cited, and recommended by generative AI platforms."
       },
       {
-        "q": "How can I explain pricing if every quote is different?",
-        "a": "List the cost drivers, give an illustrative calculation and identify which site details you need to prepare a quote."
-      },
-      {
-        "q": "What should a project example include?",
-        "a": "Describe the constraint, the decision and the result. Name the reviewer and obtain permission for any customer details or photographs."
-      },
-      {
-        "q": "Which search metrics should I track?",
-        "a": "Track qualified enquiries, estimates and booked work by service and area. Keep dated examples of inaccurate search answers so you can check the sources."
+        "q": "How can my business plug into the Industry Army Marketing network?",
+        "a": "Businesses, contractors, and service providers across Vancouver and Canada can claim a $10/year verified listing on an industry hub, lock in an exclusive $10/month city territory sponsorship, or launch a full AEO/GEO-ready vertical web presence through Industry Army Marketing (industryarmymarketing.com)."
       }
     ],
     "slug": "vancouver-seo-aeo-geo",
-    "title": "Vancouver SEO, AEO and GEO: How to Help Local Buyers Find and Verify Your Business",
-    "cardTitle": "Helping Vancouver buyers compare local services",
-    "excerpt": "Two snow removal quotes leave a Burnaby strata council with the same unanswered question. Here’s how to turn that gap into a useful service page.",
-    "metaDescription": "Learn how Metro Vancouver businesses can improve search visibility with clear service pages, local project evidence and answers buyers can verify.",
+    "title": "Vancouver SEO, AEO, GEO & LLM Visibility: How Industry Army Marketing Builds Modern Search Authority Across Metro Vancouver",
+    "cardTitle": "Vancouver SEO, AEO, GEO & LLM Visibility: How Industry Army Marketing Builds Modern Search Authority Across Metro Vancouver",
+    "excerpt": "Search in Metro Vancouver no longer happens in a single list of ten blue links. When a homeowner in Kitsilano looks for a roof replacement estimate, a strata council in Burnaby compares commercial snow removal contractors, or a resource investor in downtown Vancouver checks junior mining assays, their journey moves across Google Search, Google AI Overviews, Google Maps, ChatGPT, Gemini, Perplexity, and Claude.",
+    "metaDescription": "Search in Metro Vancouver no longer happens in a single list of ten blue links. When a homeowner in Kitsilano looks for a roof replacement estimate, a strata council in Burnaby compares commercial snow removal contractors, or a resource investor in downtown Vancouver checks junior mining assays, their journey moves across Google Search, Google AI Overviews, Google Maps, ChatGPT, Gemini, Perplexity, and Claude.",
     "imageAlt": "Two contractors compare a printed plan with a tablet inside a building under renovation.",
     "imageCaption": "AI-generated editorial illustration by Industry Army Marketing. The contractors and project are fictional.",
     "ogImageAlt": "Two contractors compare a printed plan with a tablet inside a building under renovation.",
     "richContent": {
-      "intro": "A Burnaby strata council has two snow removal quotes. One charges per visit. The other promises seasonal coverage. Neither says whether the crew will return to treat the parkade ramp after a refreeze.",
+      "intro": "Search in Metro Vancouver no longer happens in a single list of ten blue links. When a homeowner in Kitsilano looks for a roof replacement estimate, a strata council in Burnaby compares commercial snow removal contractors, or a resource investor in downtown Vancouver checks junior mining assays, their journey moves across Google Search, Google AI Overviews, Google Maps, ChatGPT, Gemini, Perplexity, and Claude.\n\nDigital Agency Network\n\nFor businesses across Vancouver, Burnaby, Surrey, Richmond, Langley, and the North Shore, traditional keyword stuffing and slow brochure websites no longer hold rankings. Sustainable visibility now requires four connected disciplines working as one unified system:\n\n1. **SEO (Search Engine Optimization):** Technical crawlability, clean site architecture, pre-rendered HTML, and local Metro Vancouver authority.\n\n   CIO Times\n\n2. **AEO (Answer Engine Optimization):** Direct, extractable answers, structured FAQs, and JSON-LD schema built so Google Featured Snippets and voice/answer interfaces pull your exact response.\n\n   Bloom Digital Marketing\n\n3. **GEO (Generative Engine Optimization):** Entity clarity, verifiable cross-domain citations, and authoritative data structures that make generative engines recommend and quote your brand.\n\n   Digital Agency Network\n\n4. **LLM Visibility & E-E-A-T (Experience, Expertise, Authoritativeness, and Trustworthiness):** First-hand operational proof, transparent credentials, and machine-readable trust signals that convince both human buyers and large language models that your business is real, verified, and accountable.\n\n   Dumroo Media\n\nAt **Industry Army Marketing** (`industryarmymarketing.com`), this isn't theoretical agency advice. Built on 35 years of hands-on business and construction trades experience, 22 years of trade-focused SEO, and over a decade of multi-industry digital architecture since 2011, our entire infrastructure—powered by the **MarkEtt** (`markett.ca`) command layer and **EyeSpyR** (`eyespyr.com`) verification—is engineered around how modern search and AI retrieval actually work.\n",
       "sections": [
         {
-          "heading": "The question behind a local search",
+          "heading": "Why Traditional Vancouver SEO Agencies Fall Short in 2027",
           "paragraphs": [
-            "Now imagine the property manager searches for “Does commercial snow removal in Burnaby include repeat visits?” A contractor who explains the terms clearly has a chance to answer the question before the first call. A page that says “reliable winter solutions throughout Metro Vancouver” leaves the manager guessing.",
-            "At [Industry Army Marketing](https://www.industryarmymarketing.com/), that’s where we’d start a local search project. Find the question that holds up a buying decision. Give it a clear answer, show the evidence and make the next step easy."
+            "Most local businesses in British Columbia still get pitched the same outdated retainer playbook: pay $2,500 to $6,000 a month for a handful of generic blog posts, a few directory citations, and a monthly PDF report full of vanity impressions. That model breaks down in an AI-first search landscape for three reasons:",
+            "Notionhive",
+            "- **JavaScript-Heavy Sites Hide Content From AI Crawlers:** Many modern web builders ship client-side JavaScript bundles that render blank shells until scripts execute. While Googlebot eventually processes JavaScript, many LLM crawlers, retrieval bots, and answer engines prioritize fast, server-side rendered (SSR) or pre-rendered static HTML. If an AI crawler cannot read your service specs, pricing logic, or credentials on the first pass, it skips your site and cites a competitor.",
+            "- **Thin \"City-Swap\" Pages Trigger Spam Filters:** Copying the same 400-word template across \"Vancouver,\" \"Burnaby,\" \"Surrey,\" \"Coquitlam,\" and \"Langley\" with nothing changed except the city name no longer ranks. Search engines and LLMs evaluate whether a page delivers genuine local specificity, structured data, and real-world proof.",
+            "  Dumroo Media",
+            "- **Disconnected Silos Instead of Entity Networks:** A standalone website with zero external corroboration looks weak to generative models. LLMs determine trust by cross-referencing entities across multiple independent, authoritative hubs—checking whether your business name, licensing, service scope, and reputation align across industry directories, verification engines, and local media.",
+            "  Digital Agency Network"
           ]
         },
         {
-          "heading": "What’s the difference between SEO, AEO and GEO?",
+          "heading": "Breaking Down the Four Pillars: SEO, AEO, GEO, and LLM E-E-A-T",
           "paragraphs": [
-            "SEO helps people find your business in search results. AEO means writing answers that readers and search tools can understand quickly. GEO focuses on how generative search tools find, interpret and cite information about your business. One useful service page can support all three.",
-            "Start by matching the page to a decision. For a buyer checking coverage, show the service boundary and the types of property you can take on. For someone comparing bids, itemize what the price covers and what triggers extra charges. For a buyer checking experience, pair a dated example with the name of the person who supervised the work."
+            "A business does not need four separate marketing budgets, because **SEO, AEO, GEO, and E-E-A-T are overlapping layers of the same technical and editorial foundation**.",
+            "Dumroo Media",
+            "| Discipline | Primary Target Surfaces | Core Technical & Content Mechanism | Business Outcome |",
+            "| --- | --- | --- | --- |",
+            "| **SEO (Search Engine Optimization)** | Google Organic Search, Google Maps / Local Pack, Bing | Pre-rendered HTML, fast Core Web Vitals, clean URL hierarchies, internal hub-and-spoke linking, and Google Business Profile alignment. | Captures high-intent local and commercial search traffic across Metro Vancouver. |",
+            "| **AEO (Answer Engine Optimization)** | Google AI Overviews, Featured Snippets, People Also Ask, Voice Assistants | Question-led `H2`/`H3` headings, 40-to-60-word direct answer blocks, comparison tables, and `FAQPage` / `HowTo` JSON-LD schema. | Positions your business as the exact quoted answer at the top of the results page. |",
+            "| **GEO (Generative Engine Optimization)** | ChatGPT Search, Gemini, Perplexity, Claude | Entity disambiguation (`Organization`, `LocalBusiness`, `Service` schema), factual density, statistical citations, and multi-domain brand mentions. | Ensures generative engines recommend your company when buyers ask for vetted providers. |",
+            "| **LLM E-E-A-T** | Both Human Buyers & AI Trust Classifiers | Real-world operational history, verifiable credentials/licensing, named authorship, transparent flat-rate terms, and third-party verification. | Eliminates AI hallucinations about your business and converts skeptical high-ticket buyers. |"
           ]
         },
         {
-          "heading": "What should a useful Metro Vancouver service page include?",
+          "heading": "1. Technical SEO & Pre-Rendered Architecture: The Foundation",
           "paragraphs": [
-            "Start with a recent estimate. Look for the item the customer asked you to explain twice. Turn that exchange into a short section, then have the person who priced the job review it.",
-            "For the strata council, a contractor could publish the following example and adjust it to match the actual agreement."
+            "Before any AI model can cite your business, your pages must be instantly crawlable, indexable, and structured.",
+            "Dumroo Media",
+            "### Pre-Rendered Static & SSR Delivery",
+            "At **Industry Army Marketing**, every hub and vertical platform we deploy—from construction and roofing networks (`steelstud.ca`, `roofreplacement.co`, `budgetroofers.ca`) to commercial property services (`plowwow.com`, `stratapropertyservices.com`) and B2B directories (`weddings.io`, `juniors.news`)—is built on **server-side rendered or pre-rendered static HTML**.",
+            "When a crawler hits any URL on our network:",
+            "- Every heading, specification table, pricing rule, and schema block is immediately present in the initial HTTP `200` response.",
+            "- Clean XML sitemaps and canonical tags prevent duplicate-content dilution across regional and category hubs.",
+            "- Internal linking routes topical authority cleanly between broad industry guides, interactive calculators/estimators, and specific Metro Vancouver municipality pages.",
+            "### Local Metro Vancouver Relevance Without Keyword Stuffing",
+            "Ranking across Greater Vancouver requires reflecting how the Lower Mainland actually operates. Commercial and residential buyers search differently in Downtown Vancouver, Mount Pleasant, and Kitsilano than they do in Burnaby's industrial corridors, Surrey's town centers, Richmond, New Westminster, or Langley's Fraser Valley commercial zones.",
+            "Instead of pasting a list of 20 municipalities into a footer, effective Vancouver local SEO anchors each regional page with genuine local context—municipal bylaws, climate and terrain realities (such as coastal rain load on flat roofs or concrete-safe de-icing standards for Metro Vancouver strata lots), regional transit hubs, and verified service boundaries.",
+            "Dumroo Media"
           ]
         },
         {
-          "heading": "Does a snow removal contract cover return visits?",
+          "heading": "2. Answer Engine Optimization (AEO): Winning Zero-Click & AI Overview Queries",
           "paragraphs": [
-            "Check the return-visit clause. A per-visit agreement may charge separately for a second dispatch. Seasonal pricing can include repeat visits, subject to the contract’s limits. Ask the contractor to specify the trigger for another visit, which surfaces are covered and who authorizes extra work.",
-            "For a strata manager comparing bids, a four-line worksheet can help. Use one line each for dispatch, surfaces, return visits and documentation. Record who monitors conditions, whether stairs and loading bays are included, how a second visit is authorized and when the manager gets a service record. Leave a blank wherever the quote is silent. Those blanks become the questions for the next call.",
-            "That same approach works across trades. A Kitsilano roofer could show how a quote handles damaged decking discovered after tear-off. A Surrey contractor could explain how keeping a warehouse loading bay open changes the work sequence and estimate.",
-            "A useful test for a city page is to remove the city name. If the page still reads exactly like every other location page, add a real project, a service boundary or a decision specific to that area. If you have nothing distinct to add, a regional service page may do the job."
+            "More than half of informational and early-stage commercial queries now resolve directly inside **Google AI Overviews** or **Featured Snippets** before a user ever clicks a link. AEO structures your content so retrieval systems can extract clean, unambiguous facts without guessing.",
+            "Bloom Digital Marketing",
+            "### The Extractable Content Blueprint",
+            "To win AEO placements on Vancouver commercial and service queries, every core page should follow a strict structural pattern:",
+            "1. **Question-Aligned Subheadings:** Frame `H2` and `H3` headings around the exact questions buyers ask (*\"How much does commercial snow removal cost in Burnaby?\"*, *\"What is the difference between steel stud framing and wood framing for Vancouver tenant improvements?\"*).",
+            "2. **Immediate Direct-Answer Lead:** Follow every question heading with a concise, factual two-to-three-sentence answer containing concrete numbers, timelines, or specifications before expanding into nuance.",
+            "3. **Structured Comparison Tables:** LLMs and search parsers extract Markdown and HTML tables with high precision. Whenever comparing service tiers, materials, pricing models, or regional options, present the variables in a clean table rather than burying them inside long paragraphs.",
+            "4. **Interactive Estimators & Calculators:** Tools like roofing square-footage estimators, wedding budget planners, or seasonal snow-and-salt calculators keep users engaged on-page, generate genuine behavioral signals, and give AI engines concrete calculation logic to reference."
           ]
         },
         {
-          "heading": "How a Burnaby strata could compare two bids",
+          "heading": "3. Generative Engine Optimization (GEO): Becoming the Entity LLMs Recommend",
           "paragraphs": [
-            "Suppose one bid charges $350 for a visit and the other quotes $4,200 for the season. These are invented figures for a worked example. They say nothing about current prices in Burnaby. Dividing $4,200 by $350 gives twelve visits. At first glance that looks like a useful point of comparison.",
-            "Now suppose the first contractor counts a return trip as a second visit. The second contractor includes one return per storm but prices sidewalk work separately. A winter with eight initial visits and five returns would put the first bid at $4,550. That leaves a $350 difference before the council has priced the sidewalks under the seasonal bid.",
-            "A useful service page would explain what counts as a visit and show a sample line item for additional work. It would also tell the reader what to send for a comparable estimate. A marked site plan with the parkade entrance, accessible paths and priority doors can be more helpful than a long description of the building.",
-            "For the contractor, this example suggests a practical change to the enquiry form. Ask whether the site needs a second inspection after the first pass. Include an “unsure” option so a new council member can ask for help. If the office has to call every applicant to clarify the same point, put the explanation beside that field."
+            "When a user opens ChatGPT, Gemini, or Perplexity and asks, *\"Who are the most reliable commercial contractors, SaaS platforms, or industry directories in Vancouver?\"*, the model does not simply run a classic keyword match. It performs **query fan-out**—breaking the prompt into sub-questions, retrieving trusted entities across the web, and synthesizing a recommendation based on corroborating signals.",
+            "Digital Agency Network+ 1",
+            "### Entity Architecture & JSON-LD Schema",
+            "Generative engines rely on unambiguous entity relationships. If your website never explicitly defines who owns the business, where it operates, what services it provides, and how it connects to parent and sister properties, an LLM may confuse your brand with a similarly named competitor.",
+            "Every serious business site should implement nested **JSON-LD structured data** including:",
+            "- `Organization` and `LocalBusiness` with exact `@id` URIs, legal business names, founder attribution, Vancouver/Lower Mainland service areas, and `sameAs` links to verified profiles.",
+            "- `Service` and `Offer` schemas specifying clear deliverables and transparent pricing structures.",
+            "- `Article` and `NewsArticle` schemas with `author`, `publisher`, `datePublished`, and `dateModified` timestamps so real-time intelligence hubs (such as `juniors.news` and `theminingminute.com`) get cited rapidly on breaking news.",
+            "### Cross-Network Corroboration",
+            "A single website claiming *\"we are the best in Vancouver\"* carries minimal weight with generative engines. Corroboration happens when multiple distinct, topic-relevant properties reinforce the same facts. Across the **Industry Army Marketing** ecosystem—spanning 150 to 200+ vertical domains coordinated by **MarkEtt** (`markett.ca`)—niche hubs, regional directories, and industry media reinforce clean entity graphs without spammy link schemes."
           ]
         },
         {
-          "heading": "What a Kitsilano roofing estimate can teach you about search",
+          "heading": "4. LLM E-E-A-T: Proving Real-World Experience and Verification",
           "paragraphs": [
-            "Imagine a homeowner with two estimates for the same roof. Both specify the shingle line and both include removal. One includes a small allowance for replacing damaged decking. The other lists a unit price for every sheet replaced. The homeowner wants to know what happens if the crew discovers a larger area of damage.",
-            "An estimator could answer that question with a short example drawn from the company’s actual process. Say the approved scope covers two sheets and the crew finds five that need replacing. If the agreement charges by the sheet, the homeowner needs the price for three additional sheets and a clear explanation of what that price includes.",
-            "Before publishing the example, have the estimator check the unit of measure. A price per sheet installed and a price per square foot of material are hard to compare. Show whether removal, disposal, fasteners and labour are covered. Explain how the crew records the condition and who has authority to approve the additional work.",
-            "Where a lane limits delivery access, an annotated photo can show why the crew arranged a smaller truck or a different staging area. Use a photo you have permission to share. Crop out addresses and licence plates, and remove private details from the caption. A homeowner should be able to recognize a similar access problem without identifying the customer.",
-            "That page now answers several searches naturally. A homeowner looking up decking allowances can learn the calculation. A buyer comparing proposals can check the exclusions. A customer ready to book can see which access details to include. All three have a reason to use the same page."
+            "In 2026 and 2027, both Google's quality systems and frontier LLMs heavily weight **Experience** and **Trustworthiness**—the two bookends of **E-E-A-T**. AI-generated filler written by someone who has never stepped onto a job site, negotiated a commercial contract, or built a real product is easy for modern classifiers to spot and discount.",
+            "### First-Hand Operational Proof Over Generic Copy",
+            "Real E-E-A-T comes from documenting lived operational expertise:",
+            "Dumroo Media",
+            "- **35 Years of Hands-On Trade & Business Experience:** Understanding commercial steel stud framing, drywall, T-bar ceilings, gas fitting, and Metro Vancouver winter snow and salting operations from the ground up produces technical specificity that generic copywriters cannot fake.",
+            "- **22 Years of Trade-Specific SEO & 11+ Years of Multi-Industry Architecture:** Knowing how contractors, suppliers, real estate professionals, and B2B buyers actually search—and what converts them into paying customers—shapes every page layout and call to action.",
+            "- **Transparent, Flat-Rate Economics:** Hidden pricing and aggressive lead-reselling erode trust with both users and review platforms. Operating on straightforward flat-rate models—such as **$10/year** verified directory listings, **$10/month** exclusive city territory sponsorships (scaled per 100,000 population), **$10/day** sponsor slots, and **zero lead commissions**—gives businesses predictable, transparent exposure.",
+            "### Business Verification Through EyeSpyR (`eyespyr.com`)",
+            "Trust signals work best when they are verifiable. Through **EyeSpyR** (`eyespyr.com`), businesses establish documented credential and service verification—confirming active licensing, insurance/WorkSafeBC standing, domain ownership, and operational legitimacy. When a business's verified profile is linked via structured schema back to its primary domain and regional directory listings, both human buyers and AI answer engines have auditable proof of trust.",
+            "Dumroo Media"
           ]
         },
         {
-          "heading": "When does a city deserve its own page?",
+          "heading": "Step-by-Step Implementation Checklist for Vancouver Businesses",
           "paragraphs": [
-            "A practical way to decide is to put two recent jobs side by side. Ask the supervisor what changed between them, why it changed and whether the next customer in that area is likely to face the same decision. Record the answer in plain language before choosing a page title.",
-            "Consider two warehouse renovations. In one, the tenant can close a loading bay for the duration of the work. In the other, trucks arrive throughout the day, so the contractor has to phase the work around deliveries. If both buildings happen to be in Surrey, the useful distinction is the operating schedule. A guide to renovations in occupied warehouses might serve buyers in several cities.",
-            "Now consider a contractor who offers overnight service in only part of the Lower Mainland. A page describing that service area can save a property manager a wasted call. Give readers a way to check a boundary address, state when dispatch is available and explain what happens if a property falls outside the overnight route.",
-            "The difference matters when you plan internal links. A visitor reading about loading bay access might need the occupied-building guide next. A visitor checking an overnight route needs the coverage information and a way to confirm availability. Label each link with the decision it helps someone make."
+            "If you are auditing your own website's readiness for Google Search, AI Overviews, and LLM recommendations, work through these six priorities in order:",
+            "1. **Verify Crawl & Render Output:** View your page source (`Ctrl+U` / `Cmd+Option+U`) on your core service and city pages. Confirm that your full headline, body copy, pricing/service tables, and internal links appear in raw HTML—not hidden behind client-side JavaScript loaders.",
+            "2. **Consolidate & Deepen Core Service Pages:** Build one authoritative, deeply detailed page per core service rather than dozens of thin, overlapping keyword pages. Include real project specifications, Vancouver/BC compliance details, and clear pricing logic.",
+            "3. **Add Extractable AEO Blocks:** Place a 40-to-60-word direct summary and a structured comparison table on every primary service and guide page so answer engines can quote you cleanly.",
+            "4. **Deploy Complete JSON-LD Entity Schema:** Connect your `Organization`, `LocalBusiness`, `Person` (founder/author), `Service`, and `FAQPage` schemas with consistent NAP (Name, Address, Phone Number) and `sameAs` links across your digital footprint.",
+            "5. **Replace Vague Claims With Proof:** Swap generic stock claims with concrete operational metrics, real case studies, before-and-after documentation, and verifiable credentials.",
+            "6. **Build Multi-Hub Brand Mentions & Directory Citations:** Ensure your brand is accurately listed and verified across authoritative industry directories, regional business hubs, and verification networks so generative engines encounter consistent third-party corroboration."
           ]
-        },
-        {
-          "heading": "Can Google and AI search tools read the page?",
-          "paragraphs": [
-            "Open the page source and look for the main heading, the service description and a link to the estimate form. Then compare the source with the page a visitor sees. If essential details appear only after an interaction, check what search engines can render.",
-            "Serving the core content in the initial HTML can make that information easier to retrieve. Use descriptive links between service pages and project examples. Check that your sitemap points to the URLs you want indexed and that each page’s canonical URL agrees.",
-            "Google’s [guidance on AI search features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says no special structured data is required for generative search. Use accurate markup to describe the business, author and visible page content. No markup can guarantee a citation or recommendation."
-          ]
-        },
-        {
-          "heading": "What makes a business claim worth trusting?",
-          "paragraphs": [
-            "Consider two versions of the same claim. “Experienced with occupied buildings” gives the buyer little to check. A short project record can show which entrances stayed open, how crews scheduled deliveries and who signed off on the work.",
-            "With permission, publish a dated photo, a short account of the constraint and the result. Name the person who supervised the work. For licensing or insurance claims, explain what was checked, when it was checked and where the buyer can confirm it.",
-            "Google describes experience, expertise, authoritativeness and trustworthiness in its [helpful content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content). These qualities help editors assess a page. They don’t amount to a single ranking score.",
-            "Apply the same standard to business directories. Identify who operates the directory, disclose paid placements and link to independent records when available. A listing on another site you own is a useful way to help readers navigate your services. It isn’t independent verification."
-          ]
-        },
-        {
-          "heading": "How should you measure visibility in AI answers?",
-          "paragraphs": [
-            "Choose five questions customers asked during the last month. Record the exact question, date, search tool, business details shown and sources cited. Repeat the check monthly. If an answer misstates your service area or pricing, inspect the cited page and correct outdated information you control.",
-            "Track those observations alongside qualified enquiries, estimates and booked work. If a page attracts more calls from outside your service area, clarify the coverage boundary before investing in more traffic.",
-            "Try the same question with two different levels of detail. First ask which companies provide snow removal in Burnaby. Then ask which companies cover a strata with a steep parkade ramp, an early morning pedestrian entrance and a requirement for documented return visits. Compare the sources that appear in each answer. The narrower question can reveal a missing service detail that a general brand search would never uncover.",
-            "For another check, ask a colleague to read only the cited passage and write down the conditions of the offer. Compare their notes with the current contract. If the passage leaves room for two interpretations, revise the wording on your own page. When the error comes from a directory, send its editor the current source and the exact line that needs correction."
-          ]
-        },
-        {
-          "heading": "How to test a page before you send customers to it",
-          "paragraphs": [
-            "Give the page to a colleague who did not write it. Ask them to imagine they manage a small mixed-use building with an underground ramp and a retail entrance. Give them two minutes on a phone to decide whether to request an estimate. Watch where they pause.",
-            "If the reader stops at a photograph, ask what they learned from it. A picture of a truck on an open lot may say very little about a narrow ramp. A labelled site sketch could answer the question more directly. An illustrative image can establish the setting, while a dated and authorized project record can document completed work.",
-            "Next, ask the reader to repeat the offer in their own words. If they think an inspection is included and the office charges separately, change the sentence that created that impression. Repeat the exercise with the revised wording. This quick test can reveal an expensive misunderstanding before the first quote goes out.",
-            "Finally, follow the enquiry path yourself. Check whether the phone number reaches the right department, the form identifies the requested service and the confirmation explains when to expect a reply. If a booking tool opens on a separate domain, make sure the customer can tell who will receive their details."
-          ]
-        },
-        {
-          "heading": "How to keep the information accurate through a season",
-          "paragraphs": [
-            "Assign someone to review a page when the business changes a price, crew schedule or service boundary. The person who updates the estimate template is often the first to know. Give them a short list of the public pages and directory profiles that repeat that information.",
-            "For example, an office might stop accepting new seasonal contracts in November while keeping a waiting list for individual visits. A single “book now” button leaves both groups guessing. State which service is still available and what joining the waiting list means. Put the date of the next availability review where customers can see it.",
-            "At the end of the month, compare questions from calls with the changes you made. If several callers still ask whether a parkade ramp is covered, inspect the page they actually landed on. Sometimes the main service page answers the question perfectly while a project story with an old enquiry link keeps attracting the calls.",
-            "Keep a small change log with the page address, the wording you changed, the date and the reason. When the next season begins, the team can see which assumptions need checking. That record also helps distinguish a change in demand from a change in how the office counts an enquiry."
-          ]
-        },
-        {
-          "heading": "A first step for Vancouver businesses",
-          "paragraphs": [
-            "Choose one service page and one recent quote. Add the question the buyer needed answered, a comparison of what’s included and one project example a customer can verify. Give readers a direct way to request a comparable estimate.",
-            "For businesses looking to join an industry directory, [Industry Army Marketing](https://www.industryarmymarketing.com/) offers registration on one industry hub for $10 per year. City-page partnerships are reviewed separately and priced at $10 per month per 100,000 residents. Visit the site to compare options and apply for a review."
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "label": "Google Search Central — AI search guidance",
-          "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
-        },
-        {
-          "label": "Google Search Central — Creating helpful content",
-          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
-        },
-        {
-          "label": "Industry Army Marketing — Industry hubs and partnerships",
-          "href": "https://www.industryarmymarketing.com/"
         }
       ]
     },
@@ -1268,7 +1234,8 @@
     "ogImage": "/journal/prepared/vancouver-seo-aeo-geo.jpg",
     "publishedAt": "2026-12-16T10:18:19.087545+00:00",
     "date": "December 16, 2026",
-    "preparedQueueId": "IAM-prepared-vancouver-seo-aeo-geo"
+    "preparedQueueId": "IAM-prepared-vancouver-seo-aeo-geo",
+    "faqHeading": "Frequently Asked Questions (AEO Schema Ready)"
   },
   {
     "brand": "Industry Army Marketing",

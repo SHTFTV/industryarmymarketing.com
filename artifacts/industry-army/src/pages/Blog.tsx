@@ -28,7 +28,6 @@ const Blog = () => {
   const networkPosts = useNetworkPosts();
   // Pin the editorial selection before filtering and pagination. Keep publication dates intact.
   const rest = [...mergePosts(buildJournalPosts, networkPosts), ...overlayPosts.filter(p => p.category !== "Build Journal")]
-    .map(p => p.slug === FEATURED_SLUG ? { ...p, cardTitle: "Vancouver SEO, AEO and GEO for Local Businesses" } : p)
     .sort((a, b) => Number(b.slug === FEATURED_SLUG) - Number(a.slug === FEATURED_SLUG)
       || Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.slug.localeCompare(b.slug));
   // Persist search state in URL so filtered views are shareable and
