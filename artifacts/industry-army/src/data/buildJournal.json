@@ -16,6 +16,162 @@
     "contactBusiness": "iam",
     "faqs": [
       {
+        "q": "What should I check first when the opening photo loads slowly?",
+        "a": "Identify the measured page element, the requested image file and the moment its download begins. That separates a large transfer from a late request."
+      },
+      {
+        "q": "Is there one best image width for every phone?",
+        "a": "The display density, layout width and composition all matter. Offer several useful sizes and verify the file the browser selects."
+      },
+      {
+        "q": "Can I keep the original camera photograph?",
+        "a": "Keep the approved master in the appropriate archive. Use purpose made delivery versions for the website."
+      },
+      {
+        "q": "Should the opening photograph use lazy loading?",
+        "a": "An image visible immediately and likely to determine LCP should generally load promptly. Reserve deferral for suitable content farther down."
+      },
+      {
+        "q": "Why does the photograph look worse after upload?",
+        "a": "The site may resize or compress the file again. Compare the actual delivered image at its intended size with the approved export."
+      },
+      {
+        "q": "How do I know whether the change worked?",
+        "a": "Repeat comparable tests, check the visible detail with the shop and review field measurements where enough visits are available."
+      }
+    ],
+    "slug": "contractor-website-image-speed",
+    "title": "How to fix a slow opening photograph on a contractor website",
+    "cardTitle": "When the main image loads late",
+    "excerpt": "A cabinet shop can keep its best photograph and still give a phone a much smaller file to load.",
+    "metaDescription": "Find the photo your mobile visitors actually download, trace delays and improve the first view without losing the detail that explains your work.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A phone and laptop show the same pergola photo beside a camera and memory card. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A phone and laptop show the same pergola photo beside a camera and memory card. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "When a contractor website opens with an empty rectangle, find the exact file the phone requested and when that request started. A lighter copy helps a heavy download. A request that starts several seconds late needs a different repair. Check both before sacrificing the detail that helps a customer understand the service.",
+      "sections": [
+        {
+          "heading": "Decide which detail earns the space",
+          "paragraphs": [
+            "Picture a cabinet maker in Nanaimo adding a full width photograph of an oak kitchen to a page about matching new doors to existing cabinets. The image is beautiful on a studio screen. On a phone the room becomes a narrow strip, the relevant join disappears behind a heading and the first paragraph sits below the fold.",
+            "Ask the shop to point to the feature a customer should notice. In this example the value lies in a pair of adjacent doors, one original and one replacement. A close view reveals how the grain direction and rail widths compare. The panoramic window, island and ceiling lights contribute little to the question the visitor brought to the page.",
+            "Make a mobile crop from the approved original before working through compression settings. Include enough of the surrounding cabinet to show which doors belong together. Review it with the person who knows the project. A tight crop can accidentally hide a change in material or imply that two different finishes match more closely than they do in person.",
+            "Save the wide view for a place where it tells the right story. An editor can use it farther down the page to show how the repair fits the room. Deciding the editorial job of each file first gives the developer a practical definition of image quality beyond the number of pixels."
+          ]
+        },
+        {
+          "heading": "Identify the element the browser is waiting for",
+          "paragraphs": [
+            "Open the public page on a phone that has never visited it, or use a fresh session with the browser cache disabled in developer tools. Begin with the link a customer would follow. A preview inside the editing system often has different scripts, a different host and a saved copy of the new photograph.",
+            "Ask the developer to record a performance trace and identify the element reported for Largest Contentful Paint, commonly shortened to LCP. This measurement concerns when the largest eligible visible block of text or image content renders in the viewport. The large photograph is a reasonable suspect. A heading or another image may actually supply the measurement.",
+            "Run the same task at a second screen width. A layout that puts a tall photograph beside a paragraph on a laptop might lead with text on a phone. Record the page address, viewport, measured element and test conditions alongside the timing. Comparing results becomes difficult when two runs measure completely different parts of the design.",
+            "There is also a useful question for the shop owner. At what point can you tell what the business offers and where it works? Write that observation beside the measurement. A layout can paint a prominent decorative panel promptly while keeping the name of the service trapped inside a component that appears much later."
+          ]
+        },
+        {
+          "heading": "Read the download as a sequence",
+          "paragraphs": [
+            "Work down the network panel from the original document to the selected image request. Note how long it takes for the first part of the document to arrive, the delay before the browser asks for the picture, the transfer time and the wait between the finished transfer and the picture appearing. Each interval points to a different owner.",
+            "Suppose a test document starts returning after half a second. The browser asks for the kitchen image at three seconds, finishes at three and a half and paints it shortly afterwards. Even a magically instant transfer could recover only about half a second. Investigating the long wait before discovery is the more promising use of a developer’s afternoon.",
+            "Now imagine a second page that asks for its image promptly and spends most of the trace transferring a very large file. Open the response details and compare the transferred bytes with what the designer expected to ship. Some editing systems display a small preview while leaving the original camera file connected to the public page.",
+            "A third possibility is a file that arrives early and remains hidden while an introductory effect runs. Temporarily disable the effect in a development copy. If visitors can read the heading and see the relevant detail sooner, the team can decide whether the transition earns its place. That decision is much easier beside two short recordings."
+          ]
+        },
+        {
+          "heading": "Give phones useful sizes to choose from",
+          "paragraphs": [
+            "Measure the width occupied by the photograph inside the layout. A phone window that measures 390 CSS pixels across might give the image only 350 after margins. On a display using two device pixels per CSS pixel, a file around 700 pixels wide is a useful candidate for that slot. Other displays and layouts need different choices.",
+            "Have the developer offer a small set of appropriately sized versions through responsive image markup. A srcset can describe candidate files and their widths. The sizes information tells the browser how wide the image is expected to appear in the layout. Keep that description consistent with the actual breakpoints, including the maximum width on a large monitor.",
+            "For the kitchen page, the image might occupy most of a small screen and just half of a wide two column layout. A rule that describes the photograph as the entire screen at every size may invite a much larger download than the design can use. Inspect the selected source after loading each layout in a fresh session.",
+            "Where the mobile crop has a different composition, a picture element can let the site present that crop under the relevant conditions. Ensure the fallback image still communicates the essential point. The same brief description should make sense for the versions a visitor can receive, even when the amount of room shown around the doors changes."
+          ]
+        },
+        {
+          "heading": "Make the first picture easy to discover",
+          "paragraphs": [
+            "Inspect the initial HTML returned by the website. Ideally the browser can discover the important image from that response. If the page first loads a large application, waits for a separate content request and only then creates the image, the visitor pays for that sequence before the photograph even starts travelling.",
+            "Check whether a general performance setting puts lazy loading on every image. Deferring a picture far below the opening view can spare an unnecessary download. Deferring the main photograph people immediately see can cost time. Ask for a specific exception for the likely LCP image, then verify the resulting public markup after the change.",
+            "A developer may also test a high fetch priority hint for one important image. Give the browser a clear choice by reserving the hint for a genuine priority. Applying it to every thumbnail in the kitchen collection leaves several files competing for the same attention and can make a useful experiment hard to interpret.",
+            "Occasionally the necessary image sits in a stylesheet as a background. Discuss whether it conveys information that deserves a real image element with appropriate alternative text. Where a background remains appropriate, a carefully matched preload may help early discovery. Inspect the requests afterwards to ensure the page has avoided fetching two different versions of the same photograph."
+          ]
+        },
+        {
+          "heading": "Find the point where compression changes the evidence",
+          "paragraphs": [
+            "Export two or three candidate versions from a clean master. Compare them at the size customers will see, using the same crop and device brightness. Concentrate on the texture of the oak, the line between the doors and the transition through shadow. A file that looks excellent in a small thumbnail can break down visibly along those edges.",
+            "Take notes using features the shop can recognize. One version might smear the grain into a smooth patch. Another might introduce a light halo around the dark reveal. A third might preserve both details at a manageable weight. Record the chosen format, dimensions and export settings beside the approved master so the next editor has a useful starting point.",
+            "Try the file after the website has processed it as well. A content platform or image delivery service may resize or recompress uploads. A satisfactory export on the local drive can lose another round of detail in delivery. Download the actual response from the test page and compare it with the version the shop approved.",
+            "Keep finish claims modest. Lighting, screens and processing all affect the colour a visitor sees. If the customer needs to judge a match, explain how the shop assesses a physical sample. A useful caption can identify the original door and the replacement while avoiding a promise that a screen can settle a material choice."
+          ]
+        },
+        {
+          "heading": "Reserve room while the file arrives",
+          "paragraphs": [
+            "Ask someone to read the first paragraph aloud while the page opens on a slower connection. If a late photograph pushes the text away halfway through the sentence, the design has a second issue. Supplying appropriate image dimensions allows the browser to reserve space while the file loads, provided the surrounding layout respects those proportions.",
+            "Check both crops. The wide kitchen panorama may have a much shallower shape than the mobile close view. A placeholder based only on the panorama can still leave the phone layout jumping when the taller version arrives. Agree on the intended aspect ratio for each layout and inspect the result at widths close to the changeover.",
+            "Look for important words placed directly over the photograph. They need to remain legible against the lightest and darkest areas the crop can expose. A separate text block often gives the editor more freedom to change images without having to retest white lettering against every cupboard, window and patch of reflected light in a new room.",
+            "Use a failed image request as a practical check in the development copy. Can a reader still identify the service and understand the example from the heading, caption and alternative text? A broken file deserves repair, but it should leave the core explanation and the next useful link intact."
+          ]
+        },
+        {
+          "heading": "Compare the changes under repeatable conditions",
+          "paragraphs": [
+            "Build a small results sheet with a row for the original page, a row for the responsive images and a row for the earlier discovery change. Include the selected image width, transferred bytes, time the request began, LCP element and any visible problems. Change one variable at a time where the development setup allows.",
+            "Repeat each run several times under the same device and connection settings. Keep the middle result and the spread of results in view. A single exceptional run offers little guidance if the remaining tests overlap the original timings. Include a warm return visit separately so a cached file cannot disguise a difficult first visit.",
+            "Where field measurements are available, check them after enough real visits have taken place. A controlled test helps isolate a specific change. Real visitors bring different network speeds, screen sizes and browsing histories. Low traffic pages may have limited public field data, and an aggregate for the entire site can hide what happened on the kitchen page.",
+            "When the measurements disagree, compare the populations before ordering more changes. A desktop test at the office and visits from phones on a ferry are very different conditions. Check whether a recent template update, a new consent panel or a change in the mix of incoming pages occurred during the same period."
+          ]
+        },
+        {
+          "heading": "Leave an image publishing rule the next editor can use",
+          "paragraphs": [
+            "Write down the approved mobile and desktop compositions for the service template, where the high quality master lives and which controls create delivery copies. Include an example screenshot showing the intended detail. An instruction to make photos smaller gives an editor little help deciding whether to reduce dimensions, increase compression or change the crop.",
+            "Set a review threshold based on the files that performed well in your own checks. When a new upload exceeds it, ask the editor to inspect the public response and explain the extra weight. A photograph where a fine grain pattern matters can reasonably need different treatment from a simple picture of the workshop entrance.",
+            "Assign the publishing editor a short visual check and give the developer responsibility for checking image selection after template changes. The person changing a photograph can confirm the right door remains visible. The person changing the layout can verify that the browser still learns the right slot width and discovers the first image promptly.",
+            "For the Nanaimo shop, the final test is simple to describe. Someone coming from a link about matching cabinet doors sees the original and replacement together, can read which is which and can follow the explanation before the room panorama arrives. The design has earned its opening photograph by giving the visitor something useful to inspect.",
+            "Save one last comparison from an ordinary phone, using the actual address shared with customers. This becomes an especially useful reference when a theme update changes the crop months later. A new employee can tell at a glance why the kitchen window could disappear but the joint between the two doors had to stay in view."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "web.dev, Optimize Largest Contentful Paint",
+          "href": "https://web.dev/articles/optimize-lcp"
+        },
+        {
+          "label": "MDN, The HTML image embed element",
+          "href": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img"
+        },
+        {
+          "label": "web.dev, Responsive images",
+          "href": "https://web.dev/articles/responsive-images"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A phone and laptop show the same pergola photo beside a camera and memory card. Credit: Industry Army Marketing.",
+    "image": "/journal/prepared/contractor-website-image-speed.jpg",
+    "ogImage": "/journal/prepared/contractor-website-image-speed.jpg",
+    "publishedAt": "2026-12-16T13:46:38.802282+00:00",
+    "date": "December 16, 2026",
+    "preparedQueueId": "IAM-prepared-contractor-website-image-speed"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
         "q": "Should I move a map pin when customers arrive at the back door?",
         "a": "Check the actual location first. If the marker is correct, investigate the route, directions link and entrance description before moving it."
       },
