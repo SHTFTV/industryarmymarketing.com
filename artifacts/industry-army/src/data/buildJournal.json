@@ -1,6 +1,165 @@
 [
   {
     "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "What is a stile on a cabinet door?",
+        "a": "On a framed door, a stile is an upright member of the frame. The common single panel example has one on each side."
+      },
+      {
+        "q": "What is a cabinet door rail?",
+        "a": "A rail runs across the frame. A door may have top and bottom rails and additional horizontal members depending on its design."
+      },
+      {
+        "q": "Does every cabinet door have a separate centre panel?",
+        "a": "Some designs have a continuous face. Check the construction before applying the terms from a framed door to another style."
+      },
+      {
+        "q": "Can the cabinet and the door both have stiles?",
+        "a": "A cabinet face frame and a door frame can each have vertical members. Identify which assembly you mean."
+      },
+      {
+        "q": "How should a workshop label a photograph of parts?",
+        "a": "Use clear locations, readable labels and ordinary text that explains the same relationships for people who cannot use the image."
+      },
+      {
+        "q": "Who should review a trade glossary?",
+        "a": "Ask the workshop to verify the terminology and reception to check whether the explanations resolve real customer questions."
+      }
+    ],
+    "slug": "contractor-workshop-glossary",
+    "title": "How a cabinet shop can explain rails, stiles and panels to customers",
+    "cardTitle": "A cabinet glossary customers can use",
+    "excerpt": "A caller describing the wood along the side of a cabinet door already knows something useful. A good glossary helps both sides point to the same piece.",
+    "metaDescription": "Build a practical workshop glossary with the front desk, a cabinet maker and a sample door. Explain each part where customers first encounter the term.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A joiner points to the joint between a cabinet door rail and stile. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A joiner points to the joint between a cabinet door rail and stile. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "On a typical frame and panel cabinet door, the stiles run up the sides, the rails run across the frame and the panel occupies the space inside. Show those parts on a familiar example and explain which assembly the words refer to. The same terms can describe parts of the cabinet behind the door.",
+      "sections": [
+        {
+          "heading": "Start the conversation with a sample on the counter",
+          "paragraphs": [
+            "Picture a cabinet shop in Victoria with a small rack of sample doors beside reception. A customer points to the lower horizontal piece on a framed door and asks whether it can be wider. The employee calls it the bottom rail. A second customer uses the word rail for the hardware that supports a drawer. Both conversations make sense in context.",
+            "Choose an ordinary sample that the shop has permission to display and photograph. Set it upright in its intended orientation. Ask a member of the office team to describe what they see without using trade names. The answers might include the border, the middle, the line around the middle and the part with the handle.",
+            "Have the cabinet maker indicate which descriptions correspond to a single component and which could refer to several. “The border” might mean the entire frame or just its decorative inner edge. “The middle” could be a panel or another rail on a taller door. Note the simple follow up question that distinguishes the possibilities.",
+            "This exercise gives the editor a useful starting list. It also prevents a common mistake in contractor glossaries, where a specialist chooses technically interesting words that rarely come up at the front desk. Start with the parts that cause people to point, pause or describe a shape because they lack a shared name for it."
+          ]
+        },
+        {
+          "heading": "Name the whole object before its pieces",
+          "paragraphs": [
+            "Use the first sentence of a glossary entry to establish the assembly. A door frame is part of the moving door. A cabinet face frame, on cabinets that have one, is attached to the front of the cabinet box. Each can include horizontal and vertical members. A description of a “damaged frame” leaves room for a substantial misunderstanding.",
+            "Give staff an easy question to ask over the phone. Does the piece move with the door when it opens, or does it stay at the front of the cupboard? This separates two likely meanings without expecting a homeowner to identify a construction method. A description alone may still leave the shop needing a closer look.",
+            "Try the wording on a real sample in the showroom. If the display consists of a loose door on a rack, the customer cannot see what remains on the cabinet when it opens. A second view of an installed door beside a visible cabinet front will make the distinction clearer. Explain which item each photograph shows.",
+            "Make room for products that look different. Some cabinets use a frameless box. Some doors present a single smooth face. A visitor looking at a plain slab should be able to learn why the illustrated door parts do not appear on their own cabinetry. A clear statement of scope saves the customer from looking for a joint that may never have existed."
+          ]
+        },
+        {
+          "heading": "Write three definitions that work together",
+          "paragraphs": [
+            "A useful entry for a stile might read, “A door stile is one of the upright pieces of the frame around the panel. On the sample shown, the left stile is beside the hinges and the right stile carries the pull.” The second sentence belongs to the example. A door hinged on the other side would reverse those locations.",
+            "For the rail, start with its position across the frame. “The top and bottom rails run across this door between the side pieces. A taller door may also have a rail across the middle.” If the shop handles several styles, identify the one shown so the reader understands whether an extra piece in another sample changes the name.",
+            "For the panel, explain the relationship to the frame. “The centre panel fills the opening inside the rails and stiles. In this example its face sits back from the surrounding frame.” A second example can show a raised panel. Keep material claims separate because the shape alone may reveal little about the composition beneath a painted surface.",
+            "Read all three definitions in sequence. A customer should be able to begin with any entry and understand enough to locate the part. If the explanation of a rail requires knowing what a stile is, include a short ordinary description of the side pieces. A circular chain of dictionary links can make an unfamiliar term harder to learn."
+          ]
+        },
+        {
+          "heading": "Distinguish a component from a surface detail",
+          "paragraphs": [
+            "At the counter, ask the cabinet maker to trace the inside line where the frame meets the panel. A homeowner might call that narrow detail the trim. Depending on the construction, the visible shape could come from the way an edge is formed or from a separate applied piece. The glossary should leave space for the shop to establish which applies.",
+            "Introduce the term profile with a close view and an ordinary description. For example, the shop might use “inside edge profile” for the shape along the frame facing the panel. The outside edge of the door has a different location and can have a different treatment. Label the exact edge the example describes.",
+            "Now compare two approved samples with similar frame widths and visibly different edge shapes. A customer who says the border looks heavier may be noticing a difference in shadow rather than a wider rail. Asking them to point to the part of the sample that creates the impression will give the team a better starting point than debating the word heavy.",
+            "Avoid drawing conclusions about repair options from the term alone. Recognizing a profile can help a person describe what they wish to match. Determining whether it can be reproduced may require inspecting a sample, understanding the original product and checking what the shop can provide. End the definition where that separate assessment begins."
+          ]
+        },
+        {
+          "heading": "Photograph one clear relationship at a time",
+          "paragraphs": [
+            "Prepare an overall image of the sample door in its upright orientation and a closer view of the junction between the lower rail, side stile and panel. Keep the lighting even enough to reveal the joint. Avoid a dramatic angle that makes one side look noticeably wider if the purpose of the picture is to compare parts.",
+            "Ask the person reviewing the image to identify three points before the designer adds labels. Where is the edge of the panel? Which piece continues along the side? Which piece crosses the bottom? If the answers are hard to see in the clean image, choose a better photograph before covering it with arrows and words.",
+            "Use labels that remain understandable on a narrow phone display. Numbered markers can work when the numbered explanation appears as ordinary text beside the picture and readers can easily connect each entry to its location. A system relying only on red for rails and blue for stiles leaves the relationship much harder to recover without colour.",
+            "Describe the informative content in words. A short alternative description might establish that the image identifies the vertical sides and horizontal members of a framed cabinet door. A longer explanation in the surrounding page can identify each numbered component and the direction it runs. Review the combination so someone using the text receives the same useful distinction."
+          ]
+        },
+        {
+          "heading": "Connect the glossary to the question that sent someone looking",
+          "paragraphs": [
+            "Suppose the service page asks customers to identify whether a mark is on the panel or the frame. Add a short explanation at that point and a descriptive link to the illustrated door parts. A person can then continue reading with a basic understanding or open the example for greater detail. The service page remains useful on its own.",
+            "For a guide to matching an existing door, the glossary can play a different role. Readers might be comparing the width of a stile with the shape of its inside edge. Link directly to the explanation of those two features. A generic link to a long alphabetized list gives the visitor another search to complete before they can resume the original task.",
+            "Use the customer’s language naturally in headings where it helps. “What is the upright side of a cabinet door called?” is a meaningful question the entry can answer immediately. Follow with the technical name and an illustrated example. There is little benefit in filling the paragraph with a list of speculative search phrases or spelling variations.",
+            "Where regional or supplier terms differ, identify whose usage the page describes. A Victoria shop may receive drawings that say center panel while its own website uses centre panel. A short note can reassure the reader that both spellings refer to the same component in that example. Preserve the original product wording when identifying a specific supplier document."
+          ]
+        },
+        {
+          "heading": "Handle the ambiguous words that survive the first draft",
+          "paragraphs": [
+            "Try a short desk exercise with the word shaker. One person might picture a flat recessed panel with a simple surrounding frame. Another might use the word for a family of products with several rail widths and edge details. Ask the workshop which characteristics the term actually identifies in the range the company carries and what remains to be selected.",
+            "Repeat the exercise with the word solid. Does the customer mean that the front has no glass, that the surface looks continuous or that they believe the entire door is made of solid wood? The editor can give the office a clarifying question without making a claim about the composition of a door the customer has yet to identify.",
+            "Keep product names and generic descriptions distinct. A supplier may give a specific finish or collection a familiar word that customers also use casually. Record the supplier and product reference in the internal notes. Use the public name with the correct context when it matters and avoid implying that every product described with the same ordinary word is interchangeable.",
+            "Build a small internal list of terms the desk should send to a specialist. Questions about what a painted component contains, whether a detail can be matched or whether a part can be replaced independently often need evidence beyond the glossary. Give staff the right route to that evidence so the guide improves the conversation without overstating what the picture proves."
+          ]
+        },
+        {
+          "heading": "Run a test with a door the writer has never seen",
+          "paragraphs": [
+            "Hand a colleague a different sample and ask them to use the page to describe the bottom rail and one stile. Give them a taller framed door with a centre rail if the shop carries one. A person who can identify the parts only on the original photograph may have memorized the labels without understanding the relationship.",
+            "Then bring out a plain slab and ask the colleague what the guide can tell them about it. A useful answer recognizes that the example describes a different construction. If the reader confidently labels painted lines as separate pieces based on appearance alone, add a short warning about what the picture can establish and when to ask the shop.",
+            "Give the receptionist one more exercise by telephone. Have a colleague describe a concern using ordinary terms and let the receptionist ask one or two clarifying questions. Afterwards compare the component each person had in mind. The aim is to agree on the area being discussed while leaving the technical assessment to the appropriate person.",
+            "Save the misunderstandings alongside the draft. One editor might assume that everyone knows which side is the hinge side. Another might use face and front interchangeably in a paragraph covering two different assemblies. These details are easiest to fix while both the writer and the person holding the sample can point to the exact place where meaning was lost."
+          ]
+        },
+        {
+          "heading": "Maintain the vocabulary as the product range changes",
+          "paragraphs": [
+            "Give the shop lead responsibility for the accuracy of component descriptions and the office editor responsibility for the questions and links. Set a review whenever a new product family arrives or a sample used in the photographs leaves the showroom. A correct definition may remain useful even when a specific colour or door style is no longer available.",
+            "Keep the original approved photographs, permission records, version notes and label descriptions together. If a supplier changes the name of a product, the editor should be able to discover whether the illustration still shows the relevant construction. Replacing a caption while leaving an old identification printed inside the image can create two competing product names on one screen.",
+            "Watch for terms moving from the glossary into other pages without their definitions. A service summary may be the only page a visitor sees. The first use of an unusual term should offer enough help to keep the sentence understandable. The W3C guidance on unusual words provides useful background for teams deciding how to offer a definition or supporting link.",
+            "Back at the counter, a customer can now point to the lower part of a door and ask about the width of the bottom rail. Someone who continues to call it the bottom strip is equally welcome. The glossary has done its job if the office and the workshop know which piece the customer means and which details still need checking."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Scherr’s Cabinet and Doors, Cabinet door terminology and glossary",
+          "href": "https://scherrs.com/terminology/"
+        },
+        {
+          "label": "Kitchen Cabinet Manufacturers Association, Glossary of cabinet terms",
+          "href": "https://kcma.org/resources/glossary-cabinet-terms"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative, Understanding unusual words",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/unusual-words.html"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative, Informative images",
+          "href": "https://www.w3.org/WAI/tutorials/images/informative/"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A joiner points to the joint between a cabinet door rail and stile. Credit: Industry Army Marketing.",
+    "image": "/journal/prepared/contractor-workshop-glossary.jpg",
+    "ogImage": "/journal/prepared/contractor-workshop-glossary.jpg",
+    "publishedAt": "2026-12-16T22:43:55.520575+00:00",
+    "date": "December 16, 2026",
+    "preparedQueueId": "IAM-prepared-contractor-workshop-glossary"
+  },
+  {
+    "brand": "Industry Army Marketing",
     "trade": "Local search marketing",
     "tradeShort": "SEO",
     "plural": "businesses",
