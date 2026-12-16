@@ -154,7 +154,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A joiner points to the joint between a cabinet door rail and stile. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T14:43:02-08:00",
   "mediaSha256": "4982dbe66f2ae12f30c433d472db9e36334dd1bd1f5c1ae87ce2f17e0b606276",
   "media": {
@@ -190,5 +190,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "4982dbe66f2ae12f30c433d472db9e36334dd1bd1f5c1ae87ce2f17e0b606276"
-  }
+  },
+  "verifiedAt": "2026-12-16T22:45:15.811946+00:00",
+  "publishedAt": "2026-12-16T22:43:55.520575+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-workshop-glossary",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49923855867"
 }
