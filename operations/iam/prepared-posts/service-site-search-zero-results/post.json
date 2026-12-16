@@ -149,7 +149,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A customer with a worn tap cartridge searches a website on a tablet near a sink. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T03:38:46-08:00",
   "mediaSha256": "3b5d4b0545ce5e20c3371aec0ed4134b1a16643e5a7800142ef1a5e1b06cf8bc",
   "media": {
@@ -185,5 +185,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "3b5d4b0545ce5e20c3371aec0ed4134b1a16643e5a7800142ef1a5e1b06cf8bc"
-  }
+  },
+  "verifiedAt": "2026-12-16T11:41:12.178954+00:00",
+  "publishedAt": "2026-12-16T11:39:51.756121+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/service-site-search-zero-results",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49787933508"
 }
