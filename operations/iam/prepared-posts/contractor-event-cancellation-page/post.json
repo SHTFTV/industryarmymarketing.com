@@ -151,7 +151,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A coordinator checks a phone beside empty chairs sheltered from rain at an outdoor demonstration. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T09:46:52-08:00",
   "mediaSha256": "e93f27f625d7c9e63188fd91abaa69dd0f2ec20238d2120aab3b66d9ea4deb62",
   "media": {
@@ -187,5 +187,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "e93f27f625d7c9e63188fd91abaa69dd0f2ec20238d2120aab3b66d9ea4deb62"
-  }
+  },
+  "verifiedAt": "2026-12-16T17:49:40.990231+00:00",
+  "publishedAt": "2026-12-16T17:47:49.044424+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-event-cancellation-page",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49863548940"
 }
