@@ -149,7 +149,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A signmaker aims a phone at a mock QR code proof taped to a parked van. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T00:43:30.413199+00:00",
   "mediaSha256": "5e48b54298998d86ef2e0d23814470e2ab6460d63bf586b4342cfda1e626a272",
   "media": {
@@ -185,5 +185,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "5e48b54298998d86ef2e0d23814470e2ab6460d63bf586b4342cfda1e626a272"
-  }
+  },
+  "verifiedAt": "2026-12-16T00:45:33.539929+00:00",
+  "publishedAt": "2026-12-16T00:43:53.044414+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-qr-code-print-test",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49686099199"
 }
