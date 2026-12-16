@@ -1,0 +1,193 @@
+{
+  "id": "IAM-prepared-service-website-keyboard-test",
+  "article": {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "Can I test keyboard navigation without installing software?",
+        "a": "Yes. Begin with an ordinary browser and keyboard. Check device settings first and record any adjustments needed to reach links and buttons."
+      },
+      {
+        "q": "What does keyboard focus mean?",
+        "a": "Focus identifies the element that will receive a keyboard action. A visible indicator helps the visitor know which control is active."
+      },
+      {
+        "q": "Is a dialog that cycles among its buttons always a problem?",
+        "a": "No. A modal dialog may contain focus while it is open. The user still needs an effective way to dismiss it and continue."
+      },
+      {
+        "q": "Why repeat the test after zooming in?",
+        "a": "Larger content can move controls behind fixed headers, call bars and other elements. A problem may appear only at a narrower effective width."
+      },
+      {
+        "q": "What belongs in a useful report?",
+        "a": "Include the public address, platform, relevant display settings, last successful action, observed failure and task the visitor could not complete."
+      },
+      {
+        "q": "Does a successful keyboard test prove the whole site is accessible?",
+        "a": "No. It provides evidence about the tested journeys. A broader evaluation must address other components, technologies and user needs."
+      }
+    ],
+    "slug": "service-website-keyboard-test",
+    "title": "How to test a service website with a keyboard before launch",
+    "cardTitle": "Put the mouse aside for one customer journey",
+    "excerpt": "A customer who can read a product page may still be unable to open its service menu. Follow a realistic task and record the first place the keyboard stops working.",
+    "metaDescription": "Check whether people can find a service, open the menu, dismiss a notice and reach a branch with a keyboard. Write a repair ticket a developer can reproduce.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A tester uses the keyboard to navigate a website showing a service van. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A tester uses the keyboard to navigate a website showing a service van. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Choose one task a visitor comes to complete, open the site in a fresh browser window and leave the mouse on the desk. Use the keyboard to reach every control the task requires. Watch where focus moves, whether it stays visible and whether you can get back out of every menu and dialog. Document the first step you cannot finish.",
+      "sections": [
+        {
+          "heading": "Set a destination before pressing a key",
+          "paragraphs": [
+            "For a fictional window covering shop, the test begins with a customer looking for a repair to an existing blind. The business sells new products as well. Its website offers a large style catalogue, a showroom directory, a repair guide and a list of supported components. A customer can easily spend several minutes viewing new products before discovering that the service desk is on a different page.",
+            "Give the tester a short assignment. Find out whether the shop accepts repairs from people who bought elsewhere. Then identify the contact details for the branch that takes those repairs. Start on a public product page, as someone arriving through a search result might do. Avoid giving the tester the name of the menu or the label the designer expects them to choose.",
+            "Before you begin, ask the manager for the actual answer in a separate note. Perhaps only the workshop in the next town handles repairs. A tester who reaches the nearest showroom may have followed every available link successfully while missing the intended destination. Keeping the expected answer allows you to separate a navigation problem from an inaccurate service description.",
+            "Choose an end point that does not create a real order. For example, reach the correct phone link and confirm its label and destination. If a later step would reserve an appointment, conduct that part in a test system agreed with the provider. The staff member doing the exercise should know where to stop."
+          ]
+        },
+        {
+          "heading": "Establish a reliable starting point",
+          "paragraphs": [
+            "Record the device, browser, approximate window size and date. Ask the tester to note whether the page starts with an open notice, a language choice or a location prompt. A staff member who has visited the site for months may never see the controls that greet someone new. Include one visit without previously saved choices.",
+            "On some devices the operating system or browser has a setting that affects which controls can be reached using Tab. Confirm that the tester can move among ordinary links and buttons on a familiar page before diagnosing the shop's website. If a setting changes the result, include that fact in the report. A developer needs to know what the tester was able to reach.",
+            "Try Tab to move forward and Shift plus Tab to move back. Enter commonly follows a link. Buttons generally respond to Enter or the space bar. A group of choices may use arrow keys after focus enters it. The exact behaviour depends on the control and platform. Ask the developer to identify any unusual interaction a customer would need to learn.",
+            "Watch for a border, underline or other visual change that indicates the keyboard's current position. That position is called focus. A pointer can remain over a picture while focus moves to a link somewhere else. To avoid confusion, park the pointer in a neutral part of the browser before you start the test."
+          ]
+        },
+        {
+          "heading": "Follow the first minute of navigation",
+          "paragraphs": [
+            "Press Tab once, pause and say aloud what you think will happen if you press Enter. Can you identify the control and its purpose? If you can see a border around a logo, does the link return you to the home page? If the first stop is a small icon, can you tell whether it changes the language or opens a branch selector?",
+            "Continue through the first several stops. On the blind shop's product page, you might encounter a skip link, the brand, a location button and the main navigation. Try the skip link and check what happens on the following key press. A jump down the screen can look helpful even when the next Tab returns to the top menu.",
+            "If every product page begins with dozens of links, count how many stops it takes to reach the first useful piece of content. Keep the number as a comparison for the next design revision. A long sequence by itself does not establish a particular standards violation. It can show the owner why a repeat visitor has difficulty comparing three products in succession.",
+            "Pay attention to what happens when a banner finishes loading. A late promotion can move the page or take focus away from the control the tester was about to activate. Record whether the person can recover their position. Ask them to describe how they knew where to continue. If the answer depends on a remembered layout, a first-time customer may struggle."
+          ]
+        },
+        {
+          "heading": "Open the service menu from both directions",
+          "paragraphs": [
+            "On the fictional website, the word Services appears beside a small triangle. Moving a pointer over it reveals a panel with Repairs and Installation. A keyboard visitor may find only a link to the general services page. Check whether that page also provides a clear path to the same repair guide.",
+            "Try activating the visible control and moving forward into the revealed choices. Read the order in which they become available. A panel can look well organised on screen while its links appear at the very end of the keyboard sequence. Ask the tester to use Shift plus Tab to return from Repairs to the menu control. Observe whether the panel disappears too early.",
+            "A useful test on a narrow window starts with the menu closed. Activate it, select the relevant category and return to the previous level. Then dismiss it without choosing anything. Some sites use a separate icon to close the panel. Others support Escape. Verify that a keyboard user has a clear, practical route out and can continue with the page beneath it.",
+            "The W3C guidance on keyboard access explains the need to operate functions through a keyboard interface, subject to the stated exception for certain movement-dependent actions. Opening a service menu is an ordinary navigation task. If a customer must move a pointer over an invisible strip to unlock the repair instructions, give that issue to the developer with the exact steps that revealed it."
+          ]
+        },
+        {
+          "heading": "Check the difference between hidden focus and missing access",
+          "paragraphs": [
+            "A person may be able to select a link without being able to see that it has been selected. The W3C guidance on visible focus describes the need for a visible indication of the current keyboard position. A thin line can be clear on white and disappear entirely when a dark photograph sits behind the same button.",
+            "Test the repair link on more than one background. If the site uses a light header on a white page and a transparent header over a photograph on a product page, include both. Note the text the tester could see before focus disappeared and the text that became visible when it returned. That short sequence helps a developer locate the affected control.",
+            "Now scroll using the keyboard until the site displays its fixed call bar. Continue to the last links above the footer. Can you see the focused item when the browser moves it into view? A fixed bar can cover the entire item even though its focus style works perfectly. W3C treats focus obscured by author-created content as a separate consideration.",
+            "Try the route again with larger text or greater browser zoom. A single row of buttons may turn into a deep panel that covers a much larger part of the window. Record which setting revealed the problem and whether the customer could uncover the control without losing their place. Keep the evidence focused on the task and leave formal conformance determinations to a suitable review."
+          ]
+        },
+        {
+          "heading": "Spend time inside the location chooser",
+          "paragraphs": [
+            "Suppose the branch selector opens a dialog asking the visitor to pick a showroom. A well-designed modal dialog may deliberately keep focus among its controls while it is open. That behaviour can help a visitor finish a choice without accidentally operating the page behind it. The important question is how the visitor can close the dialog and return to work.",
+            "Enter the chooser, move through the available locations and cancel. Confirm that the dialog closes and the tester can continue from a sensible position. Repeat the exercise and choose a branch. Check whether the change is apparent and whether the repair instructions still describe the correct location. If the whole page reloads, observe where keyboard navigation starts again.",
+            "One failure worth recording is a repeating sequence of branch names with no way to reach the close control. Another is a map that accepts keyboard focus and then captures the keys needed to move out. W3C's explanation of keyboard traps is useful when deciding what information a developer needs. Include any available exit instruction and whether it worked.",
+            "Where a third-party map is involved, ask whether a text list of branches already provides the same information. A visitor comparing workshops may need only the address, supported services and hours. Make that information usable beside the map. Keep the keyboard defect on the repair list even if another route lets a visitor complete the immediate task."
+          ]
+        },
+        {
+          "heading": "Write a report that survives a handoff",
+          "paragraphs": [
+            "A good issue report can be short. For the fictional shop, consider the following example. “On the cordless blind product page, open the narrow menu with Enter. Move to Services and open it. Tab moves to the promotion behind the panel. Repairs stays visible inside the panel but cannot be reached. Expected the open service choices to be available before leaving the menu.”",
+            "Add the public address, browser, device and window width. Include a short recording or a few screenshots if the business can do so without exposing personal information. Identify the last successful keyboard action and the first unsuccessful one. A developer can often reproduce that pair of actions more efficiently than replaying an entire customer journey.",
+            "Separate unrelated symptoms. The hidden outline on a photograph may need a styling change. The unreachable Repairs link may involve the way the menu is assembled. An incorrect address at the end of the route may be an editorial problem. Give each defect an owner and preserve a common reference to the task so the final reviewer can check the complete path.",
+            "Describe the practical consequence. “A customer using a keyboard cannot reach the workshop number from the main product menu” makes the decision clearer than a general label about usability. If a second path works, record it honestly. The owner can use that information to decide which repair is most urgent and what guidance to give staff in the meantime."
+          ]
+        },
+        {
+          "heading": "Confirm that the correction works on another page",
+          "paragraphs": [
+            "Ask for a test address after the developer changes the menu. Repeat the original route in the original browser without a pointer. Then try the same menu on a page built from a different template. An article, a location page and a product page may each load a slightly different version of the header.",
+            "Ask a second tester to begin from the workshop directory and find their way back to the product guide. Reverse journeys often reveal assumptions about where the visitor came from. A dialog may restore focus to a button that exists only on the home page. A return link may lead to a product category the tester never visited.",
+            "Record the repaired version and the remaining open issues. A completed check can say that two people reached the correct workshop number from three named routes under specified conditions. Keep that statement as narrow as the evidence. A short keyboard exercise cannot certify an entire site or represent the experience of everyone who uses assistive technology."
+          ]
+        },
+        {
+          "heading": "Put the test in the ordinary release routine",
+          "paragraphs": [
+            "Choose two or three journeys the front desk can repeat whenever a navigation component changes. One should cross from a product to a service. Another should involve a location choice. A third might start with a first-visit notice and end at a way to ask a question in writing. Retain enough detail for someone new to the office to run each one.",
+            "Rotate the person conducting the exercise. A designer familiar with the construction of a menu may find a route that a new employee would never discover. Invite people who rely on keyboard navigation to participate in appropriately supported usability work, compensate them for their expertise and give them a clear way to report barriers.",
+            "When the team reviews the next release, begin with the last issue that prevented a real customer task. Try the repaired route before approving any additional polish. For the blind shop, the meaningful result is a visitor who can independently determine whether the workshop accepts the repair and reach the right person. Every keyboard stop between those questions and the answer deserves a reason to exist.",
+            "Keep an example of a successful journey with the release notes. A short recording of clearly visible focus moving through the corrected menu can help the next developer recognise a regression before a customer calls. Remove identifying browser history and private account details from the recording first."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "W3C Web Accessibility Initiative, Understanding keyboard access",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative, Understanding visible focus",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative, Understanding focus not obscured",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative, Understanding keyboard traps",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A tester uses the keyboard to navigate a website showing a service van. Credit: Industry Army Marketing."
+  },
+  "status": "approved",
+  "releaseAt": "2026-12-16T05:48:14.328960+00:00",
+  "mediaSha256": "e83e3b55b6d7d8cd074df6dcec185c2b6b0d423b6e94b2f5807a58f28e0beb32",
+  "media": {
+    "mediaType": "editorial-illustration",
+    "originalArtwork": true,
+    "credit": "Industry Army Marketing",
+    "rightsStatus": "original-generated",
+    "rightsEvidence": "Created with OpenAI ImageGen for Industry Army Marketing for editorial use with this article. Original fictional scene. No external photograph, identifiable client or endorsement.",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "upscaled": false,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "e83e3b55b6d7d8cd074df6dcec185c2b6b0d423b6e94b2f5807a58f28e0beb32",
+    "originalSha256": "5f14a5ec50e724dc0219c726017025c3548a8c704ee1f7bffb090f5bbf8d4452",
+    "createdWith": "OpenAI ImageGen",
+    "visualReview": "Private source preview only. Production verification pending.",
+    "type": "editorial-illustration",
+    "illustrationDisclosure": "Editorial illustration. AI-generated scene. A tester uses the keyboard to navigate a website showing a service van.",
+    "sourceUrl": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html",
+    "sourceBasis": "Subject grounded in the accompanying article and its listed reference. The reference is not the provider of the image."
+  },
+  "manuscriptSha256": "895f777453fe8a1826b9c2db906175673e690d943be37387267656dd3f728fc8",
+  "privateReview": {
+    "date": "2026-12-15",
+    "text": "passed",
+    "image": "passed",
+    "release": "unassigned",
+    "approvalInherited": false,
+    "sourceCheckRecord": "editorial.json",
+    "imageSha256": "e83e3b55b6d7d8cd074df6dcec185c2b6b0d423b6e94b2f5807a58f28e0beb32"
+  }
+}
