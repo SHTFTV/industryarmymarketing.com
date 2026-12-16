@@ -178,7 +178,7 @@
       ]
     }
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T09:28:09Z",
   "mediaSha256": "34cbced7bb730899f2e11f62e7417a43f4cbe528555c1ae63585a5a153839f50",
   "media": {
@@ -203,5 +203,9 @@
     "imageSha256": "34cbced7bb730899f2e11f62e7417a43f4cbe528555c1ae63585a5a153839f50",
     "sourceCheckRecord": "IAM pricing and Google Search Central guidance checked. Illustrative quotes only.",
     "hashBasis": "UTF-8 JSON.stringify(article) plus LF"
-  }
+  },
+  "verifiedAt": "2026-12-16T10:19:43.980222+00:00",
+  "publishedAt": "2026-12-16T10:18:19.087545+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/vancouver-seo-aeo-geo",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49773296207"
 }
