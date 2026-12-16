@@ -1,0 +1,190 @@
+{
+  "id": "IAM-prepared-service-business-quote-table-mobile",
+  "article": {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "How many columns should a mobile service table have?",
+        "a": "Use the fewest that preserve the comparison. A service description and a clearly labelled amount may cover a simple visit and additional item arrangement."
+      },
+      {
+        "q": "Where should a service minimum appear?",
+        "a": "Put it beside the affected service and repeat it in any example where missing it would change the total."
+      },
+      {
+        "q": "Can I use cards instead of a price table?",
+        "a": "Cards can work when people consider one service at a time. Repeat the labels and keep all formats connected to one approved set of values."
+      },
+      {
+        "q": "Is horizontal scrolling always a problem?",
+        "a": "Some comparisons require two dimensions. Keep any necessary scrolling local, easy to discover and operable by keyboard."
+      },
+      {
+        "q": "What is a useful test for a service table?",
+        "a": "Ask someone to calculate a realistic job, describe the assumptions and name the charges the example leaves out."
+      },
+      {
+        "q": "What needs checking after a rate increase?",
+        "a": "Review the table, explanatory paragraphs, totals, translated versions and any printable views that carry the old figures."
+      }
+    ],
+    "slug": "service-business-quote-table-mobile",
+    "title": "How to make a service price table readable on a phone",
+    "cardTitle": "Service price tables on mobile",
+    "excerpt": "A narrow screen should still let a customer tell the difference between a charge per visit and a charge per item.",
+    "metaDescription": "Keep units, minimums and inclusions beside every amount. Test a local service comparison table on a phone, with enlarged text and with a keyboard.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A customer compares a quote table on a phone with flooring samples and a printed estimate. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A customer compares a quote table on a phone with flooring samples and a printed estimate. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Every amount in a mobile service table needs an identifiable service, unit, currency and set of conditions. Start with the decision a customer needs to make, remove unrelated columns and keep the remaining relationships clear when the screen narrows. Test by asking someone to calculate a small example from the page.",
+      "sections": [
+        {
+          "heading": "A price that changes meaning with a swipe",
+          "paragraphs": [
+            "Consider a fictional window covering shop in Burnaby. Its service page displays a comparison of workshop adjustments, home visits and additional blinds adjusted during the same visit. On a wide monitor, the first column names the work, the second shows a fee and the third explains what the fee covers. A final column lists exclusions.",
+            "On a phone, the service and amount appear together at first. The explanation sits off to the right. A customer sees an additional blind adjustment for $18 and assumes a technician will come out for that amount. Sliding the table across reveals the condition that a home visit must already be booked. By then the service name has disappeared.",
+            "The staff who built the table understand the distinction immediately because they know how the work is organized. Ask a person outside the shop to point to the lowest amount that covers a technician arriving at a home. Watch where their eyes go and whether they discover that there is more information beyond the edge of the screen.",
+            "Write the misunderstanding as a specific editing problem. The additional item price can be read as a standalone service. A larger font or a different background colour might make that amount easier to spot and the misunderstanding more likely. The repair begins with which words accompany the amount wherever it appears."
+          ]
+        },
+        {
+          "heading": "Rebuild the comparison around a customer’s question",
+          "paragraphs": [
+            "Ask the counter staff for the two or three decisions visitors actually face. In this example, people first choose between bringing a blind to the workshop and having someone come to the property. Only the second group needs to understand the home visit minimum. Both groups might need to check whether replacement parts are included.",
+            "Separate the two service settings if their pricing works differently. A short paragraph for workshop adjustments can explain the unit and whether all products are accepted. A small table can then cover the first blind and additional blinds at the property. This removes a comparison between unlike units without depriving customers of a way to compare their options.",
+            "Give the table a caption that identifies its scope even when a reader jumps directly to it. A phrase such as “Home adjustments during one visit in the stated service area, amounts in Canadian dollars” supplies context previously scattered through three paragraphs. Keep the service area itself visible nearby and make any relevant exceptions easy to locate.",
+            "Read the rows in the order a customer would calculate the work. The initial visit should come before additional items. Optional material charges should follow the work they may affect. Alphabetical order can make administrative sense in a product ledger while putting the least useful number at the top of a comparison customers are expected to interpret quickly."
+          ]
+        },
+        {
+          "heading": "Work a complete example before designing the layout",
+          "paragraphs": [
+            "Use invented amounts in a development copy so the team can spot errors without confusing a demonstration with current rates. Suppose the first home adjustment costs $95 including the visit and the first blind. Each additional eligible blind adjusted during that visit adds $18. The example excludes parts and any applicable taxes for the purpose of illustrating the arithmetic.",
+            "For a customer with three eligible blinds, the fee in this exercise is $95 for the first and $36 for the remaining pair, for a total of $131 before the excluded items. Put the example immediately after the relevant rows. State what qualifies as additional work and who checks eligibility before the customer relies on the result.",
+            "Ask another staff member to calculate the same job from the table without looking at the worked answer. A result of $149 suggests the additional charge was applied to all three units. A result of $54 suggests the reader missed the initial visit. Each wrong answer tells the editor which relationship the design failed to communicate.",
+            "Now vary one condition. What if the third blind is at a second address or needs a second visit? The page should say when the example stops applying. If the shop needs to inspect the item before determining eligibility, identify that decision and the practical way to arrange it. Leave unresolved pricing questions with the person authorized to answer them."
+          ]
+        },
+        {
+          "heading": "Decide whether a table remains the best format",
+          "paragraphs": [
+            "A real data table earns its place when readers need to compare several values across a consistent set of attributes. If each service has only a short explanation and one price, headings and ordinary paragraphs may give a better reading experience. Start with a plain text version and see what information becomes difficult to compare without columns.",
+            "For the blind adjustment example, try two short rows under the headings “Work during one home visit” and “Charge in CAD.” The first row names the visit and first eligible blind together. The second row names each additional eligible blind during that same visit. The repeated condition uses a little space and prevents the lower amount from floating free of its meaning.",
+            "Another option is a series of compact blocks, each with a service heading, an amount, the unit and a short list of inclusions. This works when customers typically read one option at a time. Repeat the labels within each block so that someone landing halfway through the page can tell which line describes the minimum and which describes the exclusions.",
+            "Avoid maintaining a desktop table and a separately typed set of mobile cards. One revision to the visit charge could leave two contradictory public prices. If the design requires different presentations, have the development team draw them from the same approved values and confirm that a reader using assistive technology receives a single coherent version."
+          ]
+        },
+        {
+          "heading": "Preserve headers and labels in the actual page",
+          "paragraphs": [
+            "A visually bold first row is only part of a table. Ask the developer to use genuine table markup for tabular relationships and to identify header cells correctly. In a straightforward arrangement each column can have a header with the appropriate scope, and a service name that identifies its row can serve as a row header.",
+            "The W3C tables tutorial shows how headers and data cells can be connected. For a business owner, a useful way to review that work is to select an amount and ask what a reader can discover about it without seeing the whole grid. The relationship between the amount, its column and its service needs to survive different ways of reading.",
+            "For a table with multiple groups of headers, consider dividing the information into simpler comparisons. A row for every product crossed with service area, travel zone, weekday and visit type creates many opportunities for mistakes. A person usually knows whether they are looking for workshop service or a home visit before they begin comparing the remaining conditions.",
+            "Ask a tester familiar with a screen reader to move across a row and down a column. Listen for a meaningful name when they reach each amount. If they hear a succession of numbers with no indication of which service each describes, check the structure before adding lengthy hidden descriptions that could become another source of outdated pricing."
+          ]
+        },
+        {
+          "heading": "Fit the comparison into a narrow screen",
+          "paragraphs": [
+            "Begin by letting long text wrap naturally. A fixed column width chosen to fit the shortest English label might fail when the shop adds a location, changes a service name or offers a French version. Check the longest realistic wording and a realistic large amount. A layout tested only with “Basic” and “$9” has avoided the hard part.",
+            "Keep the currency and relevant unit close to the amount. Avoid separating a dollar sign from its digits or placing a crucial “per visit” in a remote footnote. If a column becomes too crowded, shorten repeated wording through a clear caption or split the subject into smaller tables. Preserve the words that affect what someone pays.",
+            "For a genuinely wide comparison that needs two dimensions, a locally scrollable region may be appropriate. Keep the surrounding page within the viewport and give readers a clear indication of more columns. Test whether a keyboard user can reach the region, move through it and continue to the rest of the page without getting stuck there.",
+            "The W3C explanation of reflow recognizes that certain information needs a two dimensional layout for meaning or use. That distinction deserves a careful reading. A complicated schedule may have a reason to scroll horizontally. A paragraph of exclusions inside one of its cells should still be easy to read without repeatedly sliding back and forth along every line."
+          ]
+        },
+        {
+          "heading": "Check the conditions that are easiest to miss",
+          "paragraphs": [
+            "Look first at any amount described as a starting point, minimum or additional fee. Read it aloud with the service name while covering the surrounding page. Does it sound like an amount a customer can use independently? Add the qualifying words directly to the relevant entry if a detached reading changes what the business meant.",
+            "Review the terms represented by a dash or an empty cell. A staff member might read a dash as unavailable while a visitor interprets it as free of charge. Choose a precise phrase such as “Included in the visit” or “Offered at the workshop only.” It takes more room and saves the reader from having to infer a commercial condition from punctuation.",
+            "Check whether the layout relies on colour to signal a difference. In a row with a green amount for an included item and a grey amount for an optional item, the text itself needs to explain the distinction. Look at a monochrome print or a screen with reduced brightness. The relationship should remain understandable without the colour cue.",
+            "Ask whoever approves the rates to review the whole visible presentation, including examples and any statements about taxes, mandatory charges, geographic limits and parts. The invented arithmetic in a design exercise is useful for testing. The real page needs approved terms appropriate to that business and its location before a customer can reasonably rely on it."
+          ]
+        },
+        {
+          "heading": "Run a small acceptance test with no coaching",
+          "paragraphs": [
+            "Use the public style and real content in a private preview. Assign one person the role of a customer with a single blind and another the role of a property manager with four at one address. Ask them to identify the relevant service, calculate the amount if the conditions allow and explain what could still change it.",
+            "On the sample terms, the single adjustment is $95 and four eligible blinds during one visit cost $149 before the excluded items. A tester who arrives at the correct number but thinks it includes a replacement mechanism has still uncovered a problem. Record their explanation alongside the calculation so the editor can tell which condition needs more prominence.",
+            "Repeat the task at a narrow width, with larger text and at high browser zoom. W3C’s reflow guidance describes a width equivalent to 320 CSS pixels for vertically scrolling content. Inspect what happens around that width. Check that headings remain visible, figures stay with their labels and an overlapping chat or navigation control cannot obscure a condition.",
+            "Try printing or saving the page using the normal browser options if customers commonly take the comparison away. A horizontal scroll area can lose its far columns on paper. Look for headers stranded at the bottom of a page, missing explanations and amounts separated from their units. Review the saved result before telling customers to keep a copy."
+          ]
+        },
+        {
+          "heading": "Keep the example accurate after a price change",
+          "paragraphs": [
+            "Store the approved rate, unit, scope, effective date and owner together. List any page where the amount appears in explanatory text as well as in a table. When the visit rate changes, the worked examples need recalculation. A correct first row beside an old total will send the customer back to the phone to resolve the disagreement.",
+            "In the fictional shop, raising the visit fee from $95 to $105 changes the three blind example from $131 to $141 if the additional rate remains the same. Ask someone independent of the edit to recompute it using the visible rows. It takes less time than deciding later which of two conflicting public figures the customer saw.",
+            "Check translations, branch pages and any summaries printed directly from the website. A branch offering different service terms needs its own clearly identified scope. An editor should be able to explain where a difference comes from without resorting to the assumption that the newer looking layout must contain the current rates.",
+            "Leave the next person a test they can run with the phone in their pocket. Open the page, find the cost of one visit, add two eligible items and name one thing outside the calculation. If they can do that with the table enlarged and without scrolling away from the conditions, the design is serving the decision the customer came to make."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "W3C Web Accessibility Initiative, Tables tutorial",
+          "href": "https://www.w3.org/WAI/tutorials/tables/"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative, Understanding reflow",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative, Table captions and summaries",
+          "href": "https://www.w3.org/WAI/tutorials/tables/caption-summary/"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A customer compares a quote table on a phone with flooring samples and a printed estimate. Credit: Industry Army Marketing."
+  },
+  "status": "approved",
+  "releaseAt": "2026-12-16T08:42:36-08:00",
+  "mediaSha256": "2ca15d097714c7e4ba9a09d984cf053d9aca5fdccb116916a25fedcb8d02ebb5",
+  "media": {
+    "mediaType": "editorial-illustration",
+    "originalArtwork": true,
+    "credit": "Industry Army Marketing",
+    "rightsStatus": "original-generated",
+    "rightsEvidence": "Created with OpenAI ImageGen for Industry Army Marketing for editorial use with this article. Original fictional scene. No external photograph, identifiable client or endorsement.",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "upscaled": false,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "2ca15d097714c7e4ba9a09d984cf053d9aca5fdccb116916a25fedcb8d02ebb5",
+    "originalSha256": "634e4e1f2c945124f595b4186a4ec7ace0581d7835e0fcf862def66f0c04082a",
+    "createdWith": "OpenAI ImageGen",
+    "visualReview": "Private source preview only. Production verification pending.",
+    "type": "editorial-illustration",
+    "illustrationDisclosure": "Editorial illustration. AI-generated scene. A customer compares a quote table on a phone with flooring samples and a printed estimate.",
+    "sourceUrl": "https://www.w3.org/WAI/tutorials/tables/",
+    "sourceBasis": "Subject grounded in the accompanying article and its listed reference. The reference is not the provider of the image."
+  },
+  "manuscriptSha256": "ba115392b2de918d6a5976b954c64c49ca95a1c74debbb4036c901e96d045657",
+  "privateReview": {
+    "date": "2026-12-15",
+    "text": "passed",
+    "image": "passed",
+    "release": "unassigned",
+    "approvalInherited": false,
+    "sourceCheckRecord": "editorial.json",
+    "imageSha256": "2ca15d097714c7e4ba9a09d984cf053d9aca5fdccb116916a25fedcb8d02ebb5"
+  }
+}
