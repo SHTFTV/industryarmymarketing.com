@@ -149,7 +149,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A coordinator compares a mobile phone with the call reaching a plumbing office landline. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T02:59:09.716875+00:00",
   "mediaSha256": "c09417b866daa04e240975100e5071a7ddf7dffb13b87be8614e84c9dd5372ae",
   "media": {
@@ -185,5 +185,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "c09417b866daa04e240975100e5071a7ddf7dffb13b87be8614e84c9dd5372ae"
-  }
+  },
+  "verifiedAt": "2026-12-16T03:01:42.173523+00:00",
+  "publishedAt": "2026-12-16T03:00:21.829962+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/service-business-phone-link-audit",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49706223444"
 }
