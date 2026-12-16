@@ -1,0 +1,190 @@
+{
+  "id": "IAM-prepared-contractor-bilingual-page-pairs",
+  "article": {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "Should a French language button go to the French home page?",
+        "a": "For a translated service page, take the visitor directly to the same service in French. Label a different destination explicitly if the translation is unavailable."
+      },
+      {
+        "q": "Does a French page have to serve a different city?",
+        "a": "No. One service territory can support several languages. Separate the customer's language preference from the work location."
+      },
+      {
+        "q": "What does hreflang do?",
+        "a": "It describes alternate language or regional versions of a page to search services that support it. It does not translate the content."
+      },
+      {
+        "q": "Who should review technical terms?",
+        "a": "Use a fluent reviewer who understands the work and an operations lead who can verify the business decision behind the terminology."
+      },
+      {
+        "q": "Do the two versions need identical headings?",
+        "a": "No. Natural headings can differ while the scope, limitations and next steps remain consistent."
+      },
+      {
+        "q": "What is the quickest test after a change?",
+        "a": "Enter through each language version, switch to the other one, find the affected instruction and follow the next action through confirmation."
+      }
+    ],
+    "slug": "contractor-bilingual-page-pairs",
+    "title": "How to keep English and French contractor pages in sync",
+    "cardTitle": "Keep both versions of a service page accurate",
+    "excerpt": "A visitor who changes languages on a service page should be able to finish the same task. Use a matching record and a practical test to catch drift.",
+    "metaDescription": "Pair English and French service pages by customer task. Check translations, language links, regional terms and appointment instructions before a change goes live.",
+    "imageAlt": "Editorial illustration. AI-generated scene. Two colleagues review paired page proofs with the same kitchen photograph. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. Two colleagues review paired page proofs with the same kitchen photograph. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Give each English and French version of a service page its own stable address. Connect the two with a visible language switch that preserves the visitor’s task. Keep one shared record of the service facts, assign a reviewer who knows the trade in each language and check both destinations whenever the business changes the work it accepts.",
+      "sections": [
+        {
+          "heading": "Start with a customer who changes languages halfway through",
+          "paragraphs": [
+            "Imagine a fictional cabinet repair company serving clients in Ottawa and Gatineau. A property manager finds an English page about replacing damaged cabinet doors. A tenant would prefer to read the instructions in French. The manager sends the link and tells the tenant to choose Français at the top of the page.",
+            "The French button opens the company’s general home page. The tenant finds a photograph of a kitchen renovation and follows it to a page about complete installations. The appointment instructions ask for room dimensions. The English repair page asked only for a close view of the damaged door and a description of the hinge. By lunchtime, the manager and tenant have supplied two different sets of information about the same repair.",
+            "It is easy to frame this as a translation problem. Both pages might be beautifully written. The company failed to preserve the task across the language change. A reviewer who checks only whether French words appear after pressing the button will miss the part that costs customers time.",
+            "Choose a real customer decision as the unit of review. For the cabinet shop, the decision is whether a person with a damaged door can request a repair without planning a whole kitchen. Ask a reader of each language to find the answer and identify the next action. Compare the instructions they bring back before assigning anybody a list of sentences to translate."
+          ]
+        },
+        {
+          "heading": "Separate the language from the territory",
+          "paragraphs": [
+            "Language preference alone tells you very little about the location of a job. An English speaker may own a property in Gatineau. A French speaker may be arranging a repair in Ottawa. Either may be reading on behalf of somebody who lives elsewhere. A website that changes the branch whenever a person changes languages can make a service appear or disappear unexpectedly.",
+            "Write down the locations the repair team actually serves. Ask whether the same staff handle both sides of the river, whether collection points differ and whether a specific product can be ordered through both offices. Keep a record of those operating decisions apart from the language selected in the website header.",
+            "Now consider what the visitor needs to choose. If the two desks share a service area and follow the same process, one English page and one French page may cover it. If each branch accepts different repairs and directs people to a different workshop, visitors may need a location choice as well. Avoid creating a new page for every possible combination until a genuine difference warrants it.",
+            "Where location matters, preserve the selected branch when the visitor changes languages. When the equivalent page is unavailable, tell the reader what information exists and where it leads. A link to French contact options can be useful when it is clearly labelled. Presenting that link as a translation of the repair page creates a different expectation."
+          ]
+        },
+        {
+          "heading": "Create a short record that holds the facts together",
+          "paragraphs": [
+            "Give the cabinet door repair service a stable internal identifier. A phrase such as “individual cabinet door repair” is sufficient for a small team. Store the English and French addresses beside it. Add the name of the person responsible for the service and the date staff last confirmed what the workshop accepts.",
+            "List the facts that would change a customer's decision. The company might accept solid wood doors for an assessment, decline a particular damaged finish, require that loose hardware arrive in a labelled bag and offer collection by prior arrangement. These are hypothetical details. The reviewer should replace them with instructions confirmed by the actual shop.",
+            "Keep a separate field for open questions. If the service lead is still deciding whether a new hinge can be supplied, the writer should know that before using a photograph in a guide. A source record that contains only the polished description makes uncertainty surprisingly easy to lose.",
+            "For each fact, include a short reference to the supporting material. A workshop intake sheet may establish the requested photographs. A dispatch instruction may establish which collection days are available. A supplier update may explain a change in finish options. An internal reference can stay private even when the instruction it supports is public.",
+            "Finally, ask who receives a correction when the shop changes its mind. If the English editor is the only person copied on service announcements, the French page will drift again. Send the same dated decision to both reviewers and let each acknowledge the change in the shared record."
+          ]
+        },
+        {
+          "heading": "Give the two writers room to write naturally",
+          "paragraphs": [
+            "Read a sample of genuine enquiries in each language after removing details that identify the people involved. Notice which words owners use for a single door, a drawer front and the surrounding frame. Compare those terms with the workshop’s labels. The words a craftsperson uses to order components may differ from the ones a tenant types into a search box.",
+            "Ask a trade-aware reviewer to read both versions of any term that changes the scope of work. In the example, a description of replacing a door could be misunderstood as repairing the cabinet structure or refinishing every front. A short explanation of what the team will examine can do more than trying to force one technical term into every heading.",
+            "Let each writer choose a helpful order for the questions. A French introduction might address a frequent confusion about whether the customer must remove the door. The English version might open with the workshop's policy on matching finishes. Both versions still need a clear answer to each question that affects the customer's next step.",
+            "A simple review exercise is to cover the original page. Ask the second reader to describe the service back to the operations lead using their own words. Can the lead tell which part of the object will be examined, who brings it in and what remains uncertain? Any discrepancy deserves an editorial correction before a search specialist starts refining page titles."
+          ]
+        },
+        {
+          "heading": "Make a language choice work on an ordinary phone",
+          "paragraphs": [
+            "Place the language switch somewhere recognisable on both versions. Use the names readers expect to see for their languages. A country flag can express a location, yet it tells the customer little about the language of a particular page. Make the switch reachable without opening several unrelated menus.",
+            "Test from the middle of a real service page on a narrow phone. A reader might discover the language choice only after reaching a list of preparation steps. When they change language, confirm that they land on the corresponding service and can quickly find those instructions. On a very long guide, matching section links may be worth the extra maintenance.",
+            "If a website tries to infer a visitor's preferred language from a device setting, preserve a visible way to change that choice. Google Search Central discusses problems that automatic language redirects can create for visitors and discovery. A shared computer, a borrowed phone or a link sent by a colleague can all lead someone to the version they did not intend to open.",
+            "Consider the words surrounding a switch as well. A narrow header may hide the language name behind an abbreviation a new visitor cannot interpret. Check the menu at larger text sizes and with a keyboard. Keep the control beside the current location or service name where possible so a person can see what they are about to change."
+          ]
+        },
+        {
+          "heading": "Check how each page describes itself to software",
+          "paragraphs": [
+            "The W3C internationalization guidance explains how an HTML page can declare its default language. Ask the developer to inspect the rendered document and show which language the site declares on the English and French pages. A shared layout can accidentally assign the same value everywhere, even when the article body changes correctly.",
+            "A language declaration helps software interpret the content. Search engines can also use information about the relationships between translated addresses. Google's documentation describes hreflang annotations for this purpose. A practical review starts with a short list of page pairs, an agreed method for maintaining those relationships and a person who can inspect the result after a release.",
+            "Check one pair in both directions. In a two-language HTML implementation, expect the English page to identify itself and its French counterpart. The French page should identify itself and the same English counterpart. Use complete public addresses. Inspect the destination of each link to confirm that it returns the intended service page without a detour through an unrelated location selector.",
+            "A canonical address answers another question about the preferred version of a page. Have the developer check whether the French page accidentally names an English-only address as its preferred copy. A shared configuration from an earlier single-language site can produce this mistake. Where several similar regional pages exist, document the reasoning for each choice and compare it with the current search guidance."
+          ]
+        },
+        {
+          "heading": "Follow the instructions beyond the service page",
+          "paragraphs": [
+            "A precise translation can fail at the next click. Follow the call to action through the scheduler, the confirmation and the message that arrives before an appointment. Record what changes language, what returns to a default setting and what the receiving desk sees. A fictional test appointment in an isolated environment is usually enough for the first review.",
+            "Consider the cabinet shop’s requirement for photographs. The French page explains the desired views clearly. The upload tool displays a generic English error if a file is too large. A visitor who cannot complete that step may walk into the workshop without an appointment. Give them the relevant limits and a usable alternative in the language of the service page.",
+            "A different problem arises when a company can explain a service in French online but has limited telephone support in that language. State what assistance is actually available and when. If a written request reaches a bilingual coordinator, explain the route and expected process using language that staff have confirmed. Avoid promising a live interpreter on every call without operational support.",
+            "Check any directions that include a proper name. The street sign, entrance label or loading area may use wording different from the translation. Preserve the identifying words that help a customer recognise the correct door. Ask a colleague familiar with the building to follow the instructions from the curb and note any point where a landmark is missing."
+          ]
+        },
+        {
+          "heading": "Handle a change that cannot wait for the next translation cycle",
+          "paragraphs": [
+            "Suppose the workshop stops accepting one material immediately because the supplier has withdrawn a matching component. Decide how the company will protect customers who might act on the old information before a full revision is available. A dated, accurately reviewed notice for the affected service may be enough while the detailed page is rewritten.",
+            "Prepare a small set of bilingual notices for common situations while the team has time to review them. Examples include a temporary pause on new requests, a change of collection address and a limited appointment schedule. Leave a clear space for the affected service, date and next step. Only use a notice when the current circumstances actually fit its wording.",
+            "Check pages that repeat the old promise. A location summary, an installation guide, a frequently asked question and a supplier feature can all direct readers to the same discontinued option. Search for the affected terms in both languages and review the surrounding text. A historical case study may still describe an accurate past project, while its invitation to book the same work needs an update.",
+            "Once the workshop confirms the replacement policy, remove the temporary notice and test the ordinary route again. Keep the old policy and change date in the internal record. That history gives the front office a fair way to interpret an email a customer saved before the change."
+          ]
+        },
+        {
+          "heading": "Measure the decision that made translation worthwhile",
+          "paragraphs": [
+            "A language report based only on visits can obscure whether customers found a useful answer. Ask the two desks to record recurring questions that indicate a misunderstanding of the service. Separate those questions by topic and the version of the page the caller says they read. Leave the language field blank when staff cannot establish it.",
+            "In the first month, the cabinet company might discover that several people who read the French page brought a complete drawer when the shop needed only the face. Ask a reviewer to find the exact line that encouraged that interpretation. A labelled drawing or a clearer description of the component could solve a problem a second translation of the entire article would miss.",
+            "End each review with a real change to the shared record. Add the phrase customers misunderstood, the wording the workshop approved and the date both versions were checked. Next time a staff member updates the service page, the reason for that careful distinction will be visible before anyone edits it away."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google Search Central, Managing multilingual and multi-regional sites",
+          "href": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+        },
+        {
+          "label": "Google Search Central, Tell Google about localized page versions",
+          "href": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+        },
+        {
+          "label": "W3C Internationalization, Declaring language in HTML",
+          "href": "https://www.w3.org/International/questions/qa-html-language-declarations"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. Two colleagues review paired page proofs with the same kitchen photograph. Credit: Industry Army Marketing."
+  },
+  "status": "approved",
+  "releaseAt": "2026-12-16T04:40:22.032089+00:00",
+  "mediaSha256": "2ac6db70dfd125ce6e8d6202b1d76d83b86a283e0168724c210b3acbbc3ae98d",
+  "media": {
+    "mediaType": "editorial-illustration",
+    "originalArtwork": true,
+    "credit": "Industry Army Marketing",
+    "rightsStatus": "original-generated",
+    "rightsEvidence": "Created with OpenAI ImageGen for Industry Army Marketing for editorial use with this article. Original fictional scene. No external photograph, identifiable client or endorsement.",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "upscaled": false,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "2ac6db70dfd125ce6e8d6202b1d76d83b86a283e0168724c210b3acbbc3ae98d",
+    "originalSha256": "661b23e9699a6463638a6d2775c246d894bfb814795e813f8b85351832f14978",
+    "createdWith": "OpenAI ImageGen",
+    "visualReview": "Private source preview only. Production verification pending.",
+    "type": "editorial-illustration",
+    "illustrationDisclosure": "Editorial illustration. AI-generated scene. Two colleagues review paired page proofs with the same kitchen photograph.",
+    "sourceUrl": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+    "sourceBasis": "Subject grounded in the accompanying article and its listed reference. The reference is not the provider of the image."
+  },
+  "manuscriptSha256": "faf19662b01d5f9fcd0d94eb90cc442500b38d7012d6cd73d90866d947ba6696",
+  "privateReview": {
+    "date": "2026-12-15",
+    "text": "passed",
+    "image": "passed",
+    "release": "unassigned",
+    "approvalInherited": false,
+    "sourceCheckRecord": "editorial.json",
+    "imageSha256": "2ac6db70dfd125ce6e8d6202b1d76d83b86a283e0168724c210b3acbbc3ae98d"
+  }
+}
