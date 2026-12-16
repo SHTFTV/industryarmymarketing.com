@@ -149,7 +149,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. An office coordinator writes in a diary beneath two clocks set an hour apart. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-15T23:49:22-08:00",
   "mediaSha256": "ecfc2d859e2e46e37551f7106f66a2103b1462e8b58862c4efe0b73527291336",
   "media": {
@@ -185,5 +185,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "ecfc2d859e2e46e37551f7106f66a2103b1462e8b58862c4efe0b73527291336"
-  }
+  },
+  "verifiedAt": "2026-12-16T07:52:45.657792+00:00",
+  "publishedAt": "2026-12-16T07:51:15.011932+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/contractor-appointment-time-zones",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49747488818"
 }
