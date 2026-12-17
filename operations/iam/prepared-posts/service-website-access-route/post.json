@@ -1,0 +1,190 @@
+{
+  "id": "IAM-prepared-service-website-access-route",
+  "article": {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "Is an accessible entrance label enough for a showroom page?",
+        "a": "Describe the journey to the actual destination, including doors, surfaces and changes in level. Different visitors need different information."
+      },
+      {
+        "q": "Should I include the distance from parking?",
+        "a": "A checked approximate distance from a named point can help people plan. Explain the surface and any slope along that route."
+      },
+      {
+        "q": "What if only one consultation room has a step-free route?",
+        "a": "Identify the room and explain how a visitor can request it. Confirm any advance arrangement with the person managing bookings."
+      },
+      {
+        "q": "Can a map replace written directions?",
+        "a": "Include the essential route information in text so visitors can use it without interpreting the visual map."
+      },
+      {
+        "q": "Who should confirm measurements?",
+        "a": "Use reliable building records or an appropriately qualified person who can verify the specific measurement and what it covers."
+      },
+      {
+        "q": "When should a route description be reviewed?",
+        "a": "Check it after changes to the building, opening arrangements, displays or reported conditions and when temporary restrictions end."
+      }
+    ],
+    "slug": "service-website-access-route",
+    "title": "How to describe a step-free route to your showroom on the website",
+    "cardTitle": "From the pavement to the showroom",
+    "excerpt": "A photograph of a ramp answers only one part of a visitor’s question about reaching the service counter.",
+    "metaDescription": "Walk the visitor route with reception, record the doors and changes in level, and publish clear access information people can check before travelling.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A gently sloping walkway with two handrails leads to an open glass entrance. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A gently sloping walkway with two handrails leads to an open glass entrance. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Describe the route from a named arrival point to the exact room a visitor needs. Include changes in level, doors, distances, access hours and any places where assistance is required. Give people a way to confirm current conditions before leaving home. A broad accessibility label leaves many of those decisions unanswered.",
+      "sections": [
+        {
+          "heading": "Begin at the place a visitor will arrive",
+          "paragraphs": [
+            "Consider a fictional flooring showroom in North Vancouver. The business occupies the corner of a shared building. Its street entrance has steps. A second public entrance connects to a sloping walkway from the courtyard and leads to reception through a shared lobby. Most of the staff come through an employee door at the back and rarely use either public route.",
+            "Ask the office team to name the places a visitor might arrive. One person may start at the bus stop, another at a designated parking space and another at a public drop off point. A route beginning at the courtyard doors misses the question of how a person reaches that courtyard from each of those starting points.",
+            "Choose the most useful starting points and give each a recognizable name. “The public entrance on the courtyard side beside Unit 4” is easier to identify on arrival than “the other entrance.” Verify the wording against the signs people actually see. If the building directory uses a different name, explain the connection or work with the manager to align it.",
+            "Distinguish the area the business controls from the surrounding public space. The showroom may know when its own doors are open while the property manager controls the lobby and the municipality manages pavement repairs. Identify a person who can confirm each part. Keep uncertainty visible when a connection has yet to be checked."
+          ]
+        },
+        {
+          "heading": "Walk the entire route with a colleague from reception",
+          "paragraphs": [
+            "Take the ordinary public route during advertised visitor hours. Stop at every place a first time visitor must choose a direction, operate something or move between levels. Record what someone encounters in sequence. A simple note about a second door inside the lobby can be more valuable than a paragraph describing the style of the building.",
+            "In the example, the courtyard walkway reaches an automatic outer door. A manual inner door separates the lobby from the showroom. A photograph taken outside might suggest that both doors open automatically. Include each door in the notes and identify whether controls or staff assistance are available under the conditions the business can actually provide.",
+            "Continue until you reach the place the appointment will happen. A visitor can arrive at a step free reception area and still face a raised platform where large flooring samples are displayed. Describe which areas are on the same level and which differ. If staff can bring selected samples to another space, verify that arrangement with the people responsible.",
+            "On the return journey, check whether the directions still make sense. A landmark hidden behind a visitor on arrival may be easy to see when leaving. Note anything that could confuse someone returning to the courtyard or finding the agreed pickup point. Have the property manager verify building information that extends beyond the showroom’s own space."
+          ]
+        },
+        {
+          "heading": "Collect facts that help a person make their own decision",
+          "paragraphs": [
+            "Visitors use different equipment and bring different preferences and levels of assistance. Concrete information can help them judge whether a route works for them. Record the approximate travel distance between known points, the surface, any steps and the nature of the entrance. Include relevant verified measurements where available, alongside the location and method to which they apply.",
+            "Ask the building manager for reliable details about door clearances and changes in level. A door’s nominal size in a product description can differ from the space available for someone to pass through it. If the dimension matters, obtain an appropriate verified measurement and explain precisely what it describes. Avoid estimating clearances from a photograph or floor tile count.",
+            "Distinguish a level surface from a route that includes a slope. A path can have no steps and still require a visitor to travel uphill. Describe the slope in ordinary words where that is what you can verify. If the business publishes a numerical gradient, have someone qualified confirm the figure and which stretch of the route it covers.",
+            "Keep the purpose of the page clear. It reports current visitor information for a particular place. A staff walkthrough cannot establish compliance with every applicable building or accessibility requirement. Direct formal assessments to qualified people familiar with the premises and relevant standards. A practical description can be valuable even while the team is seeking confirmation of additional details."
+          ]
+        },
+        {
+          "heading": "Find out what changes with the clock",
+          "paragraphs": [
+            "Compare the showroom schedule with the hours of the shared lobby, parking area and any lift on the route. The showroom might offer a Saturday consultation at nine while the property manager unlocks the courtyard doors at ten. This is an operational conflict the appointment team needs to resolve before the website can describe the arrival arrangements honestly.",
+            "Speak with the people who open and close the business. Ask how the entrance works during lunch coverage, early appointments and days when reception has fewer staff. A statement that someone will always be available to open an inner door should reflect the actual arrangement across the advertised hours. Confirm how a visitor can request that assistance.",
+            "If an appointment requires a different arrival arrangement outside ordinary hours, explain it in the confirmation and on the relevant visitor page. Keep private entry codes and staff procedures in the appropriate internal system. Visitors need the public meeting location, the approved way to reach the host and a clear explanation of what to do if the plan changes.",
+            "Consider temporary obstructions that may affect the description. Seasonal maintenance, a lift outage or construction around the courtyard can close an otherwise useful route. Ask the property manager how the business will learn of disruptions. Assign a member of the office team to check the public directions when a change is reported and when the route reopens."
+          ]
+        },
+        {
+          "heading": "Write a route description in the order someone will follow it",
+          "paragraphs": [
+            "Begin with a direct statement of the destination and the entrance to use. In the fictional showroom, that might read, “For a route without steps to the ground floor sample room, use the courtyard entrance beside Unit 4. The street entrance has three steps.” These details belong to the example and would need local verification before appearing on a real website.",
+            "Continue with the next decision and the relevant distance. For illustration, “From the courtyard drop off point, follow the paved walkway for about 25 metres towards the sign for Unit 4. The walkway slopes uphill. The first doors open automatically. The inner showroom door opens manually.” A short sequence gives people a chance to picture each transition before travelling.",
+            "Add the arrangements that might influence an appointment. If the shop offers a table in the ground floor room where staff can present selected samples, explain how to request it. Say whether the visitor needs to arrange this ahead of time. A promise to move every sample could be unrealistic where some displays are fixed to the raised platform.",
+            "Separate instructions for another starting point under a descriptive heading. Someone arriving by transit may need to reach a different side of the property from someone using the courtyard drop off. Repeating the shared portion once is sensible if the connection to it is clear. Avoid directions that silently switch the reader from one starting point to another."
+          ]
+        },
+        {
+          "heading": "Use photographs and maps as supporting evidence",
+          "paragraphs": [
+            "A good entrance photograph shows the public door, a stable landmark and the direction of approach. Take the picture from a position a visitor can recognize. A straight on architectural image may hide the turn into the courtyard. A view showing the unit sign and the beginning of the walkway can answer a more useful arrival question.",
+            "Inspect the photograph for people, vehicle identifiers, access controls and other details that should stay private. Obtain the appropriate permission for the image and location. Record the date so the office can recognize an outdated sign or an altered entrance when reviewing the page. A picture of an earlier route can undermine accurate written instructions.",
+            "If the page includes a map, provide an equivalent explanation in ordinary text. The W3C guidance on complex images describes approaches to making detailed visual information available in words. For the showroom, that means a person can find the route, the entrance and the destination without having to distinguish two coloured lines on a small map.",
+            "Check every visual marker against the surrounding text. A label saying “Entrance B” on a plan has limited value when the building displays only the unit number. If the same route carries both identifiers, explain the relationship. Give the office editor a copy of the source plan and a contact for revisions when the building layout changes."
+          ]
+        },
+        {
+          "heading": "Give people more than one way to confirm the visit",
+          "paragraphs": [
+            "Place a monitored contact option near the route information. Where the business can support it, include a written route for questions alongside a telephone number. Identify when someone normally reviews requests and which team can verify access conditions. A visitor preparing for an early appointment needs to know whether an evening message is likely to be seen in time.",
+            "Encourage practical questions about the visit. Someone may want to confirm the distance from a parking space, whether a particular room is available or whether a companion can attend a consultation. The office generally needs to understand the arrangements requested. Avoid prompting people to share private medical histories through a general website enquiry.",
+            "Give the receptionist an internal record of verified facts and the person responsible for each unresolved detail. If someone asks about a door clearance the team has never measured, a useful answer explains how the office will check it. Guessing that an ordinary door should be fine transfers the cost of that uncertainty to the person making the trip.",
+            "When a visit cannot use the usual route, discuss available alternatives honestly. The company might be able to arrange a different room, a remote review of sample options or a visit at another location. Confirm each alternative with the appropriate team before offering it and let the visitor decide which arrangement meets their needs."
+          ]
+        },
+        {
+          "heading": "Test the page with someone who has a reason to use it",
+          "paragraphs": [
+            "Invite feedback from people with relevant experience and make the review accessible to them. Agree on the scope, timing and compensation where appropriate. A colleague reading a map can spot unclear landmarks. A person who regularly plans visits around particular access needs may identify missing details the office would never have thought to ask about.",
+            "Start with a desk exercise. Give a reviewer the public page or a private copy of the proposed change and ask what they can establish about the route before travelling. Which entrance would they choose? Where might assistance be necessary? What information is missing for their decision? Record the question without collecting personal details that the edit does not require.",
+            "Where an on site check is appropriate and agreed, compare each written instruction with what the reviewer encounters. A doorway may be easy to identify in a quiet photograph and difficult to locate behind a row of sample displays. A sign at the top of the slope might be hidden until someone is already committed to the route.",
+            "Treat a report of a barrier as a reason to check the property as well as the words. Moving an obstructing display through the building’s authorized process may solve more than adding another paragraph to the website. Once the change is complete, verify the route again before describing the improvement or removing an earlier limitation."
+          ]
+        },
+        {
+          "heading": "Keep the published description connected to the building",
+          "paragraphs": [
+            "Maintain a short record of the route, starting points, date checked and people who verified the details. Store measurement sources and image permissions with the relevant section. Set a review when the landlord changes opening arrangements, the showroom moves a display, a renovation begins or visitors report an unexpected obstacle.",
+            "Review public listings that describe the same premises. Google Business Profile supports business attributes that vary by category and location. Where the relevant attributes are available, have the person managing the listing check them against verified conditions and the platform’s definitions. A concise listing attribute and a detailed route page can serve complementary purposes.",
+            "For a temporary closure, put the current limitation ahead of the usual directions and give the date it was confirmed. Explain what the business can offer while the route is unavailable, including any contact needed before travel. Remove or revise the notice only after someone has confirmed the current conditions with the people responsible for the building.",
+            "The most useful test of the showroom page is a practical one. A visitor can identify where to arrive, picture the journey to the sample room, find the conditions that matter to them and contact a person who can check anything uncertain. The company can maintain those facts because reception knows exactly which part of the building each sentence describes."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Attitude is Everything, Access Starts Online venue access information guide",
+          "href": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/ASO-Venues-International-English.pdf"
+        },
+        {
+          "label": "W3C Web Accessibility Initiative, Complex images",
+          "href": "https://www.w3.org/WAI/tutorials/images/complex/"
+        },
+        {
+          "label": "Google Business Profile Help, Manage your business attributes",
+          "href": "https://support.google.com/business/answer/9049526?hl=en"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A gently sloping walkway with two handrails leads to an open glass entrance. Credit: Industry Army Marketing."
+  },
+  "status": "approved",
+  "releaseAt": "2026-12-16T21:41:01-08:00",
+  "mediaSha256": "ebd60950ac74e1e3cfc26db0286b13013ed7d19ea7b8556ce3d876c600c1734a",
+  "media": {
+    "mediaType": "editorial-illustration",
+    "originalArtwork": true,
+    "credit": "Industry Army Marketing",
+    "rightsStatus": "original-generated",
+    "rightsEvidence": "Created with OpenAI ImageGen for Industry Army Marketing for editorial use with this article. Original fictional scene. No external photograph, identifiable client or endorsement.",
+    "nativeSize": [
+      1672,
+      941
+    ],
+    "upscaled": false,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "sha256": "ebd60950ac74e1e3cfc26db0286b13013ed7d19ea7b8556ce3d876c600c1734a",
+    "originalSha256": "2b08c5b06e6f5f063528b8b6a28c9a0bef5aad45a05d5467b8d05823fa2131df",
+    "createdWith": "OpenAI ImageGen",
+    "visualReview": "Private source preview only. Production verification pending.",
+    "type": "editorial-illustration",
+    "illustrationDisclosure": "Editorial illustration. AI-generated scene. A gently sloping walkway with two handrails leads to an open glass entrance.",
+    "sourceUrl": "https://attitudeiseverything.org.uk/wp-content/uploads/2022/08/ASO-Venues-International-English.pdf",
+    "sourceBasis": "Subject grounded in the accompanying article and its listed reference. The reference is not the provider of the image."
+  },
+  "manuscriptSha256": "61a5de61f9c369d696136a5d1b318b0d6fcf3419bdd3dd53170ee3734ef1ae34",
+  "privateReview": {
+    "date": "2026-12-15",
+    "text": "passed",
+    "image": "passed",
+    "release": "unassigned",
+    "approvalInherited": false,
+    "sourceCheckRecord": "editorial.json",
+    "imageSha256": "ebd60950ac74e1e3cfc26db0286b13013ed7d19ea7b8556ce3d876c600c1734a"
+  }
+}
