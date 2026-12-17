@@ -57,6 +57,14 @@ try {
   }
  }
 
+ // Serve the supplied standalone pillar after static origin normalization.
+ const playbook = '/seo-aeo-geo-llm-eeat-playbook';
+ writePage(playbook, fs.readFileSync(path.join(root, 'content', playbook.slice(1) + '.html'), 'utf8'));
+ const playbookUrl = 'https://www.industryarmymarketing.com' + playbook;
+ if (!sitemap.includes('<loc>' + playbookUrl + '</loc>')) {
+  sitemap = sitemap.replace('</urlset>', '<url><loc>' + playbookUrl + '</loc><lastmod>2026-12-16</lastmod></url></urlset>');
+ }
+
  // These territory lookup routes deliberately carry noindex in the client.
  // Generate an entry point for each actual record, so imaginary territories get a 404.
  const territoryShell = template.replace('</head>', '<meta name="robots" content="noindex"></head>');
