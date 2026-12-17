@@ -150,7 +150,7 @@
     },
     "ogImageAlt": "Editorial illustration. AI-generated scene. A gently sloping walkway with two handrails leads to an open glass entrance. Credit: Industry Army Marketing."
   },
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-16T21:41:01-08:00",
   "mediaSha256": "ebd60950ac74e1e3cfc26db0286b13013ed7d19ea7b8556ce3d876c600c1734a",
   "media": {
@@ -186,5 +186,9 @@
     "approvalInherited": false,
     "sourceCheckRecord": "editorial.json",
     "imageSha256": "ebd60950ac74e1e3cfc26db0286b13013ed7d19ea7b8556ce3d876c600c1734a"
-  }
+  },
+  "verifiedAt": "2026-12-17T06:09:49.741776+00:00",
+  "publishedAt": "2026-12-17T06:08:02.800318+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/service-website-access-route",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/49989293214"
 }
