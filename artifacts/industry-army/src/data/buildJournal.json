@@ -16,6 +16,161 @@
     "contactBusiness": "iam",
     "faqs": [
       {
+        "q": "How many photographs should a workshop send for one explanation?",
+        "a": "Begin with an overall view, a close detail and a comparison when useful. Add another view only if it answers a remaining question."
+      },
+      {
+        "q": "Can a crew member photograph a customer item for the website?",
+        "a": "Confirm the relevant permissions and intended uses first. A shop owned demonstration piece may serve the same purpose."
+      },
+      {
+        "q": "What should accompany the original files?",
+        "a": "Include the photographer, rights record, approved use, subject, relevant feature and any details needed to label the samples accurately."
+      },
+      {
+        "q": "Why photograph two finishes together?",
+        "a": "Consistent lighting and positioning make the visible difference easier to interpret. A physical sample may still be needed for a final choice."
+      },
+      {
+        "q": "Should every picture have a long alternative description?",
+        "a": "Choose the text according to the image’s purpose and the information already available beside it. Decorative images may need an empty alternative."
+      },
+      {
+        "q": "Who decides whether a photograph is ready for the page?",
+        "a": "Have the workshop check the feature, the editor check presentation and the responsible person confirm that the intended use is authorized."
+      }
+    ],
+    "slug": "contractor-crew-photo-shot-list",
+    "title": "A workshop photo shot list a contractor’s crew can actually use",
+    "cardTitle": "Give the crew a useful photo brief",
+    "excerpt": "Three well chosen views of a workshop sample can explain a service better than a camera roll full of almost identical pictures.",
+    "metaDescription": "Plan a short workshop photo session with the crew. Specify the detail, framing, permissions and caption evidence an editor needs for a service page.",
+    "imageAlt": "Editorial illustration. AI-generated scene. A carpenter photographs two colleagues beside a finished workbench. Credit: Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. AI-generated scene. A carpenter photographs two colleagues beside a finished workbench. Credit: Industry Army Marketing.",
+    "richContent": {
+      "intro": "Give the crew one question to answer with photographs, a sample they can use with permission and a short list of views that show the answer. Ask for an overall view, a detail and a comparison where the difference matters. Arrange permission and a place for the originals before anyone starts taking pictures.",
+      "sections": [
+        {
+          "heading": "Turn a vague request for photos into a specific assignment",
+          "paragraphs": [
+            "An office editor at a fictional upholstery business in Richmond needs to explain what customers mean when they ask for matching piping around a cushion. The workshop understands the term immediately. The existing service page shows a complete sofa from across a room. On a phone, the detail someone is trying to identify occupies a few pixels along the edge.",
+            "Instead of asking the crew to get some better content, the editor can ask for photographs that answer one question. Where does the piping sit on a cushion and how does a contrast choice change the look of that edge? This gives everyone a reason to include certain details and leave the rest of the furniture out of the assignment.",
+            "Ask the workshop to choose an example that makes the difference easy to see. Two shop owned sample cushions made in the same fabric with different piping may be available. If the samples also differ in shape or filling, agree on how to explain those differences. A comparison with several variables can accidentally attribute every visible change to the trim.",
+            "Give the assignment a stopping point. Once the team has a clear whole cushion, a useful edge detail and a fair comparison, the editor can decide whether anything is missing. There is little value in sending sixty variations of a nearly identical corner to a colleague who has never handled the sample and cannot tell which feature matters."
+          ]
+        },
+        {
+          "heading": "Settle the permission question before bringing out the phone",
+          "paragraphs": [
+            "Start with what the shop controls. Confirm who owns the samples, who will take the photographs and what the business is authorized to do with the images. A company may have permission to work on a customer’s chair without permission to use it in public advertising. Choose a demonstration piece when the purpose can be met without a client item.",
+            "Decide where the finished photographs are intended to appear. A service guide on the business website, a partner publication and a paid advertisement are different uses that deserve explicit attention in the permission record. If the team has approval for only one use, tell the editor which use that is and keep the limitation attached to the file.",
+            "Look beyond the main subject. A clean cushion on a counter can sit beside a work ticket carrying a surname, an order number and a telephone number. A reflection in a window can show a person who never agreed to appear. Select a clear approved area for the session and inspect what the camera will include around the sample.",
+            "Record any requirements involving the photographer, credit, permitted edits or duration. If the company uses a separately licensed supporting image, keep its original source and actual licence terms. Creative Commons licences vary in what they permit, including commercial reuse and adaptation. An attribution line by itself cannot establish that a particular use is authorized."
+          ]
+        },
+        {
+          "heading": "Write the assignment in the order a crew member will follow it",
+          "paragraphs": [
+            "Begin with the project reference the office and workshop share, the name of the approved sample and the question the page should answer. Include a quick example of the intended use, such as a wide opening photograph with a tighter detail beneath a heading. Mention if the website automatically crops the first image into a square on smaller cards.",
+            "For the first view, ask the photographer to show the entire cushion on a plain surface with enough space around it to preserve all four corners in the expected crop. The visitor should be able to tell which edge the article discusses. A view cropped through the middle of the item may make an excellent texture study and a poor introduction.",
+            "For the second view, request one corner close enough to show the raised line of trim and its relationship to the seam. Include a little of both adjoining faces of the cushion. If the material has a distinctive weave, ask the photographer to check that the camera has focused on the trim rather than the more prominent pattern behind it.",
+            "For the comparison, place the approved samples in the same orientation under similar light. Leave a visible gap if it helps readers separate the pieces. Ask the photographer to record which is which before moving them. The person writing the caption may receive the file hours later with no way to ask which sample was on the left."
+          ]
+        },
+        {
+          "heading": "Choose framing that survives the website layout",
+          "paragraphs": [
+            "Give the crew a screenshot of the empty page layout or an approved previous example. Point out which part of the photograph disappears under the service heading and which part is cut off on the smaller card. A photographer who sees the final shape can leave useful breathing room without guessing what an unfamiliar website theme will do.",
+            "Try one horizontal and one vertical composition if the site genuinely needs both. A horizontal view may suit an introduction where the cushion sits beside explanatory text. A vertical view can bring the corner and seam into a narrow screen together. Preserve the location of the relevant edge even if the empty area around it changes substantially.",
+            "Check the image on the phone immediately after capture. Enlarge the relevant area long enough to confirm the focus, then reduce it to a realistic page size. A detail that survives only when the editor pinches to zoom may need a closer view. A tightly cropped detail that has lost its context may need a second supporting picture.",
+            "Watch for text the site places on top of the image. A dark cushion on one side and a pale surface on the other can make a fixed white heading difficult to read after cropping. Consider keeping headings in a separate text area. This gives the workshop more flexibility to show the material accurately and reduces the burden on the next editor."
+          ]
+        },
+        {
+          "heading": "Preserve what the photograph can honestly show",
+          "paragraphs": [
+            "For a colour or finish comparison, keep the samples together under consistent light where possible. Move an object casting a strong coloured reflection if appropriate. Check that the sample nearest the window has not become much brighter than the other. A contrast caused by illumination can look like a product difference when the final image is viewed without explanation.",
+            "Avoid filters that change the characteristics under discussion. A dramatic effect may make the fabric look more textured or turn a subtle trim into a bold line. Preserve the clean original and ask the workshop to approve the version the website will actually use. That review is especially important when an image has been cropped or processed automatically after upload.",
+            "Write down what the photograph establishes. It can show where a line of piping sits on a particular cushion and how the two samples appear side by side under the photographed conditions. It cannot establish how a colour will look in every home, how long the material will last or whether the same construction is appropriate for another item.",
+            "If a physical sample is the shop’s preferred way to settle a finish decision, explain how customers can view one. Let the photograph help people understand which choice they are making. A confident explanation of the limits of an image can be more useful than an elaborate disclaimer buried at the end of a page full of colour comparisons."
+          ]
+        },
+        {
+          "heading": "Capture the information needed to write a real caption",
+          "paragraphs": [
+            "Ask the person who arranged the samples to supply a few words about the object, the feature, the difference and any relevant limitation. A note saying “blue cushion” tells an editor very little. A note saying the left sample uses the body fabric for the trim and the right sample uses a contrasting fabric supports a specific explanation.",
+            "Confirm the material description with someone who knows the sample record. A picture that appears to show linen could show a blend or a surface designed to imitate it. Use a general term such as upholstery fabric until the product information has been verified. A caption should never turn a visual guess into a product specification.",
+            "For the Richmond shop, a useful caption might say that both workshop samples show piping around the cushion edge, with matching fabric on the left and a contrasting trim on the right. If a crop removes one of the samples, revise the caption at the same time. An accurate description of the original can become wrong after a simple layout change.",
+            "Treat the alternative text as part of the reader’s experience. Consider the purpose of the photograph and the explanation already available beside it. The W3C image decision tree helps distinguish informative, functional and decorative uses. A short description of the relevant difference can help when the image carries information missing from the surrounding text."
+          ]
+        },
+        {
+          "heading": "Hand over the originals in a way the office can trace",
+          "paragraphs": [
+            "Use the company’s approved transfer location and keep the highest useful original quality. A messaging app may create a smaller copy suitable for a quick review but inadequate for an opening photograph. Give the office a way to find the original without having to ask a crew member to search through personal photographs after the project has moved on.",
+            "Name each file by its approved subject and role. A sequence such as cushion overview, cushion corner and cushion comparison is easier for an editor to inspect than three unrelated camera numbers. Keep the original file reference in the internal record if renaming a copy. Avoid customer identities, addresses and other private project details in filenames intended for the web.",
+            "Attach the permission record, photographer credit, date, sample identifier, caption notes and intended use to the handover. Flag any restriction prominently. The company might have an internal permission to review all five pictures and a public licence to use only two. A folder containing both categories needs unmistakable separation before it reaches anyone assembling the public page.",
+            "Have the editor inspect the delivery copy for private information, including embedded location information where relevant. Follow the organization’s approved process for removing unnecessary metadata while preserving required credit and rights information. Store the original under the appropriate access controls. A clean public file and an adequate internal provenance record serve different purposes and both deserve attention."
+          ]
+        },
+        {
+          "heading": "Review the images inside the draft page",
+          "paragraphs": [
+            "Place the photographs in a private preview with the actual headings and body text. Ask someone from reception to answer the original customer question using the page. Can they point to the trim and describe the difference between the two samples? A confident answer based on a prior workshop conversation is less useful than one they can demonstrate from the page.",
+            "Ask a crew member to review the same preview for accuracy. They may notice that the right image has been mirrored, that a sample label was transposed or that a close view shows a different edge treatment from the one the text describes. Give them a simple way to identify the exact image and supply the correction.",
+            "Inspect the finished presentation on a narrow phone, a larger monitor and the small card that links to the article. Check whether any image appears stretched, clipped through the relevant detail or so compressed that the seam disappears. Use a version with the image temporarily unavailable to see whether the explanation still communicates the essential distinction.",
+            "Review the search context with equal care. Google’s image guidance places importance on relevant page content and descriptive information. A photograph of piping belongs beside the explanation of that feature, with an accurate file name and appropriate text. Adding nearby town names or unrelated services to an alternative description makes the experience less useful to the person relying on it."
+          ]
+        },
+        {
+          "heading": "Learn which view saved the next phone call",
+          "paragraphs": [
+            "After the guide has been in use, ask reception which part they refer customers to most often. Perhaps the overall view establishes the location immediately, while the corner view helps when someone confuses a seam with a separate trim. Those observations can improve the next assignment far more than asking the crew for generally more professional photographs.",
+            "Keep a short record of the images the office rejected and the reason. A beautiful close view may have arrived without permission, an important comparison may have lost its labels and a technically sharp image may have failed the mobile crop. Each reason calls for a different change to the next brief or review process.",
+            "When the shop introduces another trim style, revisit the sample record before reusing the old photograph. An illustration of how one cushion was made can remain helpful even if the material leaves the current range. Label it as an example and verify any claim about present availability independently. Replace the image if the old example now suggests the wrong construction.",
+            "The next request to the crew can fit in a few lines. Identify the customer’s question, the approved example, the exact views, the critical detail and the destination for originals and notes. A crew member who knows why the photograph matters can make a much better decision about when to move closer, step back or ask the editor for clarification."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "W3C Web Accessibility Initiative, An alternative text decision tree",
+          "href": "https://www.w3.org/WAI/tutorials/images/decision-tree/"
+        },
+        {
+          "label": "Google Search Central, Image SEO best practices",
+          "href": "https://developers.google.com/search/docs/appearance/google-images"
+        },
+        {
+          "label": "Creative Commons, About CC licences",
+          "href": "https://creativecommons.org/share-your-work/cclicenses/"
+        }
+      ]
+    },
+    "ogImageAlt": "Editorial illustration. AI-generated scene. A carpenter photographs two colleagues beside a finished workbench. Credit: Industry Army Marketing.",
+    "image": "/journal/prepared/contractor-crew-photo-shot-list.jpg",
+    "ogImage": "/journal/prepared/contractor-crew-photo-shot-list.jpg",
+    "publishedAt": "2026-12-17T01:22:29.769710+00:00",
+    "date": "December 16, 2026",
+    "preparedQueueId": "IAM-prepared-contractor-crew-photo-shot-list"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Contractor marketing",
+    "tradeShort": "Contractor marketing",
+    "plural": "contractors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
         "q": "What is a stile on a cabinet door?",
         "a": "On a framed door, a stile is an upright member of the frame. The common single panel example has one on each side."
       },
