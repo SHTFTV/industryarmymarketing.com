@@ -66,12 +66,13 @@ class PreparedCadence(unittest.TestCase):
         self.queue('first', -10800)
         self.assertEqual(release.prepare(self.now), 'first')
         self.queue('first', -10800, 'released')
-        self.assertEqual(release.prepare(self.now + timedelta(seconds=3599, microseconds=999999)), '')
+        self.assertEqual(release.prepare(self.now + timedelta(hours=1)), '')
+        self.assertEqual(release.prepare(self.now + timedelta(hours=4) - timedelta(microseconds=1)), '')
         self.assertEqual(len(release.read(release.JOURNAL)), 1)
-        self.assertEqual(release.prepare(self.now + timedelta(hours=1)), 'second')
+        self.assertEqual(release.prepare(self.now + timedelta(hours=4)), 'second')
         entries = release.read(release.JOURNAL)
         self.assertEqual([p['slug'] for p in entries], ['second', 'first'])
-        self.assertEqual(entries[0]['publishedAt'], (self.now + timedelta(hours=1)).isoformat())
+        self.assertEqual(entries[0]['publishedAt'], (self.now + timedelta(hours=4)).isoformat())
 
     def test_interrupted_verification_has_priority_without_rewriting(self):
         self.queue('in-flight')
@@ -92,14 +93,14 @@ class PreparedCadence(unittest.TestCase):
 
     def test_manual_or_push_never_sleeps_or_runs_early(self):
         self.queue('due')
-        self.history('2026-12-15T22:07:01Z')
+        self.history('2026-12-15T19:07:01Z')
         self.assertEqual(release.prepare(self.now), '')
         self.sleep.assert_not_called()
         self.fetch.assert_not_called()
 
     def test_scheduled_jitter_waits_and_checks_the_clock_again(self):
         self.queue('due')
-        self.history('2026-12-15T22:07:10.432100Z')
+        self.history('2026-12-15T19:07:10.432100Z')
         with patch.object(release, 'datetime', wraps=datetime) as clock:
             clock.now.return_value = self.now + timedelta(seconds=9)
             self.assertEqual(release.prepare(self.now, scheduled=True), '')

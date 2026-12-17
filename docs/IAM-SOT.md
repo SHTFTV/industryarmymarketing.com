@@ -18,7 +18,7 @@ Approved and fully prepared IAM articles with credited images use the
 `iam-prepared-posts.yml` workflow and the Git queue documented in
 [BUILD-JOURNAL.md](BUILD-JOURNAL.md). This lane publishes at most one due
 article per run through the existing Vercel project. The hourly check is at
-minute 07 UTC. Schedule, push and manual runs all require at least 60 minutes
+minute 07 UTC. Schedule, push and manual runs all require at least 240 minutes
 since the latest actual journal publication. Missed slots never accumulate.
 An unresolved release is verified again before the next article is published.
 Keep unpublished reserve material private. Only deliver a reviewed, approved
