@@ -21,7 +21,7 @@ PUBLIC = ROOT / 'artifacts/industry-army/public'
 ORIGIN = 'https://www.industryarmymarketing.com'
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 PT = ZoneInfo('America/Los_Angeles')
-MIN_INTERVAL = timedelta(hours=1)
+MIN_INTERVAL = timedelta(hours=4)
 # Absorb small fluctuations in scheduled start times within the existing job timeout.
 MAX_WAIT = timedelta(seconds=90)
 
@@ -102,7 +102,7 @@ def prepare(now, *, scheduled=False):
             time.sleep(delay.total_seconds())
             now = datetime.now(timezone.utc)
         if now < ready:
-            print(f'Hourly interval active until {ready.isoformat()}', file=sys.stderr)
+            print(f'Four-hour interval active until {ready.isoformat()}', file=sys.stderr)
             return ''
 
     _, path, package = waiting[0]
