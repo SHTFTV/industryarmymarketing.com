@@ -170,6 +170,7 @@ const BlogPost = () => {
   const isoDate = publicationDate(post.date, post.publishedAt);
   const modifiedDate = post.updatedAt ?? isoDate;
   const FALLBACK_OG_IMAGE = "/og-image.jpg";
+  const manuscript = post.richContent ? post.manuscript : undefined;
   const heroImage = post.image && post.image.trim() ? post.image : FALLBACK_OG_IMAGE;
   const renderedHeroImage = heroImage.startsWith("/__l5e/assets-v1/")
     ? `https://www.industryarmymarketing.com${heroImage}`
@@ -306,7 +307,7 @@ const BlogPost = () => {
       },
       datePublished: isoDate,
       dateModified: isoDate,
-      articleSection: post.category,
+      articleSection: manuscript?.category ?? post.category,
       author: {
         "@type": "Organization",
         name: post.authorName || "Industry Army Marketing",
@@ -352,7 +353,7 @@ const BlogPost = () => {
     ...(post.richContent
       ? post.richContent.sections.map((s) => s.heading)
       : sections.map((s) => s.h)),
-    post.faqHeading ?? `Frequently asked: ${post.trade} in ${post.city}`,
+    ...(manuscript ? [] : [post.faqHeading ?? `Frequently asked: ${post.trade} in ${post.city}`]),
   ];
   const faqAnchor = slugifyHeading(tocHeadings[tocHeadings.length - 1]);
 
@@ -419,7 +420,7 @@ const BlogPost = () => {
   return (
     <Layout>
       <Seo
-        title={post.title}
+        title={manuscript?.seoTitle ?? post.title}
         description={post.metaDescription}
         path={`/blog/${post.slug}`}
         type="article"
@@ -429,7 +430,7 @@ const BlogPost = () => {
         publishedTime={post.publishedAt}
         modifiedTime={post.updatedAt ?? post.publishedAt}
         author={post.authorName ?? "Industry Army Marketing — Editorial"}
-        section={post.category}
+        section={manuscript?.category ?? post.category}
       />
       {isRecordRecord && <DisambiguationSchema />}
       {isOpenLetter && <BrandDefenseNoticeSchema pageUrl={articleUrl} />}
@@ -454,7 +455,7 @@ const BlogPost = () => {
           </motion.h1>
 
           <p className="text-muted-foreground text-xs uppercase tracking-widest mb-8">
-            {post.date} · {post.category} · {post.brand} · {readMinutes} min read
+            {post.date} · {manuscript?.category ?? post.category} · {post.brand} · {readMinutes} min read
             {post.updatedAt && <> · Updated <time dateTime={post.updatedAt}>{new Date(post.updatedAt).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/Vancouver" })}</time></>}
           </p>
 
@@ -581,7 +582,12 @@ const BlogPost = () => {
             </figure>
           )}
 
-          {post.slug === "programmatic-search-ai-visibility-vancouver" ? <ProgrammaticSearchArticle slugifyHeading={slugifyHeading} /> : post.slug === "vancouver-seo-aeo-geo" ? <VancouverSeoArticle slugifyHeading={slugifyHeading} /> : <>
+          {manuscript && post.richContent ? (
+            <BlogRichContentView
+              content={post.richContent}
+              afterIntro={<BlogToc headings={tocHeadings} />}
+            />
+          ) : post.slug === "programmatic-search-ai-visibility-vancouver" ? <ProgrammaticSearchArticle slugifyHeading={slugifyHeading} /> : post.slug === "vancouver-seo-aeo-geo" ? <VancouverSeoArticle slugifyHeading={slugifyHeading} /> : <>
           {post.richContent ? (
             <BlogRichContentView
               content={post.richContent}

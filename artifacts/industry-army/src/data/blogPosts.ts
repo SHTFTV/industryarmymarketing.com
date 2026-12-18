@@ -134,6 +134,8 @@ const IMG: Record<string, string> = {
 };
 
 export interface BlogPost {
+  /** Verbatim submissions have their own editorial category, SEO title and closing copy. */
+  manuscript?: { category: string; seoTitle: string };
   /** Source hostname for owner-approved IAM campaign articles only. */
   campaignSite?: string;
   /** Short industry label for the shared IAM campaign enquiry card. */

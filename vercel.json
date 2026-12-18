@@ -68,6 +68,11 @@
   },
   "redirects": [
     {
+      "source": "/journal/electrical-contractors-seo-aeo-geo-eeat",
+      "destination": "/blog/electrical-contractors-seo-aeo-geo-eeat",
+      "permanent": true
+    },
+    {
       "source": "/marketing/snow-removal",
       "destination": "/snow-removal-marketing",
       "permanent": true
