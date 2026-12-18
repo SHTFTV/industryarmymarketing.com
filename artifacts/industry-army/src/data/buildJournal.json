@@ -1,6 +1,208 @@
 [
   {
     "brand": "Industry Army Marketing",
+    "trade": "Mortgage brokerage and lending services",
+    "tradeShort": "Mortgage brokers",
+    "plural": "mortgage brokers",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "International",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "What is EyeSpyR for mortgage brokers?",
+        "a": "EyeSpyR is building an accreditation verification vault that would let mortgage professionals keep original records private and share a dated summary of individual checks. The free checklist and calendar download are available now."
+      },
+      {
+        "q": "Can a borrower check a broker and a brokerage separately?",
+        "a": "Yes, where the local register lists both. Search the individual’s public name and the firm’s legal name. Compare the roles, location and affiliation. Ask the regulator or responsible firm to clarify anything that doesn’t match."
+      },
+      {
+        "q": "Are E&O policy numbers and borrower documents public?",
+        "a": "EyeSpyR’s planned public summary excludes private policy numbers and original files. The checklist is for public business details. Keep mortgage applications, tax returns and bank statements in the brokerage’s approved borrower process."
+      },
+      {
+        "q": "Does paying for an EyeSpyR profile guarantee verified status?",
+        "a": "No. A payment cannot establish that a licence is current, that a firm has insurance for a specific activity or that a lender will approve a loan."
+      },
+      {
+        "q": "Will a public evidence summary get my brokerage recommended by AI?",
+        "a": "No one can guarantee a recommendation. A dated summary and a link to an official source give readers and search tools a way to check a particular claim. Each search or AI service chooses which sources it uses."
+      },
+      {
+        "q": "What happens when a mortgage licence or insurance certificate expires?",
+        "a": "Review the affected record, flag any unresolved renewal and check the replacement with the appropriate source before describing it as current. Automatic monitoring is in development. Your team handles the follow-up today."
+      }
+    ],
+    "slug": "mortgage-brokers-lending-services-accreditation-vault-ai-search-aeo",
+    "title": "Why Mortgage Brokers & Lending Services Need an Accreditation Verification Vault for AI Search, LLMs, and AEO",
+    "cardTitle": "Why Mortgage Brokers & Lending Services Need an Accreditation Verification Vault for AI Search, LLMs, and AEO",
+    "excerpt": "A borrower sees three company names before anyone asks for a tax return. Can your website explain who handles the application, who makes the loan and how to check each one?",
+    "metaDescription": "Help borrowers check a mortgage broker’s licence and brokerage, understand document requests and find reliable answers in AI search. Includes EyeSpyR’s checklist.",
+    "imageAlt": "Editorial illustration. A mortgage broker shows a builder a tablet beside plans for a timber-frame house under construction. AI-generated artwork by Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. A mortgage broker and a builder review information at a home under construction. AI-generated artwork by Industry Army Marketing.",
+    "manuscript": {
+      "seoTitle": "Mortgage Broker Credentials, AI Search & AEO | Industry Army Marketing",
+      "category": "IAM Industry Verticals · Mortgage Brokers & Lending Services"
+    },
+    "richContent": {
+      "intro": "A self-employed carpenter gets a mortgage renewal offer. She asks an AI assistant who handles renewals for people with seasonal income. A broker’s name comes up. His website says he works with 50 lenders. His email signature names a brokerage she’s never heard of. Then a third company’s name appears on the page asking for her tax returns.\n\nShe has one question before she goes any further. **Who exactly am I giving my financial records to?**",
+      "sections": [
+        {
+          "heading": "The question a mortgage calculator can’t answer",
+          "paragraphs": [
+            "A rate calculator gives the carpenter a reason to visit. The next page has to earn her confidence in the people who will handle her application. She should be able to find the broker’s full name, the brokerage responsible for the work and a way to check both before she sends a single document.",
+            "At Industry Army Marketing, that handoff is one reason we’re building [EyeSpyR](https://www.eyespyr.com/evidence-vault), **your accreditation verification vault for LLMs and search engines**. The idea is to let a broker prove a credential once, keep the original private and share a dated account of what someone checked. When a licence, affiliation or insurance certificate changes, the brokerage would update the affected record.",
+            "**Prove it once. Keep it current.** Today, mortgage brokers can build a free checklist and download a calendar event for a review date. EyeSpyR’s private uploads, public evidence summaries and automatic monitoring are in development. The borrower’s application belongs in the brokerage’s approved process. It has no place in a credential vault.",
+            "You can give borrowers a better answer right now. Open your website on a phone and follow the path from a service page to the first request for personal information. Write down every business name you pass along the way. Where did you explain the relationship between them?"
+          ]
+        },
+        {
+          "heading": "Three names on one mortgage application",
+          "paragraphs": [
+            "In our fictional renewal, the carpenter found the broker through a local website he runs under a trading name. He works through a licensed brokerage. A technology provider operates the brokerage’s document portal. All three names make sense to the office staff. The borrower sees three different companies asking for her trust.",
+            "A short explanation beside the document request could save an anxious call. Here’s an example a brokerage could adapt after checking the details with its team.",
+            "> “Your broker will send an invitation through our document portal after your first appointment. The invitation will show the portal provider’s name. You can confirm it by calling our office using the number on our brokerage website. Please leave tax returns and bank statements out of the appointment form.”",
+            "Publish the actual names where the borrower will see them. Give staff a way to confirm a genuine invitation. If the portal provider changes, update the example email, appointment confirmation and instructions on the website together.",
+            "There’s another name the carpenter will want to know. **Who would lend her the money?** The [US Consumer Financial Protection Bureau’s explanation of brokers and lenders](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-lender-and-a-mortgage-broker-en-130/) describes the broker’s role in finding loan options and the lender’s role in making the loan. Some businesses do both. Tell borrowers which role your firm plays in their transaction and who makes the lending decision.",
+            "A public credential check has limits. It can help a borrower identify a firm. It can’t authenticate an email that uses that firm’s logo. The [CFPB’s mortgage closing guidance](https://www.consumerfinance.gov/archive/blog/mortgage-closing-scams-how-protect-yourself-and-your-closing-funds/) explains why buyers should agree on a way to confirm payment instructions with a trusted contact in advance. A useful website tells people whom to call if something unexpected arrives."
+          ]
+        },
+        {
+          "heading": "SEO, AEO and GEO for mortgage brokers",
+          "paragraphs": [
+            "The carpenter’s first search might be “mortgage broker near me.” By the time she speaks to someone, she has a question about the gap between a busy summer and a quiet winter. When she compares two brokerages, she wants to know how each would handle that question.",
+            "| Search approach | What the borrower wants to know | What to put on the page |\n| --- | --- | --- |\n| **SEO** (search engine optimization) | Who handles self-employed mortgage renewals in my area? | Name the service, the area you cover and the broker who takes the first call. |\n| **AEO** (answer engine optimization) | Can I talk to you before I send my tax returns? | Explain what you need for an initial conversation and when you’ll request documents. |\n| **GEO** (generative engine optimization) | How do these two brokers compare for someone who earns most of her income in summer? | Describe how you handle seasonal income, which lenders you consider and where the borrower can check your standing. |",
+            "These questions work whether someone uses Google, ChatGPT, Gemini or Perplexity. A large language model (LLM) with search access may find your page, select part of an answer or draw on a different source altogether. Write each answer so it still makes sense when a reader sees that paragraph on its own.",
+            "Consider “We have access to 50 lenders.” Does the number refer to your entire network? How many of those lenders will consider this type of application in this location? If your agreement with one lender ends, who changes the number on every local page?",
+            "A more useful answer might be, “At the first appointment, we’ll explain which lenders we can approach for a renewal involving seasonal income. We’ll tell you if your current lender is outside our panel and explain what fees could apply before you decide whether to proceed.”",
+            "That gives the borrower something concrete to compare. If you publish a lender count as well, define what you counted, state when you checked it and assign someone to review the figure."
+          ]
+        },
+        {
+          "heading": "Where borrowers can check a mortgage broker",
+          "paragraphs": [
+            "A person searching from another country may recognize the term “mortgage broker” and have no idea which register to use. Put the appropriate lookup beside the person’s name. Explain the search terms, the jurisdiction and the role a borrower should expect to see.",
+            "### United States\n\nThe [CFPB points consumers to NMLS Consumer Access](https://www.consumerfinance.gov/ask-cfpb/is-there-any-way-i-can-check-to-see-if-the-company-or-person-i-contact-is-permitted-to-make-or-broker-mortgage-loans-en-133/) to check a company or individual’s authority to do business in a state. Give borrowers the public name or NMLS identifier for the person handling the loan and the company name. A borrower comparing two offices of the same brand should be able to identify the one handling the property in question.",
+            "### Canada\n\nChoose the regulator for the relevant province. In British Columbia, [BCFSA’s mortgage broker search](https://www.bcfsa.ca/public-resources/mortgage-brokers/find-mortgage-broker) distinguishes the individual broker from the brokerage and explains what a principal broker does. In Alberta, [RECA ProCheck](https://procheck.reca.ca/find-professional/) gives consumers a way to look up a professional. A website that serves both provinces should tell readers which team handles each enquiry.",
+            "### United Kingdom\n\nThe [Financial Conduct Authority’s guide to checking a firm or individual](https://www.fca.org.uk/consumers/how-check-firm-individual-authorised) explains how to review permissions. If the firm is an appointed representative, identify its principal. A borrower can ask the principal to confirm which activities the representative can carry out. Include the firm’s public contact route so the borrower can compare it with the details in a message.",
+            "### Australia\n\n[Moneysmart’s guide to using a mortgage broker](https://moneysmart.gov.au/home-loans/using-a-mortgage-broker) directs borrowers to ASIC’s professional registers. The Credit Licensee and Credit Representative lists answer different questions. Explain which one the borrower should use and give the relevant name. Then explain how the broker gets paid and how the borrower can ask which lenders the broker considered.",
+            "These are starting points. Commercial property, private lending and residential mortgages can raise different questions. If the official record leaves the scope unclear, ask the regulator or the responsible firm before describing that service as covered."
+          ]
+        },
+        {
+          "heading": "What belongs in an accreditation verification vault?",
+          "paragraphs": [
+            "Think of the last time a referral partner asked your office for proof of insurance. Who had the current certificate? Did the PDF name the brokerage or its parent company? Did the date on the copy in your inbox match the one the office manager had on file?",
+            "EyeSpyR’s planned vault would keep the source records private. An approved public summary would give the reader the holder’s name, the issuer or source, the scope of the check, the date and the result. The underlying certificate, signatures, private correspondence and policy numbers would stay out of that summary.",
+            "Here’s how the carpenter’s broker might organize the evidence. This example is fictional and illustrates separate checks a brokerage could record internally today.",
+            "| Record | What the reviewer saw | What the borrower could learn |\n| --- | --- | --- |\n| Broker licence | Individual entry on the local regulator’s register, checked December 14 | The named person appeared in the stated licence category on that date. |\n| Brokerage affiliation | Official entry and brokerage roster matched on December 14 | The broker worked through the named brokerage when checked. |\n| Errors and omissions insurance | Certificate naming the brokerage, reviewed December 15, with a January 31 end date | The reviewer saw evidence for the stated term. Confirmation of a newly added activity is pending. |\n| Seasonal-income renewals | A service description supplied by the broker | The broker offers this service. The regulator hasn’t assessed the broker’s success with these files as part of this check. |",
+            "The broker’s licence and insurance answer separate questions. In British Columbia, for example, [BCFSA’s insurance requirements for mortgage brokerages](https://www.bcfsa.ca/regulatory-statement/mortgage-brokerage-insurance-requirements) address coverage for the categories of mortgage services the brokerage is licensed to provide. That makes the activity worth checking alongside the date. Requirements elsewhere can differ.",
+            "Imagine a referral partner asks whether the brokerage can handle a new kind of transaction. The office can reuse the current identity record. It still needs to settle the open question about insurance scope. An honest “awaiting confirmation” tells the partner exactly what’s missing."
+          ]
+        },
+        {
+          "heading": "A renewal date is only half the job",
+          "paragraphs": [
+            "On January 10, the office manager receives a proposal for the next insurance term. She records that the proposal arrived, leaves the existing certificate’s end date in place and assigns a colleague to follow up with the insurer. Every reminder needs a person responsible for acting on it.",
+            "On January 25, a replacement certificate arrives. The brokerage has changed its legal name since last year. The old name appears on the new document. A calendar alert has done its job, but the office still has a question for the insurer. Ask for confirmation of the insured entity and the activities covered before updating the public statement.",
+            "If January 31 passes without satisfactory evidence, describe what you know. The term shown on the previous certificate has ended. The replacement remains under review. An expired document alone can’t establish whether the firm has a current policy. Keep those two facts separate and escalate the unresolved question to the person responsible for the brokerage’s compliance.",
+            "Some changes have no advance warning. A broker leaves, a lender ends a relationship or an insurer reports a cancellation. Give the person who receives that notice a short list of places to check, including broker biographies, enquiry forms, referral pages and automated email signatures. A scheduled annual review would miss months of outdated information.",
+            "Our [financial advisor guide](https://www.industryarmymarketing.com/blog/financial-advisors-accreditation-vault-ai-search-aeo) covers a related problem when a professional changes firms. For a mortgage office, add one more check. Find out who receives a document invitation sent from an old appointment link."
+          ]
+        },
+        {
+          "heading": "Making a mortgage page trustworthy for AI search",
+          "paragraphs": [
+            "Mortgage information can affect a household’s financial stability. In [Google’s guidance on helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), subjects with consequences like these fall under Your Money or Your Life (YMYL). Google describes experience, expertise, authoritativeness and trustworthiness (E-E-A-T) as useful qualities to assess. A brokerage can apply each one to a construction mortgage page.",
+            "- **Experience.** Walk the reader through a fictional build. The foundation is complete, the builder has sent an invoice and the borrower wants to know whom to call about the next advance.\n- **Expertise.** Have the broker who handles construction files explain what they would ask the lender about inspections, documentation and timing. Name the person who reviewed the explanation.\n- **Authoritativeness.** Link the broker’s biography to the responsible firm and the relevant licence lookup. Attribute any lender-specific requirements to a current source that readers can check.\n- **Trustworthiness.** Explain what the broker can arrange and who decides whether to release funds. Avoid promising that an advance will arrive on the day the builder sends the invoice.",
+            "For the technical team, start with the relationship between the person and the firm. In Schema.org structured data, [worksFor](https://schema.org/worksFor) can connect a person to the organization they work for. Reserve [sameAs](https://schema.org/sameAs) for another page that clearly identifies the same person or business. An entire licensing directory can help a reader search, but its home page identifies no individual broker.",
+            "Use [hasCredential](https://schema.org/hasCredential) for an appropriate credential held by the person or organization you describe. Keep the firm’s insurance record separate from the broker’s professional qualifications. Compare the visible facts with the JSON-LD your website generates after any staff change. A page editor can replace a name while the template continues to describe the previous employee.",
+            "[Google’s guidance on AI search features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says there’s no special markup required for these features. Publishing accurate information in readable text helps a borrower check your work even if a search engine never quotes you."
+          ]
+        },
+        {
+          "heading": "A practical publishing plan for your brokerage",
+          "paragraphs": [
+            "Choose three services your team actually handles, such as self-employed renewals, construction mortgages and commercial property financing. Ask the person responsible for each service to write down the first question a borrower asks and the last question they need answered before agreeing to proceed.",
+            "For the carpenter, the first question was about sharing tax returns. The last might be, “What happens if I stay with my current lender?” An answer that explains whether you can work with that lender, how you charge for work already done and who the borrower should contact next is more useful than another invitation to request a quote.",
+            "Give each page a named owner and a review trigger. The person maintaining the lender list should hear when an agreement changes. The person maintaining the staff directory should hear when a broker moves. The person sending document invitations should know who approves a change of portal.",
+            "Finally, test the complete journey with a colleague who has never worked in your mortgage department. Ask them to find the responsible brokerage, confirm the broker’s name and explain where they would send a sensitive document. Stop before they enter any personal details. Write down the first point where they have to guess. Fix that part first."
+          ]
+        },
+        {
+          "heading": "Frequently asked questions",
+          "paragraphs": [
+            "### What is EyeSpyR for mortgage brokers?\n\nEyeSpyR is building an accreditation verification vault that would let mortgage professionals keep original records private and share a dated summary of individual checks. The free checklist and calendar download are available now.",
+            "### Can a borrower check a broker and a brokerage separately?\n\nYes, where the local register lists both. Search the individual’s public name and the firm’s legal name. Compare the roles, location and affiliation. Ask the regulator or responsible firm to clarify anything that doesn’t match.",
+            "### Are E&O policy numbers and borrower documents public?\n\nEyeSpyR’s planned public summary excludes private policy numbers and original files. The checklist is for public business details. Keep mortgage applications, tax returns and bank statements in the brokerage’s approved borrower process.",
+            "### Does paying for an EyeSpyR profile guarantee verified status?\n\nNo. A payment cannot establish that a licence is current, that a firm has insurance for a specific activity or that a lender will approve a loan.",
+            "### Will a public evidence summary get my brokerage recommended by AI?\n\nNo one can guarantee a recommendation. A dated summary and a link to an official source give readers and search tools a way to check a particular claim. Each search or AI service chooses which sources it uses.",
+            "### What happens when a mortgage licence or insurance certificate expires?\n\nReview the affected record, flag any unresolved renewal and check the replacement with the appropriate source before describing it as current. Automatic monitoring is in development. Your team handles the follow-up today."
+          ]
+        },
+        {
+          "heading": "Start with the document borrowers ask about most",
+          "paragraphs": [
+            "[Open EyeSpyR’s free checklist](https://www.eyespyr.com/verify-business#free-checklist) and select **Mortgage brokers & lending services**. Add your location and three service phrases. Download a review event, import it into your calendar and give a colleague responsibility for following up if you’re away.",
+            "Then look at the first invitation your office sends a borrower. Can they tell who’s asking for their records and how to check? Put that answer right beside the link."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "US Consumer Financial Protection Bureau’s explanation of brokers and lenders",
+          "href": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-lender-and-a-mortgage-broker-en-130/"
+        },
+        {
+          "label": "CFPB points consumers to NMLS Consumer Access",
+          "href": "https://www.consumerfinance.gov/ask-cfpb/is-there-any-way-i-can-check-to-see-if-the-company-or-person-i-contact-is-permitted-to-make-or-broker-mortgage-loans-en-133/"
+        },
+        {
+          "label": "BCFSA’s mortgage broker search",
+          "href": "https://www.bcfsa.ca/public-resources/mortgage-brokers/find-mortgage-broker"
+        },
+        {
+          "label": "RECA ProCheck",
+          "href": "https://procheck.reca.ca/find-professional/"
+        },
+        {
+          "label": "Financial Conduct Authority’s guide to checking a firm or individual",
+          "href": "https://www.fca.org.uk/consumers/how-check-firm-individual-authorised"
+        },
+        {
+          "label": "Moneysmart’s guide to using a mortgage broker",
+          "href": "https://moneysmart.gov.au/home-loans/using-a-mortgage-broker"
+        },
+        {
+          "label": "BCFSA’s insurance requirements for mortgage brokerages",
+          "href": "https://www.bcfsa.ca/regulatory-statement/mortgage-brokerage-insurance-requirements"
+        },
+        {
+          "label": "Google’s guidance on helpful content",
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "Google’s guidance on AI search features",
+          "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        }
+      ]
+    },
+    "image": "/journal/prepared/mortgage-brokers-lending-services-accreditation-vault-ai-search-aeo.jpg",
+    "ogImage": "/journal/prepared/mortgage-brokers-lending-services-accreditation-vault-ai-search-aeo.jpg",
+    "ogImageAlt": "Editorial illustration. A mortgage broker shows a builder a tablet beside plans for a timber-frame house under construction. AI-generated artwork by Industry Army Marketing.",
+    "publishedAt": "2026-12-18T20:14:31.228717+00:00",
+    "date": "December 18, 2026",
+    "preparedQueueId": "iam-20261218-mortgage-brokers-lending-services"
+  },
+  {
+    "brand": "Industry Army Marketing",
     "trade": "Financial advice and wealth management",
     "tradeShort": "Financial advisors",
     "plural": "financial advisors",
