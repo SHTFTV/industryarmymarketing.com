@@ -1,6 +1,161 @@
 [
   {
     "brand": "Industry Army Marketing",
+    "trade": "Financial advice and wealth management",
+    "tradeShort": "Financial advisors",
+    "plural": "financial advisors",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "International",
+    "province": "",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "authorName": "Industry Army Marketing Editorial",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "What is EyeSpyR for financial advisors?",
+        "a": "EyeSpyR is an accreditation verification vault in development. The goal is to let advisors keep private records on file and share a dated summary of individual checks with clients, search engines and AI assistants. The free checklist and calendar download are available now."
+      },
+      {
+        "q": "Are my compliance documents or E&O policy numbers exposed publicly?",
+        "a": "The planned public summary excludes original documents and private policy numbers. Today’s checklist uses public business details only. Keep sensitive records in your firm’s approved private system and leave them out of the form and email."
+      },
+      {
+        "q": "Does paying for an EyeSpyR profile guarantee verified status?",
+        "a": "No. Each credential needs its own evidence and review. Receiving a document, reviewing it and confirming a fact with the issuing body are different steps. A fee cannot change the outcome of a check."
+      },
+      {
+        "q": "Will this help my practice appear in ChatGPT, Perplexity, Gemini or Google AI Overviews?",
+        "a": "A clear biography and links to official sources make your claims easier to check and quote accurately. Each search or AI service decides what to retrieve and cite. No practice can buy a guaranteed recommendation through EyeSpyR."
+      },
+      {
+        "q": "What happens when a designation, licence or insurance certificate expires?",
+        "a": "Flag the expired evidence, confirm the renewal with the relevant source and update only the affected record. EyeSpyR’s automatic monitoring is in development. Your practice is responsible for following up on calendar reminders and reported changes today."
+      }
+    ],
+    "slug": "financial-advisors-accreditation-vault-ai-search-aeo",
+    "title": "Why Financial Advisors Need an Accreditation Verification Vault for AI Search, LLMs, and AEO",
+    "cardTitle": "Why Financial Advisors Need an Accreditation Verification Vault for AI Search, LLMs, and AEO",
+    "excerpt": "Can a prospective client match the name on your website to the right person on a public register? See how to make credentials easy to check while keeping private documents off the web.",
+    "metaDescription": "How financial advisors can make credentials easier to check in AI search, keep E&O records private and plan renewals with EyeSpyR’s free checklist.",
+    "imageAlt": "Editorial illustration. A financial advisor shows a business owner a credential summary on a tablet beside a closed vault. AI-generated artwork by Industry Army Marketing.",
+    "imageCaption": "Editorial illustration. An advisor walks a business owner through a credential summary. AI-generated artwork by Industry Army Marketing.",
+    "ogImageAlt": "Editorial illustration. A financial advisor shows a business owner a credential summary on a tablet beside a closed vault. AI-generated artwork by Industry Army Marketing.",
+    "image": "/journal/prepared/financial-advisors-accreditation-vault-ai-search-aeo.jpg",
+    "ogImage": "/journal/prepared/financial-advisors-accreditation-vault-ai-search-aeo-share.jpg",
+    "publishedAt": "2026-12-18T16:04:49Z",
+    "date": "December 18, 2026",
+    "manuscript": {
+      "seoTitle": "Financial Advisor Credentials, AI Search & AEO | Industry Army Marketing",
+      "category": "IAM Industry Verticals · Financial Advisors"
+    },
+    "richContent": {
+      "intro": "A business owner is six months away from selling her company. She asks an AI assistant to find a financial advisor who helps founders plan retirement. It gives her three names. She opens the first advisor’s website, finds a different firm on the public register and wonders, **“Am I looking at the right person?”**\n\nThat’s why we’re building [EyeSpyR](https://www.eyespyr.com/evidence-vault), **your accreditation verification vault for LLMs and search engines**. The idea is simple. **Prove it once. Keep it current.** Keep the original documents private and give each new prospect a dated summary they can check for themselves.",
+      "sections": [
+        {
+          "heading": "What a prospective client needs to see",
+          "paragraphs": [
+            "The owner has read the advisor’s biography. She knows he works with entrepreneurs and has an office nearby. What she needs now is a way to connect the name on that page to the person who would advise her, the firm responsible for the work and the services she’s asking about.",
+            "A useful biography might say, “I help owners work out how much income they’ll need after selling their business. I prepare the retirement income plan and work with your accountant on the tax assumptions. You’ll find me on the register under my full name below.” Follow that with the relevant firm, jurisdiction and a link to the official record.",
+            "That small change saves a prospective client a phone call. It also gives a search engine or a large language model (LLM) a clear statement to quote if it retrieves the page. The advisor can explain the work in their own words. The client can check the registration independently.",
+            "**Where EyeSpyR stands today.** Industry Army Marketing is developing the vault. Financial advisors can already [build a free checklist and download a calendar event](https://www.eyespyr.com/verify-business#free-checklist). Private uploads, public evidence summaries and automatic monitoring are still in development. You can put the rest of this guide to work on your own website now."
+          ]
+        },
+        {
+          "heading": "How SEO, AEO and GEO work for financial advisors",
+          "paragraphs": [
+            "Think about how the owner’s search changes as she gets closer to booking a meeting. She might start on Google with “financial advisor near me,” ask ChatGPT, Perplexity or Gemini for help comparing firms, then search an advisor’s full name and a professional designation. A Google AI Overview might answer part of the question along the way.",
+            "| Approach | What the owner asks | What your practice can publish |\n| --- | --- | --- |\n| **SEO** (search engine optimization) | Who helps owners plan retirement in my city? | A service page that names the team, the location and the work clients can expect. |\n| **AEO** (answer engine optimization) | What will I have after the first meeting? | A direct answer explaining the deliverable, the fee and what the client should bring. |\n| **GEO** (generative engine optimization) | Which firms work with owners before a sale, and where can I check their credentials? | A named advisor, a specific example of the work and links to the relevant independent records. |",
+            "Those are three ways to look at the same client journey. One well-written advisor page can serve all three. Write the answer once, put it next to the person responsible for the work and give readers a source they can follow.",
+            "How common is this approach? In [Kitces Research’s 2026 advisor marketing study, page 95](https://www.kitces.com/wp-content/uploads/2026/08/Kitces-Research-Study-Advisor-Marketing-2026.pdf#page=95), 9.5% of the US advisory practices surveyed reported using AEO as a marketing tactic. That tells us roughly one in ten respondents were trying it. The survey can’t tell you how many clients will find your practice through an AI answer.",
+            "A better starting point for your own firm is the last five questions people asked before booking a call. If three people asked whether you can work with their existing accountant, put the answer on the service page. Explain who prepares the projections, who checks tax assumptions and what happens if the two professionals disagree."
+          ]
+        },
+        {
+          "heading": "Why financial advice deserves closer scrutiny",
+          "paragraphs": [
+            "A newly divorced parent asking how to divide household expenses and a retiree asking how to draw an income from savings may make consequential decisions based on what they read. Google calls topics that can significantly affect someone’s financial stability **Your Money or Your Life (YMYL)**.",
+            "[Google’s people-first content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) describes experience, expertise, authoritativeness and trustworthiness (E-E-A-T). Google gives particular weight to signals of trust on sensitive topics. E-E-A-T is a useful editorial test, with no single score an advisor can purchase or add to a website.",
+            "- **Experience.** Show what happens in a planning engagement. An illustrative timeline for the year before a business sale can explain your process without identifying a client or disclosing a portfolio.\n- **Expertise.** Name the person who wrote or reviewed the material. Spell out the qualification relevant to that subject and link to the body that awards it where a public lookup is available.\n- **Authoritativeness.** Make the relationship between the advisor, the practice and the registered firm easy to trace. A link from the firm’s team page can resolve a name change that a dozen directory listings repeat incorrectly.\n- **Trustworthiness.** Explain how the advisor is paid, where they work, which services they offer and when a separate professional takes over. Give the reader a way to flag an error.",
+            "The same care belongs in your publishing process. In Canada, for example, section 1.5 of [CIRO’s 2026 Compliance Report](https://www.ciro.ca/newsroom/publications/ciro-compliance-report-2026-helping-dealers-compliance) discusses how the regulator will examine dealers’ controls over AI used in operations. That’s a question of supervision. Search visibility is a separate marketing question. If an AI tool drafts a biography, have someone who knows the practice compare every title, territory and credential with the original record before the page goes live."
+          ]
+        },
+        {
+          "heading": "Where clients can check an advisor’s credentials",
+          "paragraphs": [
+            "Start with the work the client is asking you to do and the jurisdiction in which you would do it. The right starting point for an investment adviser in the United States may be quite different from the one for a financial planner in Australia. Even the spelling of “advisor” changes across official registers.",
+            "| Market | Where to start | What to compare |\n| --- | --- | --- |\n| United States | [SEC Investment Adviser Public Disclosure](https://adviserinfo.sec.gov/) and [FINRA BrokerCheck](https://brokercheck.finra.org/) | Look up the individual and the firm. Check which role applies to the service in question, especially when the person works in more than one capacity. |\n| Canada | [CSA National Registration Search](https://info.securities-administrators.ca/nrsmobile/nrssearch.aspx?lang=EN) and [CIRO AdvisorReport](https://www.ciro.ca/office-investor/know-your-advisor-advisor-report) | Compare the province or territory, category and firm. CIRO makes AdvisorReports available for advisors currently approved with an investment dealer. |\n| United Kingdom | [Financial Conduct Authority guidance and lookup tools](https://www.fca.org.uk/consumers/how-check-firm-individual-authorised) | Match the firm’s registered and trading names, contact details and permissions to the specific service being offered. |\n| Australia | [Moneysmart’s Financial Advisers Register guide](https://moneysmart.gov.au/financial-advice/financial-advisers-register) | Match the adviser, licensee and types of products the adviser can advise on. Moneysmart explains who supplies the information. |",
+            "Where a register doesn’t give you a permanent link to the individual, make the search reproducible. Give the reader the exact public name to enter, the firm to look for and any public identifier that narrows the result. Try your own instructions in a fresh browser window. A saved search that works only while you’re signed in won’t help a prospect.",
+            "If the record and the biography disagree, find out why before you repeat the claim. An advisor may use a middle name professionally or have recently changed firms. A missing result in a register that covers only certain roles leaves a question open. Check the scope of the register and contact the relevant body if the discrepancy remains."
+          ]
+        },
+        {
+          "heading": "Inside the accreditation verification vault",
+          "paragraphs": [
+            "Today a practice might send the same certificate to a referral partner in March, look it up again for a platform review in June and ask the office manager for it a third time in September. In October the certificate renews. Now there are three old copies in circulation and no easy way to tell who is relying on them.",
+            "The idea behind EyeSpyR is to keep one private record for each piece of evidence and let the business share an approved summary while that evidence is current. When one item changes, update that item. A client or partner who needs an original for a separate review can still request it through the appropriate private channel.",
+            "### What stays private\n\nA practice’s working file might include business registration documents, firm affiliation confirmations, designation renewal letters and errors and omissions (E&O) insurance certificates. Some markets use the term professional indemnity insurance. Keep policy numbers, signatures, private correspondence and the underlying documents out of the public biography. Leave client files out of the credential review altogether.",
+            "### What a public summary would show\n\nEach entry would identify the holder, the source or issuing body, the precise scope of the check, its status and the date someone performed it. A separate field would show the expiry or next review date when one applies. Here’s a fictional example of how three entries for one practice could look on December 18, 2026.",
+            "| Evidence | Source and scope | Status on December 18 |\n| --- | --- | --- |\n| Individual registration | Example Securities Register, individual entry for Region A and the named firm | Source checked December 16. Recheck if the advisor changes firms. |\n| Professional designation | Example Planning Institute, membership renewal for the individual | Renewal supplied December 17. Awaiting confirmation from the institute. |\n| E&O insurance | Example Insurer, certificate naming the practice for the stated term | Certificate reviewed December 12. Term ends December 31. Individual scope unresolved. |",
+            "The first entry tells the reader someone compared a registration with a named source. The second tells them a renewal document arrived. The third leaves a real question for the firm to resolve. Does the certificate extend to this advisor and the work the client has requested?",
+            "A single green checkmark would hide all three distinctions. Payment for a listing can’t supply a missing answer. Even a completed source check says nothing about investment performance or whether a particular advisor suits the client."
+          ]
+        },
+        {
+          "heading": "What happens when a certificate expires or a firm changes",
+          "paragraphs": [
+            "Take the December 31 certificate in the example. On December 18 the office manager requests an updated certificate from the broker and records who will follow up. On December 22 the broker sends a renewal proposal. The manager still needs evidence of the new term. The proposal alone doesn’t establish that coverage renewed.",
+            "If January 1 arrives without that evidence, the old certificate’s documented term has ended. A careful public description would say, “Previous certificate expired December 31. Renewal unconfirmed.” That wording tells a reader exactly what the practice can establish. Whether a replacement policy exists is a separate question for the broker or insurer.",
+            "When the replacement arrives, compare the named insured, effective dates, work described and any relevant limitations. Record who performed that review and when. If the new evidence answers the open question, update the insurance entry. Leave the registration and professional designation check dates alone.",
+            "An expiry date only covers changes you can predict. An advisor can move firms midyear. A policy can be cancelled early. A designation body can require requalification. Give someone responsibility for reviewing reported changes as soon as the practice learns of them, even if the next scheduled review is months away.",
+            "This is the monitoring EyeSpyR is designed to support. For now, use your own calendar and assign a backup person for overdue reviews. The [EyeSpyR guide to broker credentials, E&O and professional indemnity](https://www.eyespyr.com/insurance-brokers) goes deeper into the questions to ask about insurance evidence."
+          ]
+        },
+        {
+          "heading": "How to make the evidence readable by people and machines",
+          "paragraphs": [
+            "First, give each advisor a stable biography page. Put the person’s full name, the practice’s trading name and the registered firm’s legal name in separate fields. A sentence explaining how the three fit together helps a client who has opened a register in the next tab.",
+            "Next, ask your web developer to compare the visible page with its structured data. JSON-LD is a way to label information on a page so software can interpret the relationships. A developer can describe the advisor as a Person and link that person to the organization they work for.",
+            "Use [Schema.org’s sameAs property](https://schema.org/sameAs) only for a URL that unambiguously identifies the same person or organization. A firm’s homepage may be an excellent link in an advisor’s employment history. It would be a misleading identity link for the individual.",
+            "For an appropriate professional qualification, [hasCredential](https://schema.org/hasCredential) can connect its holder to an EducationalOccupationalCredential record. Keep the practice’s insurance certificate separate. A website edit date records when a page changed. A credential check date records when someone examined the source. Neither date can stand in for the other.",
+            "Finally, keep the limits of the evidence visible. “I specialize in retirement income planning for business owners” is the advisor’s description of their work. A registration entry can support a statement about their registration. It cannot establish how many founders they’ve helped.",
+            "[Google’s guidance on generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says no special schema is required to appear in those features. Follow the [structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) and make the useful facts available in ordinary page text. No markup guarantees an AI citation, a ranking or a recommendation."
+          ]
+        },
+        {
+          "heading": "A practical update for your advisor page",
+          "paragraphs": [
+            "### Write a short introduction\n\nWrite your full name, firm, client group and location. Now describe one thing you’ll do for a client. For example, “Before you agree on a sale date, I’ll prepare two retirement income projections so you can see what changes if you stay another year.” Read it aloud. If a new client would still have to ask what you do, replace a broad term with a concrete deliverable.",
+            "### Choose three service phrases you can explain\n\nA practice working with founders might choose “pre-sale retirement planning,” “retirement income projections” and “pension options after a business sale.” For each phrase, give one example of the decision a client brings to the meeting, the work you perform and what the client takes home. Use only services your team actually offers in that market.",
+            "### Answer the questions people ask before they book\n\n- **How are you paid?** Explain who pays the firm, how the fee is calculated and what the quoted service includes. Tell readers where to find the current fee schedule or request a written estimate.\n- **Can you advise me where I live?** List the relevant jurisdictions beside the service and name the person or firm responsible. Explain how someone moving across a border can confirm whether the relationship can continue.\n- **How can I check your standing?** Give the official lookup, the public name to search and the firm the reader should expect to find. Explain who to contact if those details differ.",
+            "### Test the page with someone outside the practice\n\nSend a colleague the biography and ask them to find the advisor’s official record without help. Then ask them to explain which services they could hire that advisor for and which credentials still need checking. Watch where they hesitate. That’s the sentence, link or missing detail to fix first."
+          ]
+        },
+        {
+          "heading": "Frequently asked questions",
+          "paragraphs": [
+            "### What is EyeSpyR for financial advisors?\n\nEyeSpyR is an accreditation verification vault in development. The goal is to let advisors keep private records on file and share a dated summary of individual checks with clients, search engines and AI assistants. The free checklist and calendar download are available now.",
+            "### Are my compliance documents or E&O policy numbers exposed publicly?\n\nThe planned public summary excludes original documents and private policy numbers. Today’s checklist uses public business details only. Keep sensitive records in your firm’s approved private system and leave them out of the form and email.",
+            "### Does paying for an EyeSpyR profile guarantee verified status?\n\nNo. Each credential needs its own evidence and review. Receiving a document, reviewing it and confirming a fact with the issuing body are different steps. A fee cannot change the outcome of a check.",
+            "### Will this help my practice appear in ChatGPT, Perplexity, Gemini or Google AI Overviews?\n\nA clear biography and links to official sources make your claims easier to check and quote accurately. Each search or AI service decides what to retrieve and cite. No practice can buy a guaranteed recommendation through EyeSpyR.",
+            "### What happens when a designation, licence or insurance certificate expires?\n\nFlag the expired evidence, confirm the renewal with the relevant source and update only the affected record. EyeSpyR’s automatic monitoring is in development. Your practice is responsible for following up on calendar reminders and reported changes today."
+          ]
+        },
+        {
+          "heading": "Start with the next renewal",
+          "paragraphs": [
+            "[Open the free EyeSpyR checklist](https://www.eyespyr.com/verify-business#free-checklist) and choose **Financial advisors & financial planners**. Select your location, add your three service phrases and download a calendar event for the next review. Import it into your calendar and set an alert early enough to chase a missing renewal.",
+            "Then open your biography as if you were the owner selling her business. Can you get from the name on the page to the right person at the right firm? Give her that link before she has to ask."
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "brand": "Industry Army Marketing",
     "trade": "Electrical contracting",
     "tradeShort": "Electrical contractors",
     "plural": "electrical contractors",
