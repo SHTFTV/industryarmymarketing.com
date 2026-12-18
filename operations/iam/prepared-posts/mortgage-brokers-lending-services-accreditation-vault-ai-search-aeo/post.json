@@ -1,6 +1,6 @@
 {
   "id": "iam-20261218-mortgage-brokers-lending-services",
-  "status": "approved",
+  "status": "released",
   "releaseAt": "2026-12-18T12:05:00-08:00",
   "mediaSha256": "2af8ceab5bc7686d2c777a933451e80b1809ac427b7115bcd97e40a6047a35bc",
   "article": {
@@ -198,5 +198,9 @@
         }
       ]
     }
-  }
+  },
+  "verifiedAt": "2026-12-18T20:19:05.883070+00:00",
+  "publishedAt": "2026-12-18T20:14:31.228717+00:00",
+  "publicUrl": "https://www.industryarmymarketing.com/blog/mortgage-brokers-lending-services-accreditation-vault-ai-search-aeo",
+  "runUrl": "https://github.com/SHTFTV/industryarmymarketing.com/actions/runs/50378525978"
 }
