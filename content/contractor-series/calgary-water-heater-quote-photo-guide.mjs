@@ -1,0 +1,71 @@
+export default {
+  "slug": "calgary-water-heater-quote-photo-guide",
+  "title": "What a Calgary plumbing website should ask before quoting a water heater",
+  "excerpt": "Three optional photos can make a replacement enquiry easier to assess. Here’s how to request them without turning the homeowner into a technician.",
+  "trade": "Plumbing",
+  "plural": "plumbers",
+  "city": "Calgary",
+  "province": "AB",
+  "imageAlt": "Installer checking doorway clearance beside a hot water tank",
+  "sources": [
+    {
+      "href": "https://www.w3.org/WAI/tutorials/forms/",
+      "label": "W3C Web Accessibility Initiative forms tutorial"
+    },
+    {
+      "href": "https://www.w3.org/WAI/tutorials/forms/labels/",
+      "label": "W3C Web Accessibility Initiative on labelling controls"
+    },
+    {
+      "href": "https://developers.google.com/search/docs/appearance/google-images",
+      "label": "Google Search Central on image SEO"
+    }
+  ],
+  "body": [
+    "“I have a forty gallon tank. What does a new one cost?” The person asking may be holding a phone in a basement in Calgary, looking at an appliance they last thought about when they bought the house. The person reading the message may be trying to decide whether a replacement can be discussed by phone or needs a visit. Both want a useful answer. Neither benefits from a form that asks the homeowner to identify every part of the installation.",
+    "A replacement page should request a small amount of useful context and make it possible to continue without photographs. One picture of the accessible product label, a wider view of the room and a view of the route to the door can help a plumber decide what to ask next. Put those requests beside examples and let the office explain what remains to be assessed.",
+    "This is an editorial design for a planned replacement enquiry. It assumes a contractor who reviews photos before calling back. It gives no instructions for servicing equipment, determining installation suitability or handling an emergency.",
+    "## Listen to the first three minutes of the sales call",
+    "Sit down with the person who answers planned replacement requests. Ask them to describe three recent conversations without identifying the households. Which detail changed the next step in each conversation? A model designation may have resolved a question about the existing unit. A finished basement may have prompted an access discussion. A rental property may have required contact with the person authorized to approve the work.",
+    "Make two columns on a page. Put facts a homeowner can readily provide on the left. Put decisions that require the contractor on the right. “The equipment is in a basement utility room” belongs on the left. “A proposed replacement will fit and can be installed for the advertised amount” belongs on the right. That distinction should survive every round of editing.",
+    "Ask the office what it does with a photo once it arrives. If nobody opens attachments until after a service visit is booked, an upload field above the phone number creates work for the customer without speeding up the first conversation. The simplest improvement may be a sentence explaining that the coordinator will request photos after the first call.",
+    "A small business can test the idea before changing its website. Have the coordinator use the proposed photo descriptions in a few ordinary conversations. Note the words homeowners ask them to explain. Those are the phrases to rewrite before paying for design or development.",
+    "## Photograph one gives the office a reference point",
+    "The first request could read, “If the label is already visible, a clear picture of the manufacturer and model helps us identify what you have. You can also type the model if you prefer. Leave this blank if you cannot see it.”",
+    "There is a reason to name the information the office wants. A tank may carry a service sticker, a handwritten installation date, a brand badge and several labels. A picture of the company that serviced it ten years ago may tell an interesting story without identifying the equipment. A simple annotated illustration showing a fictional manufacturer and model field can help someone choose.",
+    "The photo example should show only the relevant information. A real customer’s serial number, warranty QR code or name on a service sticker adds little to a public explanation. Ask the business which fields it actually needs at this stage. Use a mock label for teaching, clearly identify it as fictional and provide a typed alternative to uploading a photo.",
+    "The coordinator’s response matters as much as the field. “We can read the model in your picture and will confirm the next step by phone” is a reasonable acknowledgement when the image is legible. “Your replacement is approved” would turn an identification task into a technical decision. A marketing team should be able to describe exactly who has authority to make that decision.",
+    "## Photograph two changes the scale",
+    "A sharp close-up can leave the estimator with no idea where the tank sits. A wider view gives the conversation a setting. Ask for an ordinary picture taken from the room entrance if the customer already has a clear view. Leave room for a written answer such as “small closet off the laundry room” or “shared mechanical room in a condo building.”",
+    "Explain what happens to that information. The team may ask whether a building manager controls access, whether another appointment is required or whether a site visit makes more sense than an initial estimate. This tells a customer why the company is asking for a picture of part of their home.",
+    "Use a paired example on the landing page. One panel shows an illustrated label. The other shows the same fictional tank in a utility room. Under the second panel, a caption might say, “The room view helps our coordinator ask about access and the next appointment. A plumber still needs to confirm the proposed work.” Keep the words visible below the picture.",
+    "Google’s image guidance discusses the relationship between the image, its alternative text and the surrounding page. Here the most useful alternative text describes the point of the comparison. “Tank beside laundry equipment in a narrow utility room” gives a reader information. A line of Calgary neighbourhood names gives them no substitute for the picture.",
+    "## Photograph three is about the trip out",
+    "A contractor may have a good view of the current tank and still need to ask about the route between the room and the exterior. For a planned replacement, the customer may be able to describe a basement staircase, a turn at a landing or a corridor with a booked elevator. The request should make it easy to explain the unusual part.",
+    "Consider a sample prompt. “Is there anything our team should know about getting equipment between the entrance and the utility room? A short description is fine. If you already have a photo of the tightest turn, you can share it here.”",
+    "Compare that with “Upload access photos.” The shorter label leaves the homeowner wondering whether to photograph the front of the house, the driveway or the utility room a second time. The longer version allows a one-line answer and gives the office a reason to call about a particular obstacle.",
+    "Avoid asking for an entry code or a photo that identifies valuables, people or private paperwork. A customer who cannot share an image can describe the route during a call. If the contractor needs measurements, its representative should explain how those will be obtained. The customer should be able to stop at a description without losing their place in the queue.",
+    "## Separate the price question into decisions the buyer recognizes",
+    "A person asking about cost usually wants to understand how to compare two offers. Make the page explain which parts of a replacement the firm discusses in writing. Choose headings the customer will recognize when the actual estimate arrives.",
+    "Start with the proposed equipment. Does the estimate identify a particular product or an allowance pending a review? If a preliminary range depends on a model that has yet to be selected, explain that beside the range. An old product label does not establish the specification of a new unit.",
+    "Then address the visit and the work around the equipment. A customer may need to know whether the initial assessment has a fee, which tasks are covered by the installation line and how changes are approved. Have the company supply its real answer to each question. Leave the numerical example off the page if the owner cannot keep it current.",
+    "Finally, say how removal and disposal appear on the estimate. In our hypothetical office, the coordinator asks whether the owner wants the existing unit taken away because that choice needs to appear in the written scope. Another contractor might always include removal. Publishing the actual policy helps the customer compare the same work across offers.",
+    "Put these questions together in a small comparison note the reader can save. “Which model is proposed? What still needs confirmation? What happens to the old unit? Who approves a change?” A company that makes the estimate readable gives a customer a reason to remember the page after closing the browser.",
+    "## Walk through a request with no photos",
+    "A tenant in a Calgary apartment wants to know what the owner should send. The equipment room is locked. The tenant has permission to make an initial enquiry but cannot authorize a replacement. This is a useful stress test for the form because it exposes assumptions about ownership, access and equipment knowledge at once.",
+    "The person chooses “Planning a replacement,” enters the general location, selects “I’m collecting information for someone else” and types “Equipment room managed by building staff.” The system accepts the request without an image. The confirmation explains that the coordinator will ask for the decision maker and access arrangements before proceeding.",
+    "A different visitor is a homeowner with a clear model photo and a finished basement. She attaches one image and writes that the stairs turn at the bottom. The same form can serve her without making her upload two additional pictures to satisfy a counter. The office can ask for a room view if it would change the next step.",
+    "W3C’s guidance on forms and labels is especially useful here. Give each upload a visible name and explain whether it is optional. Show accepted formats and the actual size limit before selection. If a file is rejected, identify the affected field and preserve the rest of the request. Test a common phone image on the production form using an approved test record.",
+    "## Measure whether pictures save a conversation",
+    "Imagine twenty planned replacement requests arrive in a month. Twelve include a picture. Of those twelve, eight have a readable label and four show only the front of the tank. Five of the eight without pictures include the model in writing. The remaining three do not know it.",
+    "A dashboard showing sixty percent attachment use makes the experiment look straightforward. The more informative number is thirteen requests with a usable model reference, eight from photos and five from typed answers. The business can now ask whether the model was actually needed on each of the seven remaining calls. Counting all seven as failed enquiries would be premature.",
+    "Review the four pictures that missed the label. If all four customers photographed a brand badge, the example image may be misleading. If customers used the label field to share wider views because there was nowhere else to put them, the form design deserves the first edit. If the labels were inaccessible, rewriting the instruction may accomplish very little.",
+    "Add one outcome the owner cares about. How many requests reached a written estimate, and how often did the estimator need a second contact solely to identify the current unit? Compare with a similar period while noting changes in call volume and staffing. A decline in repeated questions is useful evidence for the workflow, even if the number of page visits stays flat.",
+    "Before declaring the change successful, look for a second effect. Did a member of staff have to call customers to help them attach an image? Include those minutes in the comparison. An upload that saves the estimator a question while creating a longer call for reception has shifted the work to someone else. A simpler reply by email may suit those customers better.",
+    "## Keep the photo guide useful when the product range changes",
+    "A manufacturer may change its labels. The business may begin using a different intake system. A picture guide can quietly become misleading even when its main advice still sounds reasonable. Give the coordinator a simple maintenance task. Every time the approved product list or the form changes, submit one example with an image and one without.",
+    "Check the message on both sides. A customer should know what the office received. The coordinator should see the written notes beside the correct images. The person producing an estimate should be able to tell which photographs came from the customer and which came from a later site visit. A confusing file name can be as consequential as a confusing page heading.",
+    "If the business also publishes individual model guides, link those articles to the replacement enquiry at the point where readers need help interpreting their own situation. Keep model-specific information in its own maintained article. The general enquiry page can remain focused on sending a useful request.",
+    "For the broader marketing plan, the [Calgary plumbing example](/contractor-marketing/plumbing-calgary/) shows how this request fits a contractor website. The [Calgary SEO guide](/seo/calgary) considers the same equipment identification problem across service businesses. Start with the first request that arrives without a picture. A page that still helps that customer has a good foundation for everyone else."
+  ]
+};

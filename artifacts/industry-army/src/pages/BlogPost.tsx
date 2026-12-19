@@ -209,7 +209,9 @@ const BlogPost = () => {
     },
     datePublished: isoDate,
     dateModified: modifiedDate,
-    author: post.authorName
+    author: post.authorName === "Industry Army Marketing"
+      ? { "@type": "Organization", name: post.authorName, url: SITE_URL }
+      : post.authorName
       ? {
           "@type": "Person",
           name: post.authorName,

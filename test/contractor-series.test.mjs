@@ -1,0 +1,62 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { dueRows, withGuides, guideBySlug } from '../lib/contractor-series.mjs';
+import article, { renderJournalArticle } from '../api/journal-article.mjs';
+import listing from '../api/journal-listing.mjs';
+import discovery from '../api/journal-discovery.mjs';
+import { journalOrigin } from '../lib/iam-journal-runtime.mjs';
+
+const rows = dueRows(Infinity).reverse();
+const shell = '<html><head><title>Old</title></head><body><div id="root" data-journal-runtime-shell></div></body></html>';
+async function get(handler, query) {
+  const response = {
+    setHeader() { return this }, status(code) { this.code = code; return this },
+    send(body) { this.body = body }, end() {}
+  };
+  await handler({method:'GET', query}, response);
+  return response;
+}
+test('unique slugs and finite batch', () => {
+  assert.equal(rows.length, 9);
+  assert.equal(new Set(rows.map(r => r.slug)).size, rows.length);
+  assert.equal(guideBySlug('unrelated'), undefined);
+  const old = {...rows[0].seriesPost, ogImage: undefined};
+  assert.ok(renderJournalArticle(shell, old).includes('property="og:image" content="'+journalOrigin+old.image+'"'));
+});
+for (const [i, row] of rows.entries()) test(row.slug, async t => {
+  const { slug, published_at, seriesPost: post } = row;
+  const time = Date.parse(published_at);
+  if (i) assert.equal(time - Date.parse(rows[i-1].published_at), 14400000);
+  assert.equal(guideBySlug(slug, time - 1), null);
+  assert.equal(guideBySlug(slug, time), post);
+  assert.equal(withGuides([row], time - 1).length, i);
+  assert.equal(withGuides([row], time).length, i + 1);
+  const {intro, sections, sources} = post.richContent;
+  const copy = [intro, ...sections.flatMap(s => s.paragraphs)].join(' ').replace(/\]\([^)]+\)/g, ']');
+  assert.ok(copy.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu).length >= 2000);
+  assert.ok(sources.length && sources.every(s => s.href.startsWith('https://')));
+  t.mock.method(globalThis,'fetch', async url => {
+    const path = new URL(url).pathname;
+    return new Response(path === '/journal-runtime-shell' ? shell :
+      path === '/journal-listing-base' ? '<div id="root"><h1>Journal</h1></div>' :
+      path.endsWith('.xml') ? '<rss version="2.0"><urlset xmlns="test"></urlset></rss>' : '[]');
+  });
+  for (const live of [false,true]) {
+    const clock = t.mock.method(Date,'now', () => live ? time : time - 1);
+    const page = await get(article,{slug});
+    assert.equal(page.code, live ? 200 : 404);
+    if (live) {
+      for (const tag of ['rel="canonical" href="'+journalOrigin+'/blog/'+slug+'"',
+        'property="og:image" content="'+journalOrigin+post.ogImage+'"',
+        'name="twitter:image" content="'+journalOrigin+post.ogImage+'"', 'Editorial illustration',
+        post.image, 'BlogPosting', published_at, '/contractor-marketing/']) assert.ok(page.body.includes(tag),tag);
+    }
+    for (const [handler,query] of [[listing,{}],[listing,{series:'contractor-guides', slug}],
+      [discovery,{format:'rss',canonical:'1'}],[discovery,{format:'sitemap',canonical:'1'}]]) {
+      const result = await get(handler,query);
+      assert.equal(result.code,200);
+      assert.equal(result.body.includes(slug), live, JSON.stringify(query));
+    }
+    clock.mock.restore();
+  }
+});

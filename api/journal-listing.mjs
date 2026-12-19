@@ -1,6 +1,8 @@
 import { fetchNetworkRows } from '../artifacts/industry-army/src/lib/networkPosts.mjs';
 import { escapeMarkup as h, readBuiltAsset, withdrawnSlug } from '../lib/iam-journal-runtime.mjs';
 
+import { dueRows, withGuides } from '../lib/contractor-series.mjs';
+
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const fields = 'slug,title,image_url,published_at';
 
@@ -30,6 +32,13 @@ export default async function handler(request, response) {
     return response.setHeader('Allow', 'GET, HEAD').status(405).end();
   }
 
+  if (request.query?.series === 'contractor-guides') {
+    response.setHeader('Content-Type','application/json; charset=utf-8');
+    response.setHeader('Cache-Control','public, max-age=0, s-maxage=30');
+    const {slug} = request.query;
+    const rows = dueRows().filter(row => !slug || row.slug === slug);
+    return request.method === 'HEAD' ? response.status(200).end() : response.status(200).send(JSON.stringify(rows));
+  }
   try {
     const [template, rows] = await Promise.all([
       readBuiltAsset('/journal-listing-base', '<div id="root">'),
@@ -39,7 +48,7 @@ export default async function handler(request, response) {
     response.setHeader('Cache-Control', rows ? 'public, max-age=0, s-maxage=30' : 'no-store');
     return request.method === 'HEAD'
       ? response.status(200).end()
-      : response.status(200).send(rows ? renderLatestLinks(template, rows) : template);
+      : response.status(200).send(renderLatestLinks(template, withGuides(rows ?? [])));
   } catch {
     return response.setHeader('Cache-Control', 'no-store').status(503).end();
   }

@@ -1,3 +1,4 @@
+import { withGuides } from '../lib/contractor-series.mjs';
 import { fetchNetworkRows } from '../artifacts/industry-army/src/lib/networkPosts.mjs';
 import { escapeMarkup as escapeXml, journalOrigin as site, readBuiltAsset, withdrawnSlug } from '../lib/iam-journal-runtime.mjs';
 
@@ -38,7 +39,7 @@ export default async function handler(request, response) {
   } catch {
     return response.setHeader('Cache-Control', 'no-store').status(503).end();
   }
-  if (rows === null) {
+  if (rows === null && !withGuides([]).length) {
     response.setHeader('Cache-Control', 'no-store');
     response.setHeader('Content-Type', format === 'rss' ? 'application/rss+xml; charset=utf-8' : 'application/xml; charset=utf-8');
     return request.method === 'HEAD' ? response.status(200).end() : response.status(200).send(base);
@@ -47,7 +48,7 @@ export default async function handler(request, response) {
   const now = Date.now();
   const seen = new Set();
   const records = [];
-  for (const row of rows) {
+  for (const row of withGuides(rows ?? [])) {
     const published = new Date(row.published_at);
     if (!row.title || !row.image_url || !row.published_at || !Number.isFinite(+published) || +published > now) continue;
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(row.slug) || row.slug === withdrawnSlug || seen.has(row.slug)) continue;

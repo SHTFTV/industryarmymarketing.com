@@ -18,6 +18,7 @@ function cityOf(slug, title) {
   return { city: "Canada", province: "BC" };
 }
 export function rowToPost(row) {
+  if (row?.seriesPost && row.seriesPost.slug === row.slug && Date.parse(row.published_at) <= Date.now()) return row.seriesPost;
   if (!row?.slug || !row.title || !row.image_url || !row.published_at) return null;
   const when = new Date(row.published_at);
   if (!Number.isFinite(when.getTime()) || when.getTime() > Date.now()) return null;
@@ -34,7 +35,7 @@ export function rowToPost(row) {
     richContent: { intro: rich.intro, sections: rich.sections, sources: Array.isArray(row.sources) ? row.sources.filter((source) => source?.url && source?.title).map((source) => ({ href: source.url, label: source.title })) : [] },
   };
 }
-export async function fetchNetworkRows(fields, signal, slug) {
+async function networkOnly(fields, signal, slug) {
   const url = new URL(ENDPOINT);
   url.searchParams.set("site", "eq.industryarmymarketing.com");
   url.searchParams.set("status", "eq.published");
@@ -46,6 +47,23 @@ export async function fetchNetworkRows(fields, signal, slug) {
   const response = await fetch(url, { headers: { apikey: ANON_KEY, Authorization: `Bearer ${ANON_KEY}` }, signal });
   if (!response.ok) throw new Error(`Supabase posts returned ${response.status}`);
   return response.json();
+}
+
+export async function fetchNetworkRows(fields, signal, slug) {
+  if (typeof window === "undefined") return networkOnly(fields, signal, slug);
+  const url = new URL('/api/journal-listing', window.location.origin);
+  url.searchParams.set('series', 'contractor-guides');
+  if (slug) url.searchParams.set('slug', slug);
+  const [network, series] = await Promise.allSettled([
+    networkOnly(fields, signal, slug),
+    fetch(url, {signal}).then(r => r.ok ? r.json() : [])
+  ]);
+  const guides = series.status === 'fulfilled' && Array.isArray(series.value) ? series.value : [];
+  if (network.status === 'rejected' && !guides.length) throw network.reason;
+  const rows = network.status === 'fulfilled' ? network.value : [];
+  const reserved = new Set(guides.map(r => r.slug));
+  return [...guides, ...rows.filter(r => !reserved.has(r.slug))]
+    .sort((a,b) => Date.parse(b.published_at)-Date.parse(a.published_at));
 }
 
 const postFields = "title,slug,meta_description,excerpt,body_md,faq,sources,image_url,image_alt,published_at";
