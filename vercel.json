@@ -67,6 +67,8 @@
     }
   },
   "redirects": [
+    { "source": "/seo-vancouver/", "destination": "/seo/vancouver", "permanent": true },
+    { "source": "/seo-vancouver", "destination": "/seo/vancouver", "permanent": true },
     {
       "source": "/journal/electrical-contractors-seo-aeo-geo-eeat/",
       "destination": "/blog/electrical-contractors-seo-aeo-geo-eeat",
