@@ -92,6 +92,22 @@ try {
    }
   }
  }
+ // Standalone trade directories must not enter the React prerender loop.
+ const tradePaths = ["","plumbing/","roofing/","electrical/","hvac/","framing/","demolition/","excavation/","painting/"];
+ const discoveryRoutes = ['/case-studies', '/weddings-ecosystem', '/sitemap',
+  ...tradePaths.map(part => '/contractor-marketing/' + part)];
+ for (const route of discoveryRoutes) {
+  const url = 'https://www.industryarmymarketing.com' + route;
+  const html = fs.readFileSync(path.join(dist, route, 'index.html'), 'utf8');
+  const canonical = html.match(/<link\b[^>]*\brel="canonical"[^>]*>/i)?.[0];
+  if (!canonical?.includes('href="' + url + '"') || /<meta\b[^>]*\bnoindex\b/i.test(html)) {
+   console.warn('Skipping noncanonical or excluded page:', route);
+   continue;
+  }
+  if (!sitemap.includes('<loc>' + url + '</loc>')) {
+   sitemap = sitemap.replace('</urlset>', '<url><loc>' + url + '</loc></url></urlset>');
+  }
+ }
  fs.writeFileSync(path.join(dist,'sitemap.xml'),sitemap);
  let rss=fs.readFileSync(path.join(dist,'rss.xml'),'utf8');
  const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));

@@ -26,6 +26,7 @@ const cols = [
       { label: "Investors", to: "/investors" },
       { label: "Blog", to: "/blog" },
       { label: "Contractors", to: "/contractors" },
+      { label: "Marketing by trade", to: "/contractor-marketing/", external: true },
       { label: "Apply as a Contractor", to: "/apply/contractors" },
       { label: "Service Pros", to: "/service-professionals" },
     ],
