@@ -13,7 +13,7 @@
   } catch (_) {}
   site = String(site).replace(/[\r\n<>]/g, '').trim().slice(0, 120);
   if (!site) return;
-  document.querySelectorAll('#iam-industry-enquiry a').forEach(function (link) {
+  document.querySelectorAll('#iam-industry-enquiry a, main a[href^="/contact?request=marketing"]').forEach(function (link) {
     var url = new URL(link.href);
     url.searchParams.set('ref_site', site);
     link.href = url.toString();
