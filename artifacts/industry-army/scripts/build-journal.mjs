@@ -1,3 +1,4 @@
+import { buildTradeGuides } from './trade-guides.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import path from 'node:path';
@@ -94,7 +95,8 @@ try {
  }
  // Standalone trade directories must not enter the React prerender loop.
  const tradePaths = ["","plumbing/","roofing/","electrical/","hvac/","framing/","demolition/","excavation/","painting/"];
- const discoveryRoutes = ['/case-studies', '/weddings-ecosystem', '/sitemap',
+ const cityGuides = buildTradeGuides(fs, path, dist);
+ const discoveryRoutes = [...cityGuides, '/case-studies', '/weddings-ecosystem', '/sitemap',
   ...tradePaths.map(part => '/contractor-marketing/' + part)];
  for (const route of discoveryRoutes) {
   const url = 'https://www.industryarmymarketing.com' + route;
