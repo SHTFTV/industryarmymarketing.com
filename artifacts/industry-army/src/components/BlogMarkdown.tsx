@@ -8,6 +8,11 @@ export default function BlogMarkdown({ text, footnoteIds = [] }: { text: string;
     return number > 0 ? `[${number}](#fn-${id})` : original;
   });
   const components: Components = {
+    pre: ({ children }) => (
+      <pre className="mb-5 max-w-full overflow-x-auto rounded-lg border border-border bg-card p-4 text-sm leading-relaxed" tabIndex={0}>
+        {children}
+      </pre>
+    ),
     p: ({ children }) => <p className="mb-4 last:mb-0">{children}</p>,
     ul: ({ children }) => <ul className="mb-4 list-disc space-y-2 pl-6">{children}</ul>,
     ol: ({ children }) => <ol className="mb-4 list-decimal space-y-2 pl-6">{children}</ol>,

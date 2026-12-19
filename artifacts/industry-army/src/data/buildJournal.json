@@ -1,6 +1,1265 @@
 [
   {
     "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "industry publishing",
+    "plural": "businesses",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "What does a digital publishing house do?",
+        "a": "We build and run specialist publications for people who work in an industry and the people who hire them. Each publication has a subject, a regular audience and a reason to keep reporting. A directory helps readers find a business. A field guide explains the work. A news brief tells them what changed. Together, those pieces give a reader somewhere to return with the next question."
+      },
+      {
+        "q": "What can a business buy?",
+        "a": "Our published entry price is US$10 a year to register a business on one relevant industry hub. A small operator can start there. City-page partnerships, campaigns and custom work have their own terms."
+      },
+      {
+        "q": "How would we turn one job into a useful trade story?",
+        "a": "We’d start with a disagreement that both sides can explain fairly. Take the Surrey driveway again. The contractor has a time-stamped photograph of a clear entrance. The property manager has a picture of a ridge across that same entrance. Both pictures could be accurate."
+      },
+      {
+        "q": "What would we publish from that interview?",
+        "a": "We’d give the account of the morning a date and a place. We’d keep the explanation of a return visit in a separate guide that readers could use next winter. The story can link to the guide at the point where the reader first wonders what happens next."
+      },
+      {
+        "q": "Where does a company profile fit?",
+        "a": "Suppose the contractor in our example handles large strata properties and has a separate crew for walkways. A short profile can explain which communities the company serves, who takes service enquiries and what information helps the estimator decide whether to visit. Give the reader a direct route to the person who can confirm those details."
+      },
+      {
+        "q": "What do we automate, and where does an editor step in?",
+        "a": "A computer can compare the addresses on a list of new stories with the links going out to subscribers. It can flag a missing publication date. It can bring an older article about the same project back to the editor’s attention. We explain one of those checks in our guide to publishing for search crawlers."
+      },
+      {
+        "q": "How would a small operator judge the return?",
+        "a": "Ask whoever answers the phone to keep a simple tally for a month. How many people called about work the company actually takes on? How many already had the information needed to prepare an estimate? Which article, listing or referral did they mention?"
+      },
+      {
+        "q": "Can another trade use the same approach?",
+        "a": "Consider a shop asked to replace cabinet doors. The story worth writing may be about what the installer left in place. A homeowner who wants to keep an existing stone counter has a reason to study the before and after pictures closely. A designer can explain which finish changed. The installer can explain what they had to inspect first."
+      }
+    ],
+    "slug": "trade-media-publishing-house",
+    "title": "Why Industry Army Marketing Builds Digital Publishing Houses for the Trades",
+    "cardTitle": "Why IAM builds trade publications",
+    "excerpt": "A snow-covered driveway explains why we invest in the second visit to an industry publication.",
+    "metaDescription": "See how Industry Army Marketing brings guides, directories and news together so trade businesses can answer buyer questions before the first quote.",
+    "imageAlt": "A teal pickup with an orange snowplow clears a snowy townhouse driveway at dawn.",
+    "imageCaption": "Editorial illustration by Industry Army Marketing, created with AI. A fictional strata driveway during a winter storm.",
+    "image": "/journal/iam-publishing/trade-media-publishing-house.jpg",
+    "ogImage": "/journal/iam-publishing/trade-media-publishing-house-share.jpg",
+    "ogImageAlt": "Editorial illustration by Industry Army Marketing. A teal pickup with an orange snowplow clears a snowy townhouse driveway at dawn.",
+    "manuscript": {
+      "category": "Build Journal",
+      "seoTitle": "The digital publishing house model for trade businesses | Industry Army Marketing",
+      "graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.industryarmymarketing.com/#organization",
+          "name": "Industry Army Marketing",
+          "url": "https://www.industryarmymarketing.com/"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.industryarmymarketing.com/#website",
+          "url": "https://www.industryarmymarketing.com/",
+          "name": "Industry Army Marketing",
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          }
+        },
+        {
+          "@type": "Blog",
+          "@id": "https://www.industryarmymarketing.com/blog#blog",
+          "url": "https://www.industryarmymarketing.com/blog",
+          "name": "Build Journal",
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/#website"
+          },
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.industryarmymarketing.com/blog/trade-media-publishing-house#webpage",
+          "url": "https://www.industryarmymarketing.com/blog/trade-media-publishing-house",
+          "name": "Why Industry Army Marketing Builds Digital Publishing Houses for the Trades",
+          "description": "See how Industry Army Marketing brings guides, directories and news together so trade businesses can answer buyer questions before the first quote.",
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/#website"
+          },
+          "mainEntity": {
+            "@id": "https://www.industryarmymarketing.com/blog/trade-media-publishing-house#article"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://theminingminute.com/#website",
+          "name": "The Mining Minute",
+          "url": "https://theminingminute.com/",
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.industryarmymarketing.com/blog/trade-media-publishing-house#article",
+          "url": "https://www.industryarmymarketing.com/blog/trade-media-publishing-house",
+          "headline": "Why Industry Army Marketing Builds Digital Publishing Houses for the Trades",
+          "description": "See how Industry Army Marketing brings guides, directories and news together so trade businesses can answer buyer questions before the first quote.",
+          "mainEntityOfPage": {
+            "@id": "https://www.industryarmymarketing.com/blog/trade-media-publishing-house#webpage"
+          },
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/blog#blog"
+          },
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "author": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "inLanguage": "en-CA",
+          "articleSection": "Build Journal",
+          "keywords": [
+            "digital publishing house",
+            "trade media",
+            "industry directories",
+            "trade SEO"
+          ],
+          "about": [
+            {
+              "@id": "https://www.industryarmymarketing.com/#organization"
+            },
+            {
+              "@type": "Thing",
+              "name": "Trade publishing"
+            }
+          ],
+          "mentions": [
+            {
+              "@id": "https://theminingminute.com/#website"
+            },
+            {
+              "@type": "Organization",
+              "name": "PlowWow",
+              "url": "https://www.plowwow.com/"
+            }
+          ],
+          "citation": [
+            "https://www.plowwow.com/blog/snow-removal-multi-day-storm-what-to-expect",
+            "https://theminingminute.com/article/fls-grinding-order-2028-commissioning",
+            "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+            "https://www.industryarmymarketing.com/pricing",
+            "https://theminingminute.com/editorial/"
+          ]
+        }
+      ]
+    },
+    "richContent": {
+      "intro": "A strata manager in Surrey gets a photo of a snow-covered driveway. The contractor was there three hours ago. Snow is still falling. The council wants to know whether it should call the crew back, wait for the next pass or dispute the invoice.\n\nWhat would you want to find in that moment?\n\nWe’d want a straight explanation of how a route works during a long storm, a short list of things to check in the contract and a way to reach someone who understands the property. If a publication helped us sort that out in December, we’d have a reason to go back in September when the contract comes up for renewal.\n\nThat second visit is why [Industry Army Marketing](https://www.industryarmymarketing.com/) builds digital publishing houses.",
+      "sections": [
+        {
+          "heading": "What does a digital publishing house do?",
+          "paragraphs": [
+            "We build and run specialist publications for people who work in an industry and the people who hire them. Each publication has a subject, a regular audience and a reason to keep reporting. A directory helps readers find a business. A field guide explains the work. A news brief tells them what changed. Together, those pieces give a reader somewhere to return with the next question.",
+            "Consider [PlowWow’s guide to a multi-day storm](https://www.plowwow.com/blog/snow-removal-multi-day-storm-what-to-expect). It explains why crews may work through a route several times while snow accumulates. That lets our strata manager ask a much better question when calling the contractor. “What depth triggers the next visit under our agreement, and does the entrance get cleared again if a city plow pushes snow across it?”",
+            "That question can change the next contract. It might prompt the council to specify who looks after the curb cut, how return trips are recorded and which walks get priority. A useful piece of publishing has just made it easier for a customer to describe the work and for a contractor to quote it."
+          ]
+        },
+        {
+          "heading": "We want to earn the visit before the buying decision",
+          "paragraphs": [
+            "A contractor’s website has a job to do. It should show what the crew handles, where it works and how to get an estimate. An industry publication can start much earlier, when the customer is still working out what to ask for.",
+            "Imagine a roofer who keeps getting calls about leaks above a top-floor window. Some callers ask for the cost of a new roof before anyone has inspected the building. An editor could sit down with that roofer and ask for two jobs that looked the same from the street but called for different work. With permission, the resulting story could show what the crew found, which trade took responsibility and what the owner learned from each estimate.",
+            "Now the roofer has a useful link to send before a visit. The property manager has a way to brief the council. Our editor has the next assignment when a reader asks what should be in the inspection report. That’s how we want to build an audience, one real decision at a time."
+          ]
+        },
+        {
+          "heading": "A publishing house has to know when the story changes",
+          "paragraphs": [
+            "Our work in capital markets makes that responsibility especially clear. [The Mining Minute](https://theminingminute.com/) follows mining projects, equipment and the companies behind them. A single verb can change the value of a story to a reader.",
+            "When an equipment maker books a mill order, a supplier has a reason to pay attention. Installation may still be years away. In [our brief on an FLS grinding equipment order](https://theminingminute.com/article/fls-grinding-order-2028-commissioning), readers can see that the order was booked in 2026 and that installation and commissioning were expected in 2028. A contractor planning labour needs both dates.",
+            "Automation helps us watch for new material, organise dates and keep useful stories in circulation. We set the editorial standard. Identify who made the claim. Put the source within reach. Keep a forecast in the future tense. When the next announcement comes in, explain what moved.",
+            "We also have a responsibility to say when the source is another publication. If a trade journalist did the reporting, credit the journalist or publication. If a company announced its own performance figures, give the company’s name and the conditions behind the figures. Readers deserve to know whose work they’re relying on."
+          ]
+        },
+        {
+          "heading": "Where we want to disrupt SEO",
+          "paragraphs": [
+            "We see an opportunity in the questions that rarely get a page of their own. Who returns after the city plow passes? When is the mill scheduled to arrive? What would change the scope of a roofing estimate?",
+            "Those questions tend to cross company lines. A municipality maintains the road, a contractor clears private property and a council negotiates the contract. A publication can explain where the responsibilities meet. That’s where we aim to disrupt SEO as a publishing house. We can commission a story that brings all three perspectives together, then keep it current as the service changes.",
+            "Search engine optimization (SEO) helps people find a durable page on that subject. Answer engine optimization (AEO) shapes the opening so a busy reader can get the main point quickly. Generative engine optimization (GEO) and large language model optimization (LLMO) make us ask whether the names, dates and qualifications will still make sense if someone quotes a passage on its own.",
+            "Google’s [guidance on helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) describes experience, expertise, authoritativeness and trustworthiness as E-E-A-T. In our roofing example, you can see the experience in the site photographs, the expertise in the explanation and the authority in a named professional whose work readers can check. Trust depends in part on whether we tell people what the photographs leave unresolved."
+          ]
+        },
+        {
+          "heading": "What can a business buy?",
+          "paragraphs": [
+            "Our [published entry price](https://www.industryarmymarketing.com/pricing) is US$10 a year to register a business on one relevant industry hub. A small operator can start there. City-page partnerships, campaigns and custom work have their own terms.",
+            "We want the commercial side to be easy to understand. A business should know where it will appear, how long a placement will run and what it costs. Readers should be able to recognise a sponsor at the point where they encounter the material. At The Mining Minute, our [editorial standards](https://theminingminute.com/editorial/) explicitly separate advertising from decisions about coverage.",
+            "We care about that distinction for a practical reason. If a fleet manager sends our brief to a purchasing team, everyone in that meeting needs to know whether they’re reading a reported development, a manufacturer’s claim or a paid promotion."
+          ]
+        },
+        {
+          "heading": "How would we turn one job into a useful trade story?",
+          "paragraphs": [
+            "We’d start with a disagreement that both sides can explain fairly. Take the Surrey driveway again. The contractor has a time-stamped photograph of a clear entrance. The property manager has a picture of a ridge across that same entrance. Both pictures could be accurate.",
+            "Give a reporter those photographs with permission and the first job is to put them in order. For this example, imagine the crew left at seven in the morning. The building manager took the second photograph just after ten. What can we establish about those three hours?",
+            "We’d ask whether either photograph shows the full entrance. We’d check the time on the crew’s service record. If a resident saw the ridge form, we’d want to hear that account in their own words. If nobody saw it happen, we’d say the cause is still open. A snowbank on its own can’t tell us which machine put it there.",
+            "That leaves the question that brought the reader to the story. Who comes back? We’d ask the manager and the contractor to point to the part of the agreement each relied on. With permission, we could show precisely which words gave them different expectations. Somebody renewing a service agreement on the other side of the province could make good use of that passage."
+          ]
+        },
+        {
+          "heading": "What would we publish from that interview?",
+          "paragraphs": [
+            "We’d give the account of the morning a date and a place. We’d keep the explanation of a return visit in a separate guide that readers could use next winter. The story can link to the guide at the point where the reader first wonders what happens next.",
+            "The guide would include a short exercise for the person collecting quotes. Draw the driveway as you see it from the street. Mark the entrance, the pedestrian crossing, the visitor stalls and the spot where a ridge tends to appear. Ask each bidder to draw the area covered by the base price. Then ask them to mark anything that requires a separate call.",
+            "You may discover that one contractor understood “entrance” to include a public sidewalk and the other thought the work stopped at the property line. You’ve just found a reason for a price difference that would have been hard to see on two written estimates. You’ve also got a useful starting point for the next conversation.",
+            "We’d like a reader to be able to print that exercise, leave the rest of the article at home and get something useful done at a meeting. That’s a practical test for a trade guide."
+          ]
+        },
+        {
+          "heading": "Where does a company profile fit?",
+          "paragraphs": [
+            "Suppose the contractor in our example handles large strata properties and has a separate crew for walkways. A short profile can explain which communities the company serves, who takes service enquiries and what information helps the estimator decide whether to visit. Give the reader a direct route to the person who can confirm those details.",
+            "A company can supply that information about itself. An editor can still ask for clarification. “We cover the Lower Mainland” sounds straightforward until a property manager asks whether the company will send a sidewalk crew to one building outside its regular route. A sentence about route limits might save that caller a day of waiting.",
+            "We’d also give the business a way to correct its profile. If the company stops taking new strata contracts for the winter, someone needs to know where to send the change. Anyone using a directory has felt the frustration of working down a list of companies that can’t take the job. The value of the list depends on the work someone does after the first entry goes up."
+          ]
+        },
+        {
+          "heading": "What do we automate, and where does an editor step in?",
+          "paragraphs": [
+            "A computer can compare the addresses on a list of new stories with the links going out to subscribers. It can flag a missing publication date. It can bring an older article about the same project back to the editor’s attention. We explain one of those checks in [our guide to publishing for search crawlers](https://www.industryarmymarketing.com/blog/static-server-rendered-sites-ai-crawlers).",
+            "The two driveway photographs show where judgement comes in. A program could sort the photographs by time. An editor has to decide whether the caption implies that the first crew missed a section, whether anyone can support that account and who deserves a chance to answer.",
+            "We’d ask the same questions if a sponsor supplied one of the pictures. Who took it? What did they see? What are we asking a reader to believe on the strength of that image? A sponsor can help us find a good question. The answer needs evidence that stands up on its own."
+          ]
+        },
+        {
+          "heading": "How would a small operator judge the return?",
+          "paragraphs": [
+            "Ask whoever answers the phone to keep a simple tally for a month. How many people called about work the company actually takes on? How many already had the information needed to prepare an estimate? Which article, listing or referral did they mention?",
+            "Imagine a contractor receives twelve calls after a story runs. Four callers need work outside the service area. Three want the city to clear a public road. Five manage properties the contractor can serve. All twelve calls took time. Each group tells the editor something different.",
+            "Check where the first group saw the coverage area. Look at the headline and opening paragraph through the eyes of someone in the second group. Ask the five managers which detail helped them decide to call. A single change to the page might save the office several conversations while leaving a better route for the people who need it.",
+            "Those numbers are illustrative. You’d need the company’s actual enquiry and job records to say what the work was worth. It’s a useful conversation to have with the estimator before publishing the next story, while there’s still time to change the assignment."
+          ]
+        },
+        {
+          "heading": "Can another trade use the same approach?",
+          "paragraphs": [
+            "Consider a shop asked to replace cabinet doors. The story worth writing may be about what the installer left in place. A homeowner who wants to keep an existing stone counter has a reason to study the before and after pictures closely. A designer can explain which finish changed. The installer can explain what they had to inspect first.",
+            "We follow that example in [our guide to AI search citations](https://www.industryarmymarketing.com/blog/how-ai-search-picks-sources). It’s a useful reminder of where an industry publication gets its best material. Ask the people doing the work what they have to explain twice."
+          ]
+        },
+        {
+          "heading": "Bring us the question your estimator answers every week",
+          "paragraphs": [
+            "If you run a trade business, think about the last job where a customer said, “I wish I’d known that before I asked for quotes.”",
+            "That sentence is a good place to start an industry publication. Tell us what the customer expected, what the crew found and which detail changed the scope. Leave out private customer information. If there’s a drawing, photograph or public record you have permission to share, tell us what it shows.",
+            "We’ll know this model is working when the next customer walks into the conversation better prepared and the person doing the work says, “Yes. That’s exactly the question to ask.”"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PlowWow on multi-day snow removal",
+          "href": "https://www.plowwow.com/blog/snow-removal-multi-day-storm-what-to-expect"
+        },
+        {
+          "label": "The Mining Minute on the FLS grinding order",
+          "href": "https://theminingminute.com/article/fls-grinding-order-2028-commissioning"
+        },
+        {
+          "label": "Google’s guide to helpful content",
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "Industry Army Marketing registration and pricing",
+          "href": "https://www.industryarmymarketing.com/pricing"
+        },
+        {
+          "label": "The Mining Minute editorial standards",
+          "href": "https://theminingminute.com/editorial/"
+        }
+      ]
+    },
+    "publishedAt": "2026-12-19T17:48:42Z",
+    "date": "December 19, 2026"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "industry publishing",
+    "plural": "businesses",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "What has to survive a one-minute read?",
+        "a": "The short brief is an editorial choice. A reader should be able to leave with one development, the name of the person or organisation behind it, the date, the units and the qualification that matters most. We link to the reporting or original record so readers can go deeper."
+      },
+      {
+        "q": "How much can six minutes change a truck’s shift?",
+        "a": "We’d spend a morning with a dispatcher following one truck around a complete circuit. Where did it pick up its load? Where did the load go? When was the truck back in position for the next one?"
+      },
+      {
+        "q": "What would a local supplier want to know?",
+        "a": "Go back to the training plans in the Troilus announcement. Picture someone running a small welding shop in a nearby community. She’s weighing whether to take on another apprentice. What could a trade publication find out that would help her think that through?"
+      },
+      {
+        "q": "Did the date move, or did the milestone change?",
+        "a": "Imagine a project update in March says a piece of equipment should ship in September. A June presentation shows a November date beside the same equipment. A reader sends us both documents and asks what caused the delay."
+      },
+      {
+        "q": "What can a photograph settle?",
+        "a": "Suppose a reader sends us a picture of a shovel coming together in a laydown yard. We’d ask who took it, when they were there, which machine we’re looking at and whether we have permission to run it. Then we’d ask the photographer to talk us through one detail a casual reader might miss."
+      },
+      {
+        "q": "Where can a contractor check for open work?",
+        "a": "Start with the project owner’s current procurement information. Ask who is accepting expressions of interest and where the scope, location and closing date are posted. A story announcing a fleet agreement can help you identify whom to ask. Only the buyer can confirm what work is open and how to apply."
+      }
+    ],
+    "slug": "mining-minute-heavy-iron",
+    "title": "How The Mining Minute Connects Drill Results to Heavy Iron",
+    "cardTitle": "From drill results to heavy iron",
+    "excerpt": "A fleet announcement can tell an investor about planned spending and a shop supervisor about the work ahead.",
+    "metaDescription": "Follow C$455 million in planned fleet investment from a Québec mining announcement to the questions operators, mechanics and contractors ask next.",
+    "imageAlt": "A loaded orange haul truck travels a terraced mine road below forested mountains.",
+    "imageCaption": "Editorial illustration by Industry Army Marketing, created with AI. The truck and mine are imagined. This scene does not depict the Troilus project.",
+    "image": "/journal/iam-publishing/mining-minute-heavy-iron.jpg",
+    "ogImage": "/journal/iam-publishing/mining-minute-heavy-iron-share.jpg",
+    "ogImageAlt": "Editorial illustration by Industry Army Marketing. A loaded orange haul truck travels a terraced mine road below forested mountains.",
+    "manuscript": {
+      "category": "Build Journal",
+      "seoTitle": "The Mining Minute connects mining news to heavy equipment | Industry Army Marketing",
+      "graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.industryarmymarketing.com/#organization",
+          "name": "Industry Army Marketing",
+          "url": "https://www.industryarmymarketing.com/"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.industryarmymarketing.com/#website",
+          "url": "https://www.industryarmymarketing.com/",
+          "name": "Industry Army Marketing",
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          }
+        },
+        {
+          "@type": "Blog",
+          "@id": "https://www.industryarmymarketing.com/blog#blog",
+          "url": "https://www.industryarmymarketing.com/blog",
+          "name": "Build Journal",
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/#website"
+          },
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.industryarmymarketing.com/blog/mining-minute-heavy-iron#webpage",
+          "url": "https://www.industryarmymarketing.com/blog/mining-minute-heavy-iron",
+          "name": "How The Mining Minute Connects Drill Results to Heavy Iron",
+          "description": "Follow C$455 million in planned fleet investment from a Québec mining announcement to the questions operators, mechanics and contractors ask next.",
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/#website"
+          },
+          "mainEntity": {
+            "@id": "https://www.industryarmymarketing.com/blog/mining-minute-heavy-iron#article"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://theminingminute.com/#website",
+          "name": "The Mining Minute",
+          "url": "https://theminingminute.com/",
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.industryarmymarketing.com/blog/mining-minute-heavy-iron#article",
+          "url": "https://www.industryarmymarketing.com/blog/mining-minute-heavy-iron",
+          "headline": "How The Mining Minute Connects Drill Results to Heavy Iron",
+          "description": "Follow C$455 million in planned fleet investment from a Québec mining announcement to the questions operators, mechanics and contractors ask next.",
+          "mainEntityOfPage": {
+            "@id": "https://www.industryarmymarketing.com/blog/mining-minute-heavy-iron#webpage"
+          },
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/blog#blog"
+          },
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "author": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "inLanguage": "en-CA",
+          "articleSection": "Build Journal",
+          "keywords": [
+            "The Mining Minute",
+            "heavy equipment",
+            "mining fleet capital",
+            "Troilus",
+            "mining technology"
+          ],
+          "about": [
+            {
+              "@id": "https://theminingminute.com/#website"
+            },
+            {
+              "@type": "Thing",
+              "name": "Mining equipment and fleet investment"
+            }
+          ],
+          "mentions": [
+            {
+              "@type": "Organization",
+              "name": "Kong Tractors",
+              "url": "https://kongtractors.com/"
+            },
+            {
+              "@type": "Organization",
+              "name": "Troilus Mining Corp."
+            },
+            {
+              "@type": "Organization",
+              "name": "Hitachi Construction Machinery"
+            },
+            {
+              "@type": "Organization",
+              "name": "Wajax Corporation"
+            }
+          ],
+          "citation": [
+            "https://investors.wajax.com/2026-12-03-TROILUS,-HITACHI-AND-WAJAX-ANNOUNCE-MINING-FLEET-PARTNERSHIP-TO-ADVANCE-QUEBEC-GOLD-COPPER-PROJECT-TOWARD-CONSTRUCTION",
+            "https://theminingminute.com/article/minute-copper-2026-12-07-troilus-hitachi-framework",
+            "https://theminingminute.com/article/minute-copper-2026-12-07-troilus-hitachi-fleet",
+            "https://www.globenewswire.com/news-release/2026/10/20/3384272/0/en/brixton-metals-reports-97-0-gold-recovery-in-initial-metallurgical-work-from-the-trapper-gold-target.html",
+            "https://theminingminute.com/article/brixton-trapper-scoping-gold-recovery",
+            "https://www.globenewswire.com/news-release/2026/10/26/3388599/0/en/eldorado-gold-announces-tailings-filter-presses-operational-at-skouries.html",
+            "https://theminingminute.com/article/skouries-first-two-tailings-filter-presses",
+            "https://theminingminute.com/article/minute-mining-2026-11-18-a75022e3b6",
+            "https://www.metso.com/corporate/media/news/2026/12/metso-launches-renewed-outotec-anode-preparation-machine-for-high-performance-copper-electrorefining/",
+            "https://theminingminute.com/article/minute-2026-12-15-metso-anode-preparation-machine",
+            "https://theminingminute.com/editorial/"
+          ]
+        }
+      ]
+    },
+    "richContent": {
+      "intro": "Forty haul trucks. Four hydraulic shovels. Here’s a question a mechanic could reasonably ask before the first truck arrives in northern Québec.\n\nWhere are we going to get the parts?\n\nYou can find the beginnings of an answer in the same announcement that gives investors a C$455 million figure. Read past the equipment list and you get to Canadian manufacturing, maintenance support, workforce training and the communities close to the project. A fleet announcement turns out to be a story about people who may keep those machines running for decades.\n\nThat’s why we built [The Mining Minute](https://theminingminute.com/) at [Industry Army Marketing](https://www.industryarmymarketing.com/). We want a person following a company from a desk and a person planning a shift in the field to be able to start with the same facts. What they do with those facts will be very different.",
+      "sections": [
+        {
+          "heading": "What C$455 million means at the Troilus project",
+          "paragraphs": [
+            "On December 3, 2026, Troilus Mining, Hitachi Construction Machinery and Wajax [announced a letter of award](https://investors.wajax.com/2026-12-03-TROILUS,-HITACHI-AND-WAJAX-ANNOUNCE-MINING-FLEET-PARTNERSHIP-TO-ADVANCE-QUEBEC-GOLD-COPPER-PROJECT-TOWARD-CONSTRUCTION) covering the supply and long-term support of a mining fleet for the Troilus gold-copper project in north-central Québec. [The Mining Minute covered the framework](https://theminingminute.com/article/minute-copper-2026-12-07-troilus-hitachi-framework) and [the planned equipment](https://theminingminute.com/article/minute-copper-2026-12-07-troilus-hitachi-fleet).",
+            "The partners described 40 trucks in the 320-tonne class and four hydraulic mining shovels. They estimated C$455 million in planned fleet capital spending. Purchases and deliveries would happen in stages as the project advanced.",
+            "The release also gave a much larger figure, C$1.9 billion in estimated value over a planned 26-year mine life. That estimate includes the fleet capital, with parts, maintenance and service among the other anticipated costs. Adding the two figures together would count the equipment twice. Neither figure represents a cheque written at signing or guaranteed revenue for a supplier.",
+            "A financial reader can now ask when the spending might land. A service manager can ask which parts need to be available before the first machines go into rotation. Both questions start with the word “phased.”"
+          ]
+        },
+        {
+          "heading": "The work that starts before a truck moves",
+          "paragraphs": [
+            "The announcement connects manufacturing in Guelph, Ontario, with support in Québec. It describes a role for Wajax in parts, maintenance and technical service, along with plans for training at the site and in nearby communities.",
+            "Take that into a planning meeting. If the first group of trucks arrives months before the next group, when does the first intake of operators need to finish training? Who has the tooling to service that class of machine? What has to sit in a local parts room because waiting on freight would tie up a truck?",
+            "Those are questions we’d put to a fleet superintendent. The announcement leaves them open. A useful publication gives an operator a way to recognise the next development worth watching. It would take a separate procurement notice to tell a contractor that a particular package was open for bids.",
+            "The people we want to hear from include the mechanic who can explain a parts delay, the dispatcher who knows what a road closure costs and the instructor who can describe what changes when a crew goes up a truck class. Their experience helps readers see what’s involved in getting from a capital plan to a working fleet."
+          ]
+        },
+        {
+          "heading": "A drill result and a running plant need different evidence",
+          "paragraphs": [
+            "An exploration update is often the first time a reader hears about a project. That early interest can carry through years of news. The hard part is keeping track of what each announcement actually establishes.",
+            "A geologist reading a drill result might first check the location of the hole and whether the reported length represents the drilled interval or an estimate of true width. Later, a processing specialist will want to know how a particular sample behaved in a test. That brings us to a very specific percentage.",
+            "[Brixton Metals reported 97.0% gold recovery](https://www.globenewswire.com/news-release/2026/10/20/3384272/0/en/brixton-metals-reports-97-0-gold-recovery-in-initial-metallurgical-work-from-the-trapper-gold-target.html) in early work on the Trapper target in British Columbia. The result came from one high-grade composite, a sample made by combining selected material. Gravity concentration and rougher flotation together produced the reported figure. [Our headline put the sample beside the percentage](https://theminingminute.com/article/brixton-trapper-scoping-gold-recovery).",
+            "If you drop the words “one high-grade composite,” a reader might walk away believing someone had established how much gold a future plant would recover across the deposit. The next sensible question is how other material performs under comparable conditions.",
+            "Now move to a different company, country and stage of work. [Eldorado Gold reported](https://www.globenewswire.com/news-release/2026/10/26/3388599/0/en/eldorado-gold-announces-tailings-filter-presses-operational-at-skouries.html) on October 26, 2026, that two tailings filter presses were operating at Skouries in Greece. These presses remove water from material left after processing. How close did two machines bring the plant to its planned capacity?",
+            "Four operating presses were needed to support commercial production on sulphide ore. Five would support the plant’s design rate. The sixth was a spare. [The Mining Minute’s brief](https://theminingminute.com/article/skouries-first-two-tailings-filter-presses) gave readers a reason to follow the next commissioning update. A reader who knows the count can tell how much progress the next press represents."
+          ]
+        },
+        {
+          "heading": "The shift underground and the shift at the refinery",
+          "paragraphs": [
+            "One reason we follow equipment technology is that an apparently small design change can raise a very practical question about a shift.",
+            "[Our coverage of Cambrian College and Eaton](https://theminingminute.com/article/minute-mining-2026-11-18-a75022e3b6) described funding to build a prototype portable charger for heavy electric mining vehicles. The idea is to move the charging equipment underground as the work advances. For a supervisor, the question is how much travel to a fixed charger that arrangement might save. A field trial could start to answer it.",
+            "Further along the supply chain, [Metso says](https://www.metso.com/corporate/media/news/2026/12/metso-launches-renewed-outotec-anode-preparation-machine-for-high-performance-copper-electrorefining/) its updated Outotec machine can prepare more than 450 copper anodes per hour for electrorefining. [Our December 15 brief](https://theminingminute.com/article/minute-2026-12-15-metso-anode-preparation-machine) follows the changes to inspection and robotic handling. A refinery manager considering a purchase might ask how often the machine has to stop, what gets rejected and which station limits the line over a full shift.",
+            "The manufacturer can tell us the machine’s rated performance. An operator can tell us what happened at two in the morning on a particular line. Both belong in industry media, with the source of each made clear."
+          ]
+        },
+        {
+          "heading": "What has to survive a one-minute read?",
+          "paragraphs": [
+            "The short brief is an editorial choice. A reader should be able to leave with one development, the name of the person or organisation behind it, the date, the units and the qualification that matters most. We link to the reporting or original record so readers can go deeper.",
+            "Take Trapper. The company released the result on October 20. Our brief ran on October 30. Keeping those dates separate lets a geologist put the test in sequence even if they discovered our story months later. The same detail helps anyone checking a summary produced by an AI search tool.",
+            "Our [topic pages](https://theminingminute.com/categories/) give readers another way in. Someone who arrived for copper can follow the processing equipment. Someone following mine development can look for an update on the infrastructure needed to move material. The route through a publication can follow a person’s job."
+          ]
+        },
+        {
+          "heading": "How much can six minutes change a truck’s shift?",
+          "paragraphs": [
+            "We’d spend a morning with a dispatcher following one truck around a complete circuit. Where did it pick up its load? Where did the load go? When was the truck back in position for the next one?",
+            "Try this on the back of a shift sheet. Imagine a truck takes 30 minutes to complete a circuit. Give it six uninterrupted hours on that route and there’s room for 12 trips. Add six minutes to each circuit and the same window allows ten trips. Over those six hours, where did the other two loads go?",
+            "We made up those times to show why we’d ask for the route behind a production figure. A longer run to a new destination could explain every extra minute. So could a wait at the shovel, or a queue at the other end. Each explanation gives us a different person to interview.",
+            "A dispatcher could walk us through the destinations on the shift sheet. An engineer could show how the route changes as the pit deepens. The person in the cab might point to a stretch of road that deserves a closer look. With permission to share a simple sketch of the circuit, we could give readers a way to follow all three accounts.",
+            "That’s a story a road contractor might save. It also gives the reader studying the mine plan a useful question about the haul distances behind next year’s figures."
+          ]
+        },
+        {
+          "heading": "What would a local supplier want to know?",
+          "paragraphs": [
+            "Go back to the training plans in the Troilus announcement. Picture someone running a small welding shop in a nearby community. She’s weighing whether to take on another apprentice. What could a trade publication find out that would help her think that through?",
+            "We’d start by asking who expects to do the work. Will the equipment supplier handle repairs in its own facilities? Does the mine expect to use a local shop for particular jobs? Who can explain how a shop gets considered, and where will that information appear when it’s available?",
+            "Then we’d take those questions to the people running the training program. Which skills will the first intake cover? Where will practical instruction take place? Can somebody already employed by a small business attend? If a course runs during working hours, a shop owner might have to arrange cover before an apprentice can take a place.",
+            "There’s a useful follow-up for a reporter once a program gets going. Ask how many people enrolled, how many completed the course and how many went on to use that training at work. Find out which group of students each figure covers and when somebody last checked in with them. Give a graduate room to explain what the first week on the job was like.",
+            "A story that starts in the capital budget can end up on the lunchroom table of a family business. That’s a reader we have in mind when we decide which details deserve a second call."
+          ]
+        },
+        {
+          "heading": "Did the date move, or did the milestone change?",
+          "paragraphs": [
+            "Imagine a project update in March says a piece of equipment should ship in September. A June presentation shows a November date beside the same equipment. A reader sends us both documents and asks what caused the delay.",
+            "The first thing we’d do is read the captions. If November refers to the start of commissioning, the two dates could fit comfortably on the same calendar. If both refer to shipment from the factory, we have a specific change to ask about. And if the presentation simply says “delivery,” we’d ask where the supplier expects to hand the equipment over.",
+            "For a broadcaster preparing a short interview, that homework buys time. The opening question can go straight to the point. “Which date are you working towards for the machine to arrive on site, and what has to be ready when it gets there?”",
+            "We’d keep the earlier announcement linked in the follow-up. Anyone who quoted the March date in a meeting could go back and see exactly what the company expected at the time."
+          ]
+        },
+        {
+          "heading": "What can a photograph settle?",
+          "paragraphs": [
+            "Suppose a reader sends us a picture of a shovel coming together in a laydown yard. We’d ask who took it, when they were there, which machine we’re looking at and whether we have permission to run it. Then we’d ask the photographer to talk us through one detail a casual reader might miss.",
+            "Maybe the interesting part of the picture is the empty space beside the machine. What’s due to go there? Which crew needs that space next? Could the photographer point us to someone who organised the assembly work?",
+            "If we can establish the date, location and stage of assembly, the photograph gives readers a moment they can place on the project calendar. We can come back to that same spot when the crew hands the machine over and ask what happened between the two pictures."
+          ]
+        },
+        {
+          "heading": "Where can a contractor check for open work?",
+          "paragraphs": [
+            "Start with the project owner’s current procurement information. Ask who is accepting expressions of interest and where the scope, location and closing date are posted. A story announcing a fleet agreement can help you identify whom to ask. Only the buyer can confirm what work is open and how to apply."
+          ]
+        },
+        {
+          "heading": "Where equipment advertising fits",
+          "paragraphs": [
+            "We also work on the commercial side of the equipment industry. [Kong Tractors](https://kongtractors.com/) helps people explore equipment hire, repairs and sales. It speaks to a problem every fleet owner recognises. How do you keep the iron working?",
+            "There’s an important line between that business and a story about Troilus. The fleet announcement names Troilus, Hitachi and Wajax as the parties to the agreement. We mention Kong Tractors here to explain our own commercial interest in equipment.",
+            "Industry Army Marketing publishes The Mining Minute and sells advertising. Our [editorial standards](https://theminingminute.com/editorial/) set out how we identify sponsorships, handle corrections and separate paid work from editorial judgement. A supplier can pay for visibility. Our reporting still has to stand on the evidence."
+          ]
+        },
+        {
+          "heading": "The next call we’d like to get",
+          "paragraphs": [
+            "The number that started this story was C$455 million. The call we’d love to get is from someone who once had to prepare a parts room for the first delivery of a new class of truck.",
+            "Which part did you stock too late? What did the crew learn in the first month that changed the order for the second? Which question should a new superintendent ask before the first shipment leaves the factory?",
+            "If you’ve done that work, [send the editorial desk a story idea](https://theminingminute.com/inside-industry/). Tell us your role and what you can share on the record. There’s a good chance the person looking at the capital figure would like to hear your answer, too."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Troilus, Hitachi and Wajax fleet announcement",
+          "href": "https://investors.wajax.com/2026-12-03-TROILUS,-HITACHI-AND-WAJAX-ANNOUNCE-MINING-FLEET-PARTNERSHIP-TO-ADVANCE-QUEBEC-GOLD-COPPER-PROJECT-TOWARD-CONSTRUCTION"
+        },
+        {
+          "label": "The Mining Minute on the fleet supply agreement",
+          "href": "https://theminingminute.com/article/minute-copper-2026-12-07-troilus-hitachi-framework"
+        },
+        {
+          "label": "The planned Troilus equipment",
+          "href": "https://theminingminute.com/article/minute-copper-2026-12-07-troilus-hitachi-fleet"
+        },
+        {
+          "label": "Brixton Metals on the Trapper test",
+          "href": "https://www.globenewswire.com/news-release/2026/10/20/3384272/0/en/brixton-metals-reports-97-0-gold-recovery-in-initial-metallurgical-work-from-the-trapper-gold-target.html"
+        },
+        {
+          "label": "The Mining Minute on sample size and recovery",
+          "href": "https://theminingminute.com/article/brixton-trapper-scoping-gold-recovery"
+        },
+        {
+          "label": "Eldorado Gold on commissioning at Skouries",
+          "href": "https://www.globenewswire.com/news-release/2026/10/26/3388599/0/en/eldorado-gold-announces-tailings-filter-presses-operational-at-skouries.html"
+        },
+        {
+          "label": "The Mining Minute on the Skouries presses",
+          "href": "https://theminingminute.com/article/skouries-first-two-tailings-filter-presses"
+        },
+        {
+          "label": "The portable charging project at Cambrian College",
+          "href": "https://theminingminute.com/article/minute-mining-2026-11-18-a75022e3b6"
+        },
+        {
+          "label": "Metso’s anode preparation machine announcement",
+          "href": "https://www.metso.com/corporate/media/news/2026/12/metso-launches-renewed-outotec-anode-preparation-machine-for-high-performance-copper-electrorefining/"
+        },
+        {
+          "label": "The Mining Minute on copper processing technology",
+          "href": "https://theminingminute.com/article/minute-2026-12-15-metso-anode-preparation-machine"
+        },
+        {
+          "label": "The Mining Minute editorial standards",
+          "href": "https://theminingminute.com/editorial/"
+        }
+      ]
+    },
+    "publishedAt": "2026-12-19T17:48:42Z",
+    "date": "December 19, 2026"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "industry publishing",
+    "plural": "businesses",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "What arrives when the page loads?",
+        "a": "HTML is the document a server sends when somebody requests a page. It can contain headings, paragraphs, ordinary links, image descriptions and tables. A browser can also run JavaScript to fetch more information and change what appears."
+      },
+      {
+        "q": "What belongs in a clean XML sitemap?",
+        "a": "A sitemap is a list of addresses we want search engines to discover. For a trade publication, those might include the main directory, company profiles, topic pages, useful guides and individual stories. We want the preferred public address for each item, often called its canonical URL."
+      },
+      {
+        "q": "Why offer both feed.xml and feed.json?",
+        "a": "A sitemap helps someone discover the collection. A feed helps someone follow what’s changing."
+      },
+      {
+        "q": "Can an AI crawler read my website?",
+        "a": "Start with the page you send to your best prospects. On a desktop browser, open the page source and look for the sentence that answers the customer’s question. Check that it appears in a heading or paragraph. Finding it inside a block of application data tells you less about what a simple reader can see."
+      },
+      {
+        "q": "What happens when the shop changes its service area?",
+        "a": "Let’s follow a change through that Fraser Valley repair business. Imagine the shop starts sending a technician to Chilliwack on Thursdays. Within a week, dispatch gets a familiar question. “My excavator is down in Chilliwack today. Can you get here this afternoon?”"
+      },
+      {
+        "q": "Which page should we change first?",
+        "a": "Start with the page the customer actually used. Ask them to send the link if they still have it. You may find that a guide to hydraulic repairs has become the front door to the business. It could be the page a site supervisor saved last winter and still sends to every new foreman."
+      },
+      {
+        "q": "How do we correct a story someone else has shared?",
+        "a": "Keep the original link working and put a dated note near the affected passage. Suppose a trade publication ran a story saying the shop now offers weekday callouts in Chilliwack. The shop tells the editor that Thursday was the only day available when the story ran."
+      },
+      {
+        "q": "Does fixing the article fix every copy?",
+        "a": "No. A partner might have copied the original summary into a directory that they maintain themselves. Open the directory entry, the article preview and the feed item. Read each summary as if that were all the customer had in front of them. If the Thursday condition disappears in a short preview, move it closer to the beginning."
+      },
+      {
+        "q": "How do we know the change helped?",
+        "a": "Give the corrected page to someone outside the office and ask what they’d do if the machine stopped on Monday morning. Can they tell you when the crew travels, what to send and who confirms the appointment?"
+      }
+    ],
+    "slug": "static-server-rendered-sites-ai-crawlers",
+    "title": "Why Static and Server-Rendered Sites Win in the Age of AI Crawlers",
+    "cardTitle": "How AI crawlers read a website",
+    "excerpt": "What reaches a reader on the first request, how to keep a story easy to find and what we learned by comparing 591 article links.",
+    "metaDescription": "Learn how IAM uses HTML, XML sitemaps and feeds to make articles easier to discover, with a real check of 591 story links from The Mining Minute.",
+    "imageAlt": "A technician checks an excavator service page on a phone beside a parked orange crawler excavator.",
+    "imageCaption": "Editorial illustration by Industry Army Marketing, created with AI. An imagined Fraser Valley equipment yard illustrates the article’s repair example.",
+    "image": "/journal/iam-publishing/static-server-rendered-sites-ai-crawlers.jpg",
+    "ogImage": "/journal/iam-publishing/static-server-rendered-sites-ai-crawlers-share.jpg",
+    "ogImageAlt": "Editorial illustration by Industry Army Marketing. A technician checks an excavator service page on a phone beside a parked orange crawler excavator.",
+    "manuscript": {
+      "category": "Build Journal",
+      "seoTitle": "Static sites, server rendering and AI crawlers | Industry Army Marketing",
+      "graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.industryarmymarketing.com/#organization",
+          "name": "Industry Army Marketing",
+          "url": "https://www.industryarmymarketing.com/"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.industryarmymarketing.com/#website",
+          "url": "https://www.industryarmymarketing.com/",
+          "name": "Industry Army Marketing",
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          }
+        },
+        {
+          "@type": "Blog",
+          "@id": "https://www.industryarmymarketing.com/blog#blog",
+          "url": "https://www.industryarmymarketing.com/blog",
+          "name": "Build Journal",
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/#website"
+          },
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.industryarmymarketing.com/blog/static-server-rendered-sites-ai-crawlers#webpage",
+          "url": "https://www.industryarmymarketing.com/blog/static-server-rendered-sites-ai-crawlers",
+          "name": "Why Static and Server-Rendered Sites Win in the Age of AI Crawlers",
+          "description": "Learn how IAM uses HTML, XML sitemaps and feeds to make articles easier to discover, with a real check of 591 story links from The Mining Minute.",
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/#website"
+          },
+          "mainEntity": {
+            "@id": "https://www.industryarmymarketing.com/blog/static-server-rendered-sites-ai-crawlers#article"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.industryarmymarketing.com/blog/static-server-rendered-sites-ai-crawlers#article",
+          "url": "https://www.industryarmymarketing.com/blog/static-server-rendered-sites-ai-crawlers",
+          "headline": "Why Static and Server-Rendered Sites Win in the Age of AI Crawlers",
+          "description": "Learn how IAM uses HTML, XML sitemaps and feeds to make articles easier to discover, with a real check of 591 story links from The Mining Minute.",
+          "mainEntityOfPage": {
+            "@id": "https://www.industryarmymarketing.com/blog/static-server-rendered-sites-ai-crawlers#webpage"
+          },
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/blog#blog"
+          },
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "author": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "inLanguage": "en-CA",
+          "articleSection": "Build Journal",
+          "keywords": [
+            "server-rendered HTML",
+            "static websites",
+            "AI crawlers",
+            "XML sitemaps",
+            "RSS",
+            "JSON Feed"
+          ],
+          "about": [
+            {
+              "@type": "Thing",
+              "name": "server-rendered HTML"
+            },
+            {
+              "@type": "Thing",
+              "name": "static websites"
+            },
+            {
+              "@type": "Thing",
+              "name": "AI crawlers"
+            }
+          ],
+          "citation": [
+            "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+            "https://www.industryarmymarketing.com/sitemap.xml",
+            "https://www.industryarmymarketing.com/rss.xml",
+            "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+            "https://www.rssboard.org/rss-specification",
+            "https://www.jsonfeed.org/version/1.1/",
+            "https://theminingminute.com/feed.xml",
+            "https://theminingminute.com/data/articles.json",
+            "https://developers.openai.com/api/docs/bots",
+            "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+          ]
+        }
+      ]
+    },
+    "richContent": {
+      "intro": "Open a story on your phone, copy the link and send it to a customer. What goes with it?\n\nAt Industry Army Marketing, we want the first thing our server sends back to contain the story. The headline, the answer, the date and the link to the evidence should arrive together. If the reader never touches a menu, opens a map or runs a calculator, they should still get what you promised them.\n\nThere’s a simple reason we favour static and server-rendered HTML for publishing. It gives readers, search engines and AI crawlers a useful page on the first request. That’s one less thing that has to go right before somebody can read your work.",
+      "sections": [
+        {
+          "heading": "The sentence we want a crawler to find",
+          "paragraphs": [
+            "Take a business that repairs heavy equipment in the Fraser Valley. Imagine it offers mobile repairs for excavators in Langley and Abbotsford, with hydraulic cylinders sent to a workshop for rebuilding. A customer with a machine down needs to know whether to arrange transport.",
+            "Here’s the sentence we’d want that customer to find on the service page.",
+            "“We diagnose excavator hydraulic problems on site in Langley and Abbotsford. We take cylinders back to the shop for rebuilding.”",
+            "A dispatcher could use that line to answer a call. A search engine can connect a service with a place. A reader who sees only those two sentences knows which part of the work may require a trip to the shop.",
+            "Now imagine that information sits in a tool that asks visitors to choose a machine, enter a postal code and select a repair type. We’d keep the tool. It’s a good way to route a service request. We’d also put the two sentences on the page itself. A customer may want to check the service before handing over their details."
+          ]
+        },
+        {
+          "heading": "What arrives when the page loads?",
+          "paragraphs": [
+            "HTML is the document a server sends when somebody requests a page. It can contain headings, paragraphs, ordinary links, image descriptions and tables. A browser can also run JavaScript to fetch more information and change what appears.",
+            "A static page is prepared ahead of time. That works well for an equipment guide that changes when an editor revises it. The finished page can be stored close to readers and served many times. When the guide changes, the publisher needs to replace the stored version so the correction reaches people.",
+            "A server-rendered page can be assembled when someone requests it. Picture a publication’s front page on a busy news day. The server can gather the newest briefs and return a document with the headlines and links already in place. Caching can save repeated work, provided the publication has a way to refresh old copies.",
+            "With client-side rendering, the browser may receive a small starting document and instructions to request the story later. [Google explains](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) how it processes JavaScript, including a separate rendering stage. Some crawlers have no way to run those instructions. Others may never interact with a button or complete a form.",
+            "We use the strengths of each approach. Send the story first. Let the interactive map, filter or quote tool help a reader take the next step."
+          ]
+        },
+        {
+          "heading": "How our Build Journal handles a new story",
+          "paragraphs": [
+            "Our [Build Journal](https://www.industryarmymarketing.com/blog) combines pages prepared in advance with articles our server can assemble as new material becomes available. A newly published story can have its own address, headline, byline, publication time and body text in the HTML a reader receives.",
+            "There are several ways a reader might find that address. Someone browsing the journal can follow an ordinary link. A search engine can discover it in [our XML sitemap](https://www.industryarmymarketing.com/sitemap.xml). A subscriber’s news reader can pick it up in [our RSS feed](https://www.industryarmymarketing.com/rss.xml).",
+            "Here’s the detail that matters to a business owner. If you correct the service area in a story, you should be able to send the same link back to the customer who caught the mistake. They should see the correction. The job includes looking after that address for as long as people rely on it."
+          ]
+        },
+        {
+          "heading": "What belongs in a clean XML sitemap?",
+          "paragraphs": [
+            "A sitemap is a list of addresses we want search engines to discover. For a trade publication, those might include the main directory, company profiles, topic pages, useful guides and individual stories. We want the preferred public address for each item, often called its canonical URL.",
+            "Say the same article can be opened from an email campaign, a directory and the front page. Each visit might carry a different tracking code. We want the sitemap to point to the clean story address. That gives everyone a consistent place to find it again.",
+            "Dates deserve the same care. [Google’s sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) says the last modification date should reflect a meaningful change. Correcting the work a contractor offers is meaningful. Changing the copyright year at the bottom of every page tells a reader very little about the age of that advice.",
+            "A sitemap gives a search engine a way to discover a URL. The search engine still decides when to visit, which pages to index and what to show for a particular question."
+          ]
+        },
+        {
+          "heading": "Why offer both feed.xml and feed.json?",
+          "paragraphs": [
+            "A sitemap helps someone discover the collection. A feed helps someone follow what’s changing.",
+            "RSS is a familiar way to send recent headlines, summaries, dates and links to readers and other software. The file might be called feed.xml or rss.xml. [The RSS specification](https://www.rssboard.org/rss-specification) describes how the items fit together. A subscriber can follow dozens of trade publications and see new stories in one place.",
+            "[JSON Feed](https://www.jsonfeed.org/version/1.1/) describes a similar collection in a format many applications already use. A file called feed.json could supply a mobile reader or a partner’s news page. In a dual-feed setup, both versions should send a reader to the same article. The same item should also keep its identity when an editor fixes a typo.",
+            "That’s the direction we like for sites that serve both audiences. Our publications use different combinations. IAM offers RSS at rss.xml. The Mining Minute publishes [an RSS feed](https://theminingminute.com/feed.xml) and maintains [a JSON collection of articles](https://theminingminute.com/data/articles.json) in its own format. A custom JSON export and a standards-based JSON Feed have different structures. We check which format the receiving application expects. We also avoid assuming that every AI search tool subscribes to either feed. The article itself still has to stand on its own."
+          ]
+        },
+        {
+          "heading": "The 591-link check",
+          "paragraphs": [
+            "We compared the article records in a December 18, 2026 build of The Mining Minute with the story links in that build’s RSS file. We took the public address for each article and checked both lists for missing and repeated addresses.",
+            "There were 591 distinct article addresses on each side. Every address in the JSON collection appeared in RSS, and every RSS story address had a corresponding article record.",
+            "Why bother checking in both directions? Two files can have the same number of entries and disagree about which story went out. One might still carry a withdrawn URL while the other includes a new story. A simple count would look fine.",
+            "That check tells us the two lists agreed at that moment. We’d need a separate check to know if each page opened, whether its lead image matched the story or whether two different addresses covered the same announcement. Whether a search engine chose to cite a story is a different question again."
+          ]
+        },
+        {
+          "heading": "Can an AI crawler read my website?",
+          "paragraphs": [
+            "Start with the page you send to your best prospects. On a desktop browser, open the page source and look for the sentence that answers the customer’s question. Check that it appears in a heading or paragraph. Finding it inside a block of application data tells you less about what a simple reader can see.",
+            "Next, follow a regular link from your homepage or category page to that service. Try the route on a phone. If a page arrives with a giant photograph and the answer is six screens down, moving two sentences up may help more than another round of technical work.",
+            "Finally, have the person who runs your site check whether the crawlers you want can reach it. [OpenAI distinguishes its search crawler from its training crawler](https://developers.openai.com/api/docs/bots). [Perplexity publishes its own crawler guidance](https://docs.perplexity.ai/docs/resources/perplexity-crawlers). A permission setting, a server response and an appearance in a specific answer are three separate things to verify."
+          ]
+        },
+        {
+          "heading": "What happens when the shop changes its service area?",
+          "paragraphs": [
+            "Let’s follow a change through that Fraser Valley repair business. Imagine the shop starts sending a technician to Chilliwack on Thursdays. Within a week, dispatch gets a familiar question. “My excavator is down in Chilliwack today. Can you get here this afternoon?”",
+            "The owner checks the website. The new service page says Thursday visits are available by appointment. The homepage says “Mobile service across the Fraser Valley.” The booking form lets a customer in Chilliwack request any weekday. Each person who worked on the update thought they’d covered it.",
+            "We’d start by asking dispatch to finish one sentence. What can a customer count on when they submit the form?",
+            "“Chilliwack excavator inspections run on Thursdays by appointment. Send us your location and machine model. Our dispatcher will call to confirm the next available visit.”",
+            "That gives us a sentence to check against every place a customer might start."
+          ]
+        },
+        {
+          "heading": "Which page should we change first?",
+          "paragraphs": [
+            "Start with the page the customer actually used. Ask them to send the link if they still have it. You may find that a guide to hydraulic repairs has become the front door to the business. It could be the page a site supervisor saved last winter and still sends to every new foreman.",
+            "Put the booking condition beside the phone number on that guide. Link to the service page for the full schedule and explain which details dispatch needs. Then follow the booking process as far as the final button. If the form lets someone choose Tuesday, does the wording make clear whether they’ve requested a callback or booked a technician?",
+            "There’s a good test for that last screen. Read the button label to the dispatcher. If it says “Confirm my appointment” and the dispatcher still has to check the route, try “Request a visit.” A clear button can spare someone a long wait at the gate."
+          ]
+        },
+        {
+          "heading": "How do we correct a story someone else has shared?",
+          "paragraphs": [
+            "Keep the original link working and put a dated note near the affected passage. Suppose a trade publication ran a story saying the shop now offers weekday callouts in Chilliwack. The shop tells the editor that Thursday was the only day available when the story ran.",
+            "We’d correct the sentence and explain the error in plain language. “An earlier version said the crew travelled to Chilliwack every weekday. The shop confirmed that visits are available on Thursdays by appointment.” Add the date of the correction and retain the date the story first appeared.",
+            "If the shop later adds a second service day, that’s a change in the business. Label it as an update and give the date the new schedule takes effect. A reader looking back at an old estimate can then work out which arrangement applied at the time."
+          ]
+        },
+        {
+          "heading": "Does fixing the article fix every copy?",
+          "paragraphs": [
+            "No. A partner might have copied the original summary into a directory that they maintain themselves. Open the directory entry, the article preview and the feed item. Read each summary as if that were all the customer had in front of them. If the Thursday condition disappears in a short preview, move it closer to the beginning.",
+            "Ask a partner who published the old wording to update their copy. Give them the exact sentence, the corrected link and a contact who can confirm the schedule. An email already sitting in a customer’s inbox may still carry the original wording. That’s one reason to put a link to current availability in a seasonal newsletter."
+          ]
+        },
+        {
+          "heading": "How do we know the change helped?",
+          "paragraphs": [
+            "Give the corrected page to someone outside the office and ask what they’d do if the machine stopped on Monday morning. Can they tell you when the crew travels, what to send and who confirms the appointment?",
+            "For the next few weeks, have dispatch count how often callers expect a same-day visit in Chilliwack. Keep a count of all Chilliwack enquiries alongside it. Three misunderstandings out of ten calls and three out of fifty tell you different things. If the same question keeps coming up, ask which page those callers saw. That’s where we’d start the next edit."
+          ]
+        },
+        {
+          "heading": "Where a publishing house earns its keep",
+          "paragraphs": [
+            "The part of SEO we want to change is what happens after the page goes up. A company adds a service area. A machine becomes available again. A manufacturer revises a specification that readers have been using for months.",
+            "A publishing house should have a way to hear about that change, update the page people already share and check what the next reader receives. That’s why we put so much thought into the first document, the links pointing to it and the feeds carrying the news.",
+            "The test we come back to is the one a dispatcher can run between calls. If I send this page to the person standing next to the excavator, will they know whether to book a truck?"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Google’s JavaScript SEO guidance",
+          "href": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics"
+        },
+        {
+          "label": "The IAM sitemap",
+          "href": "https://www.industryarmymarketing.com/sitemap.xml"
+        },
+        {
+          "label": "The IAM RSS feed",
+          "href": "https://www.industryarmymarketing.com/rss.xml"
+        },
+        {
+          "label": "Google’s guide to sitemaps",
+          "href": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+        },
+        {
+          "label": "RSS 2.0 specification",
+          "href": "https://www.rssboard.org/rss-specification"
+        },
+        {
+          "label": "JSON Feed version 1.1",
+          "href": "https://www.jsonfeed.org/version/1.1/"
+        },
+        {
+          "label": "The Mining Minute RSS feed",
+          "href": "https://theminingminute.com/feed.xml"
+        },
+        {
+          "label": "The Mining Minute JSON article collection",
+          "href": "https://theminingminute.com/data/articles.json"
+        },
+        {
+          "label": "OpenAI web crawlers",
+          "href": "https://developers.openai.com/api/docs/bots"
+        },
+        {
+          "label": "Perplexity web crawlers",
+          "href": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+        }
+      ]
+    },
+    "publishedAt": "2026-12-19T17:48:42Z",
+    "date": "December 19, 2026"
+  },
+  {
+    "brand": "Industry Army Marketing",
+    "trade": "Industry publishing",
+    "tradeShort": "industry publishing",
+    "plural": "businesses",
+    "video": null,
+    "imageKey": "build-journal",
+    "city": "Canada",
+    "province": "BC",
+    "category": "Build Journal",
+    "pain": "",
+    "detail": "",
+    "process": "",
+    "contactBusiness": "iam",
+    "faqs": [
+      {
+        "q": "How much do AI citations overlap with Google rankings?",
+        "a": "In July 2025, Ahrefs tested 15,000 detailed questions across search engines and AI assistants. The researchers took the web addresses cited in the answers and checked where those same pages ranked on Google for the original question."
+      },
+      {
+        "q": "What is entity clarity, in plain English?",
+        "a": "An entity is an identifiable person, business, place or thing. Entity clarity means a stranger can tell which business you are, what you do, where you do it and how you relate to the other names on a page."
+      },
+      {
+        "q": "Which third-party mentions carry useful evidence?",
+        "a": "A designer who credits the cabinet shop has supplied a detail the shop cannot supply by itself. Someone else involved in the job has put their name behind an account of who did the work."
+      },
+      {
+        "q": "What should your JSON-LD say?",
+        "a": "Structured data gives software a consistent way to read facts about a page. JSON-LD is a format for writing those facts into the HTML. Think of the name on an invoice and the line describing the work. The customer can see which company supplied which service. You can make that relationship explicit on a webpage too."
+      },
+      {
+        "q": "How do you show E-E-A-T on a service page?",
+        "a": "Google describes E-E-A-T as experience, expertise, authoritativeness and trustworthiness. Trust is central. Google also says E-E-A-T itself isn’t a specific ranking factor. Here’s how we’d use those four ideas to edit one page."
+      },
+      {
+        "q": "Do AI citations actually bring in customers?",
+        "a": "A citation gives a reader a route to your site. Plenty of readers will stay where they are."
+      }
+    ],
+    "slug": "how-ai-search-picks-sources",
+    "title": "How AI Search Actually Picks Who to Cite in ChatGPT, Perplexity and Gemini",
+    "cardTitle": "How AI search picks who to cite",
+    "excerpt": "A practical guide for founders and trade owners who want to know which sources answer a buyer’s question and how to check the result.",
+    "metaDescription": "See how AI citations differ from rankings, what entity clarity and JSON-LD can do, and how to check what ChatGPT, Perplexity and Gemini say about your business.",
+    "imageAlt": "An open project portfolio shows a teal kitchen beside a hinged cabinet door on a quartz counter.",
+    "imageCaption": "Editorial illustration by Industry Army Marketing, created with AI. The cabinet shop and kitchen project are fictional.",
+    "image": "/journal/iam-publishing/how-ai-search-picks-sources.jpg",
+    "ogImage": "/journal/iam-publishing/how-ai-search-picks-sources-share.jpg",
+    "ogImageAlt": "Editorial illustration by Industry Army Marketing. An open project portfolio shows a teal kitchen beside a hinged cabinet door on a quartz counter.",
+    "manuscript": {
+      "category": "Build Journal",
+      "seoTitle": "How ChatGPT, Perplexity and Gemini choose sources | Industry Army Marketing",
+      "graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.industryarmymarketing.com/#organization",
+          "name": "Industry Army Marketing",
+          "url": "https://www.industryarmymarketing.com/"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.industryarmymarketing.com/#website",
+          "url": "https://www.industryarmymarketing.com/",
+          "name": "Industry Army Marketing",
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          }
+        },
+        {
+          "@type": "Blog",
+          "@id": "https://www.industryarmymarketing.com/blog#blog",
+          "url": "https://www.industryarmymarketing.com/blog",
+          "name": "Build Journal",
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/#website"
+          },
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.industryarmymarketing.com/blog/how-ai-search-picks-sources#webpage",
+          "url": "https://www.industryarmymarketing.com/blog/how-ai-search-picks-sources",
+          "name": "How AI Search Actually Picks Who to Cite in ChatGPT, Perplexity and Gemini",
+          "description": "See how AI citations differ from rankings, what entity clarity and JSON-LD can do, and how to check what ChatGPT, Perplexity and Gemini say about your business.",
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/#website"
+          },
+          "mainEntity": {
+            "@id": "https://www.industryarmymarketing.com/blog/how-ai-search-picks-sources#article"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.industryarmymarketing.com/blog/how-ai-search-picks-sources#article",
+          "url": "https://www.industryarmymarketing.com/blog/how-ai-search-picks-sources",
+          "headline": "How AI Search Actually Picks Who to Cite in ChatGPT, Perplexity and Gemini",
+          "description": "See how AI citations differ from rankings, what entity clarity and JSON-LD can do, and how to check what ChatGPT, Perplexity and Gemini say about your business.",
+          "mainEntityOfPage": {
+            "@id": "https://www.industryarmymarketing.com/blog/how-ai-search-picks-sources#webpage"
+          },
+          "isPartOf": {
+            "@id": "https://www.industryarmymarketing.com/blog#blog"
+          },
+          "publisher": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "author": {
+            "@id": "https://www.industryarmymarketing.com/#organization"
+          },
+          "inLanguage": "en-CA",
+          "articleSection": "Build Journal",
+          "keywords": [
+            "AI search citations",
+            "ChatGPT Search",
+            "Perplexity",
+            "Gemini",
+            "entity clarity",
+            "JSON-LD",
+            "AEO",
+            "GEO",
+            "E-E-A-T"
+          ],
+          "about": [
+            {
+              "@type": "Thing",
+              "name": "AI search citations"
+            },
+            {
+              "@type": "Thing",
+              "name": "ChatGPT Search"
+            },
+            {
+              "@type": "Thing",
+              "name": "Perplexity"
+            }
+          ],
+          "citation": [
+            "https://ahrefs.com/blog/ai-search-overlap/",
+            "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+            "https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work",
+            "https://support.google.com/gemini/answer/14143489?hl=en",
+            "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+            "https://ahrefs.com/blog/mention-types-ai-visibility/",
+            "https://developers.google.com/search/docs/appearance/structured-data/organization",
+            "https://validator.schema.org/",
+            "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+            "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+            "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+          ]
+        }
+      ]
+    },
+    "richContent": {
+      "intro": "Your cabinet shop ranks first on Google for “kitchen renovations Langley.” On Friday a homeowner asks ChatGPT, “Who can replace my cabinet doors in Langley without pulling out the quartz counters?” The answer names a smaller shop two streets over.\n\nYou check Google again. You’re still first.\n\nHere’s the part worth investigating. Your homepage promises beautiful kitchens. The other shop has a page about keeping existing cabinet boxes, a photograph of a finished job with the original counters and a local designer who credits the shop for the door work. Which page would you send to that homeowner?\n\n**When AI search tools use the web, they can look up several parts of a question, draw on different sources and attach links to individual claims.** The page that ranks first for one search phrase may answer only part of the question. Your best opportunity is to publish the specific fact a customer needs and give people a way to check it.\n\nThe two shops in this example are fictional. The difference between a ranking and a citation is measurable.",
+      "sections": [
+        {
+          "heading": "How much do AI citations overlap with Google rankings?",
+          "paragraphs": [
+            "In July 2025, [Ahrefs tested 15,000 detailed questions](https://ahrefs.com/blog/ai-search-overlap/) across search engines and AI assistants. The researchers took the web addresses cited in the answers and checked where those same pages ranked on Google for the original question.",
+            "Of the pages cited in the body of ChatGPT’s answers, 8% appeared in Google’s top ten. The corresponding share was 8.6% for Gemini and 28.6% for Perplexity.",
+            "Read those numbers in the right direction. The researchers started with citations and looked up rankings. They didn’t start with businesses ranked first and count how often each got picked. You can’t use the study to put an 8% chance on your own homepage.",
+            "There’s a second wrinkle. The comparison used the question the researcher typed. An assistant might also have searched for cabinet refacing, replacement doors and installers who work with existing stone counters. Your page could rank well for one of those searches and be invisible for the others.",
+            "The study captured a moment in time. The useful lesson for a founder is durable. Keep tracking rankings, then add a separate check for the pages that actually show up when customers describe a job."
+          ]
+        },
+        {
+          "heading": "What ChatGPT, Perplexity and Gemini do with a question",
+          "paragraphs": [
+            "**ChatGPT Search** can turn a question into one or more targeted searches. [OpenAI’s explanation](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) describes how location and relevant context can help shape those searches. “Can anyone near me do this?” may have a very different meaning after a conversation about keeping an existing kitchen.",
+            "**Perplexity** [describes searching the web](https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work), combining relevant information and attaching numbered references. Open one beside a business name. A directory may support the claim that a shop works in Langley. It may say nothing about whether the crew will keep your counters in place.",
+            "**Gemini Apps** can show sources and related content. [Google explains](https://support.google.com/gemini/answer/14143489?hl=en) that some links are there to help you explore a subject further. If you’re reporting results to your team, record where the link appeared and what it supports.",
+            "Google’s own search results have separate AI features. In its [guide to generative AI in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), Google describes “query fan-out,” where the system sends out several related searches to fill in different parts of an answer. That helps explain why one response can draw on a business page, a manufacturer’s guide and a local project story.",
+            "None of these descriptions gives us a formula for winning the next citation. They do give us a useful way to look at our shop. What could an assistant learn from each available page, and which detail would it still have to guess?"
+          ]
+        },
+        {
+          "heading": "What is entity clarity, in plain English?",
+          "paragraphs": [
+            "An entity is an identifiable person, business, place or thing. Entity clarity means a stranger can tell which business you are, what you do, where you do it and how you relate to the other names on a page.",
+            "Take a photograph of a kitchen. The designer posts it under a project nickname. The builder calls it the Brookswood renovation. The cabinet shop uses a photograph of the same room on a page called “Our work.” A homeowner looking at all three pages might still struggle to work out who made the doors.",
+            "One caption can do a surprising amount of work.",
+            "“Example Cabinet Studio made and installed the painted maple doors for this Brookswood kitchen in Langley, BC. The homeowner kept the cabinet boxes and quartz counters. The designer selected the finish.”",
+            "Now a reader can distinguish the person who chose the colour from the company that hung the doors. Link the company name to its service page and the designer’s name to the relevant project, with permission. Use the same trading name on your contact page, business profile and supplier listings.",
+            "Keywords still help. Someone calls it refacing. Someone else searches for new cupboard doors. Use the terms your customers use, then explain exactly what’s included. A business owner can usually get the language right by listening to the first minute of a sales call."
+          ]
+        },
+        {
+          "heading": "How the same problem shows up for founders",
+          "paragraphs": [
+            "Imagine you sell scheduling software to field service companies. A buyer asks whether a dispatcher in Calgary can assign a job to a technician in Vancouver and have both people see the right local time. Your homepage says “built for growing teams.” Your help centre has the answer buried in a release note from two years ago.",
+            "Give that question its own place in your documentation. Walk through one booking with both clocks visible. Explain which time appears in the customer’s confirmation and what happens if the technician changes the appointment from a phone. Include the plan and version you tested.",
+            "Now ask a customer who manages two dispatch offices what used to go wrong. Perhaps staff copied the wrong time from a calendar invitation into a text message. That detail tells you exactly which screenshot to add and gives the customer a reason to share the page with a new employee.",
+            "The business outcome is easy to check. When a prospective buyer books a live demo, ask which part of the scheduling workflow they still need to see. The answer will tell you whether your page settled the original question or left an important step unclear."
+          ]
+        },
+        {
+          "heading": "Which third-party mentions carry useful evidence?",
+          "paragraphs": [
+            "A designer who credits the cabinet shop has supplied a detail the shop cannot supply by itself. Someone else involved in the job has put their name behind an account of who did the work.",
+            "That’s why a short project credit can be more useful than another 800 words about craftsmanship. A manufacturer’s installer directory can confirm a relationship with a product line. A trade association can confirm current membership. A permit record might identify the contractor on a project. Each has limits. Association membership alone tells you little about a crew’s experience with a particular countertop.",
+            "There’s research behind the interest in outside coverage. In a separate [study of 10,000 US brands and 260 million prompts](https://ahrefs.com/blog/mention-types-ai-visibility/), Ahrefs compared how often brands appeared on other websites with how often ChatGPT, Google AI Mode and AI Overviews named them. The researchers excluded prompts that already named the brand.",
+            "Brands mentioned on ten times as many outside pages typically appeared about 3.7 times as often in the answers. Bigger, better-known businesses have advantages on both sides of that comparison. The study found an association. It measured brand mentions, which can appear without a link, and it couldn’t establish that buying publicity would produce a specific lift.",
+            "Our advice to the cabinet shop is to start with the designer on that Brookswood job. Offer the correct project credit, the approved photograph and one sentence about what stayed in place. Let the designer decide what belongs in their story. If both sites have the same owner, make that relationship clear."
+          ]
+        },
+        {
+          "heading": "What should your JSON-LD say?",
+          "paragraphs": [
+            "Structured data gives software a consistent way to read facts about a page. JSON-LD is a format for writing those facts into the HTML. Think of the name on an invoice and the line describing the work. The customer can see which company supplied which service. You can make that relationship explicit on a webpage too.",
+            "Here’s an illustrative example for our fictional shop. Its visible page describes cabinet refacing in Langley and names the company providing it.",
+            "```html\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Service\",\n  \"name\": \"Cabinet refacing in Langley, BC\",\n  \"areaServed\": \"Langley, British Columbia, Canada\",\n  \"provider\": {\n    \"@type\": \"Organization\",\n    \"@id\": \"https://example.com/#organization\",\n    \"name\": \"Example Cabinet Studio\",\n    \"url\": \"https://example.com/\"\n  }\n}\n</script>\n```",
+            "The provider field connects the service to the shop. The identifier ending in #organization lets other pages refer to the same company consistently. Replace the example details with your own verified information. Your developer can reuse the identifier from your existing [organisation markup](https://developers.google.com/search/docs/appearance/structured-data/organization).",
+            "Mark up only what readers can verify on the page. Check the vocabulary in the [Schema.org validator](https://validator.schema.org/). Google’s [structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) explain how eligibility for search features works. A valid Service description can help describe the relationship even when there’s no special Google display for it. Passing a test carries no promise of an AI citation."
+          ]
+        },
+        {
+          "heading": "How do you show E-E-A-T on a service page?",
+          "paragraphs": [
+            "[Google describes E-E-A-T](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) as experience, expertise, authoritativeness and trustworthiness. Trust is central. Google also says E-E-A-T itself isn’t a specific ranking factor. Here’s how we’d use those four ideas to edit one page.",
+            "**Experience.** Show the original kitchen and the finished work from the same angle. Get the homeowner’s permission. Point out which boxes stayed in place. A reader should be able to see what changed.",
+            "**Expertise.** Have the installer explain what they inspect before offering to reuse a cabinet box. Ask for an example of a condition that would change the quote. The most useful paragraph may describe a job the shop would decline.",
+            "**Authoritativeness.** Name the person responsible for the explanation and link to a relevant project another participant documented. Give a reader enough information to check each person’s role.",
+            "**Trustworthiness.** State what the estimate covers, who arranges any additional work and what the shop needs to inspect before promising the counters can stay. Put that condition next to the promise so it travels with the answer.",
+            "This is where search engine optimization (SEO), answer engine optimization (AEO) and generative engine optimization (GEO) meet. Make the service page easy to find, answer the buyer’s question early and keep the evidence close enough that someone summarising it can preserve the important qualification."
+          ]
+        },
+        {
+          "heading": "Do AI citations actually bring in customers?",
+          "paragraphs": [
+            "A citation gives a reader a route to your site. Plenty of readers will stay where they are.",
+            "[Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) analysed 68,879 Google searches from 900 US adults in March 2025, then reconstructed search results in April. People clicked a traditional result on 8% of visits with an AI summary and 15% of visits without one. A link inside the summary got a click on just 1% of visits that had a summary.",
+            "Those observations cover Google. The questions that produce summaries can differ from the ones that don’t. The numbers tell us little about how a Langley homeowner goes on to hire a cabinet shop. To learn that, ask at the point of enquiry."
+          ]
+        },
+        {
+          "heading": "A monthly check you can run with your estimator",
+          "paragraphs": [
+            "Pick five questions from real enquiries. Take out customer names and private details. Include a location, a constraint and at least one job you routinely turn down. Try the same wording in each service, using fresh conversations. Record the date, location, product and whether a web search ran.",
+            "For every answer, write down four things. Did it name your business? Did it link to your site? Which source supported the most important claim? Was that claim accurate? Save the actual wording. A repeated error is often more valuable to fix than a missing mention.",
+            "Suppose three responses suggest the shop can always leave a counter in place. Your installer says it depends on an inspection. Revise the first paragraph, check the project caption and ask the designer to correct any inaccurate credit. Repeat the exercise next month. A small sample can show you what to investigate. Results will vary between runs.",
+            "Back at the shop, give whoever answers the phone one extra question. “What did you see that made you call us?”",
+            "If the homeowner says, “I saw that kitchen in Brookswood and wanted to know if you could save my counters too,” you’ve learned something a rankings report could never tell you. You know which job earned the call, which detail mattered and exactly where to begin the conversation."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ahrefs study of AI citations and search rankings",
+          "href": "https://ahrefs.com/blog/ai-search-overlap/"
+        },
+        {
+          "label": "OpenAI on ChatGPT Search",
+          "href": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+        },
+        {
+          "label": "How Perplexity works",
+          "href": "https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work"
+        },
+        {
+          "label": "Gemini Apps sources and related links",
+          "href": "https://support.google.com/gemini/answer/14143489?hl=en"
+        },
+        {
+          "label": "Google’s guide to AI features in Search",
+          "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        },
+        {
+          "label": "Ahrefs study of brand mentions in AI answers",
+          "href": "https://ahrefs.com/blog/mention-types-ai-visibility/"
+        },
+        {
+          "label": "Google’s organisation markup guidance",
+          "href": "https://developers.google.com/search/docs/appearance/structured-data/organization"
+        },
+        {
+          "label": "Schema.org validator",
+          "href": "https://validator.schema.org/"
+        },
+        {
+          "label": "Google’s structured data guidelines",
+          "href": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "label": "Google’s guidance on E-E-A-T",
+          "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "Pew Research Center study of Google search behaviour",
+          "href": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+        }
+      ]
+    },
+    "publishedAt": "2026-12-19T17:48:42Z",
+    "date": "December 19, 2026"
+  },
+  {
+    "brand": "Industry Army Marketing",
     "trade": "Mortgage brokerage and lending services",
     "tradeShort": "Mortgage brokers",
     "plural": "mortgage brokers",

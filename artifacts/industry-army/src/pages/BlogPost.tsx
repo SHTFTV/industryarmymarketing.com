@@ -277,8 +277,19 @@ const BlogPost = () => {
       }
     : null;
 
+  // A manuscript may link its sources, subject and publisher in a single graph.
+  // Keep release metadata tied to the published post and emit only one BlogPosting.
+  const posting = manuscript?.graph?.length ? {
+    "@context": "https://schema.org",
+    "@graph": manuscript.graph.map(node => node["@id"] === articleSchema["@id"] ? {
+      ...node,
+      datePublished: post.publishedAt ?? isoDate,
+      dateModified: post.updatedAt ?? post.publishedAt ?? modifiedDate,
+      image: articleSchema.image,
+    } : node),
+  } : articleSchema;
   const schemas: Record<string, unknown>[] = [
-    articleSchema,
+    posting,
     ...(post.faqs.length ? [faqSchema] : []),
     breadcrumbSchema,
     ...(videoSchema ? [videoSchema] : []),
