@@ -73,7 +73,7 @@ export default async function handler(request, response) {
       entries.join('\n') + '\n</channel></rss>';
   }
 
-  response.setHeader('Cache-Control', 'public, max-age=0, s-maxage=30');
+  response.setHeader('Cache-Control', rows === null ? 'no-store' : 'public, max-age=0, s-maxage=30');
   response.setHeader('Content-Type', format === 'rss' ? 'application/rss+xml; charset=utf-8' : 'application/xml; charset=utf-8');
   return request.method === 'HEAD' ? response.status(200).end() : response.status(200).send(xml);
 }
