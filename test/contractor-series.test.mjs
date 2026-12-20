@@ -17,7 +17,7 @@ async function get(handler, query) {
   return response;
 }
 test('unique slugs and finite batch', () => {
-  assert.equal(rows.length, 9);
+  assert.equal(rows.length, 24);
   assert.equal(new Set(rows.map(r => r.slug)).size, rows.length);
   assert.equal(guideBySlug('unrelated'), undefined);
   const old = {...rows[0].seriesPost, ogImage: undefined};
@@ -58,5 +58,55 @@ for (const [i, row] of rows.entries()) test(row.slug, async t => {
       assert.equal(result.body.includes(slug), live, JSON.stringify(query));
     }
     clock.mock.restore();
+  }
+});
+
+import { homepageJournal } from '../artifacts/industry-army/src/lib/homepageJournal.mjs';
+import { fetchNetworkPosts, mergePosts } from '../artifacts/industry-army/src/lib/networkPosts.mjs';
+test('homepage refresh merges released guides even during an upstream outage', async t => {
+  const originalWindow = globalThis.window;
+  try {
+    globalThis.window = { location: { origin: journalOrigin } };
+    t.mock.method(globalThis,'fetch', async url => {
+      if (new URL(url).pathname !== '/api/journal-listing') throw new Error('offline');
+      return new Response((await get(listing,{series:'contractor-guides'})).body);
+    });
+    for(const [i,row] of rows.entries()) {
+      const clock = t.mock.method(Date, 'now', () => Date.parse(row.published_at));
+      const incoming = await fetchNetworkPosts();
+      const journal = homepageJournal(mergePosts([rows[0].seriesPost], incoming));
+      assert.equal(journal.length, i+1);
+      assert.equal(journal[0].slug, row.slug);
+      clock.mock.restore();
+    }
+  } finally {
+    if (originalWindow === undefined) delete globalThis.window;
+    else globalThis.window = originalWindow;
+  }
+});
+
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+const manifest = JSON.parse(readFileSync(new URL('../docs/contractor-series.json', import.meta.url), 'utf8'));
+function jpegSize(bytes) {
+  assert.equal(bytes.readUInt16BE(0),0xffd8);
+  for(let i=2;i<bytes.length-9;i+=2+bytes.readUInt16BE(i+2)) {
+    if ([0xffc0,0xffc1,0xffc2].includes(bytes.readUInt16BE(i)))
+      return [bytes.readUInt16BE(i+7), bytes.readUInt16BE(i+5)];
+  }
+  throw new Error('No JPEG frame');
+}
+for (const [i,row] of rows.entries()) test('media and ledger '+row.slug, () => {
+  const entry = manifest.articles[i];
+  assert.equal(entry.slug,row.slug);
+  assert.equal(entry.release,row.published_at);
+  assert.ok(entry.illustration && row.seriesPost.imageAlt);
+  for (const [path,hash,size] of [
+    [row.seriesPost.image,entry.heroGitBlob,[1600,900]],
+    [row.seriesPost.ogImage,entry.cardGitBlob,[1200,630]]]) {
+    const bytes = readFileSync(new URL('../artifacts/industry-army/public'+path,import.meta.url));
+    assert.deepEqual(jpegSize(bytes),size);
+    const actual = createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
+    assert.equal(actual,hash);
   }
 });

@@ -1,7 +1,7 @@
 export default {
   "slug": "vancouver-plumbing-seo-strata-booking-page",
   "title": "Vancouver plumbing SEO and the problem of booking twelve suites",
-  "excerpt": "A Surrey strata manager has twelve interested owners and no confirmed visits. Here’s how a plumbing website can help turn that list into a workable appointment request.",
+  "excerpt": "A Surrey strata manager has twelve interested owners. Here’s how a plumbing website can help turn that list into a workable appointment request.",
   "trade": "Plumbing",
   "plural": "plumbers",
   "city": "Surrey",
