@@ -6,7 +6,6 @@ export default {
   "plural": "roofers",
   "city": "Burnaby",
   "province": "BC",
-  "imageAlt": "Flat roofs above the courtyard and entrances of a commercial building",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
@@ -48,7 +47,7 @@ export default {
     "The person reviewing the assessment may be in another city. A tight shot of a surface can be hard to place even for someone who works in the building. Pair a wider view with the detail and give them the same reference. The wide view establishes which part of the property the reader is looking at. The detail shows the feature the writer wants to discuss.",
     "Test the pair with a colleague who has never visited the property. Give them a simple sketch and ask them to point to the relevant area. If they cannot, find out whether the image needs a different crop, a more useful caption or a clearer reference on the sketch. Adding six more close-ups usually gives that colleague six more puzzles.",
     "Google’s image guidance discusses the value of descriptive surrounding text and alternative text. Apply that distinction here. Describe what matters visually in the alternative text. Use the caption to explain why the view belongs in the assessment. Keep the conclusion and any limitations in the article body so the reader can understand them even if the picture fails to load.",
-    "An illustration like the one on this article can introduce the setting. It cannot document the condition of a customer’s roof. Reserve the project gallery for work the company can identify and has permission to show. Check reflections in windows, tenant signs and visible paperwork before putting any commercial image on a public page.",
+    "An illustration can introduce the setting. It cannot document the condition of a customer’s roof. Reserve the project gallery for work the company can identify and has permission to show. Check reflections in windows, tenant signs and visible paperwork before putting any commercial image on a public page.",
     "## Design a request that a busy person can finish",
     "Start with a choice between arranging an assessment, asking about a repair already recommended and discussing a replacement tender. Route each selection to a person who knows what to do with it. If the same person answers all three, use the selection in the subject of the office notification so that the first reply addresses the correct question.",
     "For the assessment, ask for the building location, affected space, access contact role, scheduling constraints and a way to reply. Allow “still arranging access” as an answer. Someone has to make the first call before a caretaker is assigned. A mandatory name and phone number for a third party can turn that normal step into a dead end.",

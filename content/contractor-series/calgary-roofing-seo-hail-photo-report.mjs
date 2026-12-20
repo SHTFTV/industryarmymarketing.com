@@ -6,7 +6,6 @@ export default {
   "plural": "roofers",
   "city": "Calgary",
   "province": "AB",
-  "imageAlt": "Inspector photographing a shingle roof from a driveway after a storm",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/appearance/google-images",

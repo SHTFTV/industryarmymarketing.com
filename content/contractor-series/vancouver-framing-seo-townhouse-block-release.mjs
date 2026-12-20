@@ -6,7 +6,6 @@ export default {
   "plural": "framing contractors",
   "city": "Surrey",
   "province": "BC",
-  "imageAlt": "Townhouse blocks at different stages of timber framing",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
@@ -57,7 +56,7 @@ export default {
     "## Publish proof that belongs to this decision",
     "A photograph of a large development can tell visitors that the contractor works at a certain scale. A caption that describes the actual package gives a builder more information. Which blocks did the contractor frame? Was the crew responsible for one release or several? What part of the work visible in the photograph belonged to another company?",
     "Choose a project you have permission to discuss. A caption could identify an initial row and a later return to a different part of the property if those details are supported by the job file. Keep any drawing excerpts within the rights granted for publication. A simplified fictional schedule can illustrate the process without exposing a builder’s private tender package.",
-    "The illustration above shows staggered stages for context. A contractor preparing a project page should distinguish such artwork from evidence of its own completed work. Link the real project story to the invitation guide using descriptive wording, for example “See what we need to price townhouse framing by block.” Google’s link guidance supports giving readers a clear idea of the destination.",
+    "An illustration can show staggered stages for context. A contractor preparing a project page should distinguish such artwork from evidence of its own completed work. Link the real project story to the invitation guide using descriptive wording, for example “See what we need to price townhouse framing by block.” Google’s link guidance supports giving readers a clear idea of the destination.",
     "A [Surrey framing marketing plan](/contractor-marketing/framing-surrey/) can connect that invitation to the right portfolio examples. Choose work that helps the project manager assess whether the crew has experience with a comparable release pattern. A small project with a well-documented return visit may answer the question better than a much larger gallery with no scope descriptions.",
     "## Give the search page a single job",
     "An electrical contractor, a supplier and a framing crew may all use the word “package” differently. A title such as “Request townhouse framing prices by block in Metro Vancouver” gives a builder a specific reason to open the result. The heading and first paragraph should then make good on the promise by showing the sample before a lengthy company history.",

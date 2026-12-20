@@ -6,7 +6,6 @@ export default {
   "plural": "painters",
   "city": "Calgary",
   "province": "AB",
-  "imageAlt": "Colour samples in front of a Calgary home with contrasting siding and trim",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
@@ -42,7 +41,7 @@ export default {
     "## Follow the driveway to the change in siding",
     "A broad photo of the driveway side shows a long painted wall and a short section with a different finish near the back. The owner cannot identify the material from the house records. Give the person a way to describe what they see without guessing at a product name.",
     "An example might read “Driveway side. The section near the rear window looks different from the rest. We would like it reviewed during the estimate. Please identify whether it is included in the main amount or requires a separate discussion.” The painter can then determine what is present and explain the choices the company is able to offer.",
-    "The public example can pair a wider view with one detail. The wide view tells a reader where the change occurs. The closer image tells them which feature prompted the question. A company using actual project photographs should obtain permission and explain which surfaces it worked on. A scene-setting illustration like the one above should carry its own clear credit.",
+    "The public example can pair a wider view with one detail. The wide view tells a reader where the change occurs. The closer image tells them which feature prompted the question. A company using actual project photographs should obtain permission and explain which surfaces it worked on. A scene-setting illustration should carry its own clear credit.",
     "Suppose the estimator finds that one proposal already excludes the short section. The customer can ask the other company whether its broad wording covers the same area. A useful website can supply that question in a form someone can copy. “Can you show me where the price describes the section beside the rear window?” This is easier to answer than “Why is your price so much higher?”",
     "## Give the garden wall a preparation record",
     "The garden side appears in an older family photograph taken before the shrubs matured. The owner remembers a few rough areas near the trim and wants to understand what preparation the quote includes. A contractor can explain how it describes visible conditions, the preparation it proposes and anything it expects to review again.",

@@ -6,7 +6,6 @@ export default {
   "plural": "electricians",
   "city": "Calgary",
   "province": "AB",
-  "imageAlt": "Electrician comparing a site sketch with a detached garage across a snowy yard",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",

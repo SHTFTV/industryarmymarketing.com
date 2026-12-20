@@ -6,7 +6,6 @@ export default {
   "plural": "plumbers",
   "city": "Surrey",
   "province": "BC",
-  "imageAlt": "Plumber with a tool bag and clipboard approaching a townhouse courtyard",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",

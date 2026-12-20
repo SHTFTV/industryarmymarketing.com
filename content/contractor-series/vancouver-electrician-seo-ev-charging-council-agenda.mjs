@@ -6,7 +6,6 @@ export default {
   "plural": "electricians",
   "city": "Surrey",
   "province": "BC",
-  "imageAlt": "Electric vehicle beside a wall charger in a shared parkade",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",

@@ -6,7 +6,6 @@ export default {
   "plural": "demolition contractors",
   "city": "Surrey",
   "province": "BC",
-  "imageAlt": "Estimator holding a transparent sketch over a rear addition",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
@@ -48,7 +47,7 @@ export default {
     "A homeowner’s favourite picture may show the room filled with people around a table. A useful image for a contractor might show the rear of the house in relation to the garden and the landing. Explain which existing views can help the office orient itself and invite people to use photographs they already have permission to share.",
     "For this example, a broad exterior view helps the reader locate the room. A second picture from the garden shows which landing the owner means. A third might identify the bench in relation to the windows. Each picture answers one question. The office should be able to explain what it hopes to learn before asking someone to provide another image.",
     "Google’s image guidance describes the value of accompanying text and descriptive alternatives. Use captions that connect the photograph to the letter on the sample plan. “The small landing at the right is item C, still under discussion” helps the viewer see why a picture is included. A file labelled only with a neighbourhood and a service name loses that connection.",
-    "The illustration at the beginning of this article uses a transparent sketch to show the idea of a boundary. A contractor publishing a real example needs authorization for the photograph and any drawing used with it. Keep images of private rooms and personal belongings out of a public gallery unless the people responsible have agreed to that specific use.",
+    "A transparent sketch over a photo can show a proposed boundary. A contractor publishing a real example needs authorization for the photograph and any drawing used with it. Keep images of private rooms and personal belongings out of a public gallery unless the people responsible have agreed to that specific use.",
     "## Show where the renovation sequence enters the quote",
     "The kitchen will be changed later. The owner would like the rear room addressed first. The builder is still working out when the next part of the renovation can begin. These are useful facts for the estimator even before the project team settles the actual sequence of work.",
     "Give a customer a sample timing note. “We are collecting prices for the rear room while the kitchen design is being revised. The builder would like to discuss how the two requests relate before arranging dates. Please direct questions about the next phase to the project manager.” This makes clear why the homeowner cannot supply a firm start date on a form.",

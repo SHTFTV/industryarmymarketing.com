@@ -6,7 +6,6 @@ export default {
   "plural": "framing contractors",
   "city": "Burnaby",
   "province": "BC",
-  "imageAlt": "Steel stud walls and a door opening beside a roll of office plans",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
@@ -61,7 +60,7 @@ export default {
     "An experienced contractor can use the website to explain its response when a revision arrives too late for the original quote. Does the office confirm receipt and propose a revised delivery time? Does it state which version the current price covers? A customer who understands the procedure can make arrangements before sending a last-minute change.",
     "## Choose an image a project coordinator can read",
     "A finished office may hide nearly every part of the framing package. A photograph taken during the work can show the opening, the run of partitions and the relationship to the next room. Choose an authorized image with enough context for the reader to understand which portion the contractor completed.",
-    "Pair it with a caption that makes one point. “The framed opening on the left corresponds to the interview room in the example below.” Use that wording only when the connection is real. If the drawing or image is illustrative, say so and describe the principle it demonstrates. The example above uses an original illustration to introduce the subject.",
+    "Pair it with a caption that makes one point. “The framed opening on the left corresponds to the interview room in the example below.” Use that wording only when the connection is real. If the drawing or image is illustrative, say so and describe the principle it demonstrates.",
     "Google’s image guidance emphasizes the text around a picture. Put the relevant explanation close enough that a person can read it without scrolling past several unrelated sections. Include any necessary wall reference in ordinary text. A reader who cannot see a small mark on a plan should still be able to understand the scope distinction.",
     "## Find the value of a more precise enquiry",
     "A [Burnaby SEO review](/seo/burnaby) can compare the pages people reach for steel stud framing, partition estimating and related office work. In Search Console, examine the visible query language for each page. Separate people looking for a contractor from those looking for a blank takeoff spreadsheet where the wording permits that distinction. Some searches belong in an uncertain group.",

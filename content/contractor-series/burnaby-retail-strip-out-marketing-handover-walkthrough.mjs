@@ -6,7 +6,6 @@ export default {
   "plural": "demolition contractors",
   "city": "Burnaby",
   "province": "BC",
-  "imageAlt": "Two people inspecting shelving and floors in a vacant retail unit",
   "sources": [
     {
       "href": "https://www.w3.org/WAI/tutorials/forms/",

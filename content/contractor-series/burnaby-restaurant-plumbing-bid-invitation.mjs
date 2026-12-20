@@ -6,7 +6,6 @@ export default {
   "plural": "plumbers",
   "city": "Burnaby",
   "province": "BC",
-  "imageAlt": "Stainless restaurant sinks with visible drain lines beside a kitchen plan",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",

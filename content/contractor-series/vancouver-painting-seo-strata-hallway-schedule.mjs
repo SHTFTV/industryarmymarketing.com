@@ -6,7 +6,6 @@ export default {
   "plural": "painters",
   "city": "Surrey",
   "province": "BC",
-  "imageAlt": "Painter comparing colour swatches in a common hallway",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/appearance/google-images",
@@ -44,7 +43,7 @@ export default {
     "A useful website can explain how the company handles a sample and an approval. Who arranges the sample? Where will the decision makers see it? Does the proposal include one review or several? Who sends the agreed colour information to the office? Those questions help a property manager put a decision on the agenda instead of leaving it to a series of hallway conversations.",
     "Write a sample record. “Council will review the two wall samples on the second floor at its next meeting. The manager will send the selected reference to the painter. The door colour remains a separate choice and will be discussed if the option is accepted.” That note keeps the wall decision moving without implying the council has authorized the door work.",
     "If you publish photographs of a completed colour scheme, give the reader some context. Which surfaces changed? Which ones stayed as they were? What was the relationship between the sample and the final choice? A web photograph can demonstrate an approach to contrast and coordination. The customer should know how to view the actual sample the business uses for approval.",
-    "Google’s image guidance describes the value of a clear relationship between a picture and the text around it. Place the colour discussion beside a relevant view of the corridor and explain what the reader should look for. The illustration on this article introduces the setting. A contractor’s completed project gallery should identify work the business can document and has permission to show.",
+    "Google’s image guidance describes the value of a clear relationship between a picture and the text around it. Place the colour discussion beside a relevant view of the corridor and explain what the reader should look for.  A contractor’s completed project gallery should identify work the business can document and has permission to show.",
     "## Write a schedule the manager can challenge",
     "Start with a sample sequence expressed in stages. The first stage is a review of the chosen surfaces and colour references. The second is a proposed first corridor. The third is a conversation about the first completed area before moving through the remaining floors. A final stage records items the manager wants reviewed again.",
     "Now add the building’s actual concern. The fourth-floor lounge has a standing event on Thursday afternoons. Several residents on the second floor have asked for advance notice of any appointment involving their doors. The manager would like the lobby considered separately because it is the meeting place for a weekly group.",

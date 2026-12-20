@@ -6,7 +6,6 @@ export default {
   "plural": "HVAC contractors",
   "city": "Surrey",
   "province": "BC",
-  "imageAlt": "Contractor with an appointment book beside a row of townhouse heat pumps",
   "sources": [
     {
       "href": "https://www.w3.org/WAI/tutorials/forms/",

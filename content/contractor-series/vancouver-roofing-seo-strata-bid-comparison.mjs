@@ -6,7 +6,6 @@ export default {
   "plural": "roofers",
   "city": "Surrey",
   "province": "BC",
-  "imageAlt": "Estimator comparing three townhouse roofs with a sketch",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",

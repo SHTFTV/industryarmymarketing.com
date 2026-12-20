@@ -6,7 +6,6 @@ export default {
   "plural": "plumbers",
   "city": "Calgary",
   "province": "AB",
-  "imageAlt": "Installer checking doorway clearance beside a hot water tank",
   "sources": [
     {
       "href": "https://www.w3.org/WAI/tutorials/forms/",

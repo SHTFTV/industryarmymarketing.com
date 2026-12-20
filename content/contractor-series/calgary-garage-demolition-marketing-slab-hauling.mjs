@@ -6,7 +6,6 @@ export default {
   "plural": "demolition contractors",
   "city": "Calgary",
   "province": "AB",
-  "imageAlt": "Detached timber garage and concrete apron viewed from a back lane",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/appearance/snippet",

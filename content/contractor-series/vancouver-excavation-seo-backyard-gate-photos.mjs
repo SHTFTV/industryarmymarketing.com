@@ -6,7 +6,6 @@ export default {
   "plural": "excavation contractors",
   "city": "Surrey",
   "province": "BC",
-  "imageAlt": "Contractor measuring a narrow garden gate beside a parked mini excavator",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/appearance/google-images",
@@ -62,7 +61,7 @@ export default {
     "## Connect the example to local work honestly",
     "A Surrey homeowner may begin with a broad search for small excavation work around Vancouver. The site needs to make clear which properties the company will consider and how it decides whether a project suits its services. A neighbourhood name in an image filename tells a visitor far less than an example with a recognizable access question.",
     "Use the [Surrey excavation marketing guide](/contractor-marketing/excavation-surrey/) as a starting point for the service page. Link to a real project where the company has permission to describe the access discussion and the finished handoff. State which part of the result belonged to the excavation firm and which part the landscaper completed.",
-    "If a project image shows a finished patio, explain exactly why it is there. A visitor might reasonably assume the company installs paving if the only image shows completed stonework. An earlier authorized view of the space when the excavation crew finished can make the scope much clearer. The editorial illustration on this guide introduces the access question without claiming a particular completed job.",
+    "If a project image shows a finished patio, explain exactly why it is there. A visitor might reasonably assume the company installs paving if the only image shows completed stonework. An earlier authorized view of the space when the excavation crew finished can make the scope much clearer.",
     "A [Vancouver SEO review](/seo/vancouver) can examine the relationship between the broader regional page and this practical resource. A person looking for a contractor should find a route to the service. A person preparing for an appointment should be able to find the photo example again from a short link in the confirmation email.",
     "## Measure what the estimator learns before the trip",
     "For a small group of backyard requests, record whether the office knew the desired finish, the route beyond the entrance and the customer’s preference for material removal before the first visit. Record which requests included photos separately. This lets the business see whether a useful description can do the job even when a visitor has no pictures.",

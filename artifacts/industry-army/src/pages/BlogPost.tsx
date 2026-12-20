@@ -179,6 +179,7 @@ const BlogPost = () => {
 
   const FALLBACK_IMAGE_ALT =
     "Industry Army Marketing — $10 exclusive territory program for contractors and trades";
+  const textOnly = "textOnly" in post && post.textOnly === true;
   const hasHero = post.image && post.image.trim();
   const trade = post.trade?.trim();
   const city = post.city?.trim();
@@ -479,7 +480,7 @@ const BlogPost = () => {
             className="mb-8"
           />
 
-          <div className="mb-10">
+          {!textOnly && <div className="mb-10">
             {post.slug === "talc-tv-where-a-video-actually-goes" ? (
               <video controls playsInline preload="none" width="1280" height="720" src="/media/talc-made-by-you-dec26.mp4" aria-label="TALC.tv — Made by you. Seen by more. A roofer, a plow mechanic and a woodworker show their work." poster={renderedHeroImage} className="w-full rounded-lg border border-border" />
             ) : <img
@@ -533,9 +534,9 @@ const BlogPost = () => {
                 </a>
               </>
             )}
-          </div>
+          </div>}
 
-          {post.category === "Build Journal" && <p className="text-xs text-muted-foreground mb-8 leading-relaxed">{post.imageCaption ?? post.imageAlt}</p>}
+          {!textOnly && post.category === "Build Journal" && <p className="text-xs text-muted-foreground mb-8 leading-relaxed">{post.imageCaption ?? post.imageAlt}</p>}
           {post.slug === "buildershaus-contractor-project-story-submission-guide" && <aside className="mb-8 flex flex-wrap items-center gap-4 rounded-lg border border-primary/30 bg-card px-4 py-3"><img src="/contractor-brands/buildershaus-mark.webp" width="64" height="64" alt="BuildersHaus construction network"/><div className="flex-1"><p className="text-xs uppercase tracking-widest text-primary">IAM / Construction marketing</p><p className="text-sm text-muted-foreground">Project stories, trade brands and a clear route back to your business.</p></div><a className="text-sm underline text-primary" href="/contact?request=guest-post&ref_site=buildershaus.com">Discuss your story →</a></aside>}
 
           {post.category !== "Build Journal" && <aside className="mb-10 rounded-lg border border-primary/30 bg-primary/5 p-5 sm:p-6">

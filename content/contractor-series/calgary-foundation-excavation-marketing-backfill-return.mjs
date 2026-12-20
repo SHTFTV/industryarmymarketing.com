@@ -6,7 +6,6 @@ export default {
   "plural": "excavation contractors",
   "city": "Calgary",
   "province": "AB",
-  "imageAlt": "Excavation for a house foundation with separate piles of soil",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",

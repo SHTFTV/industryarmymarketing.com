@@ -6,7 +6,6 @@ export default {
   "plural": "electricians",
   "city": "Burnaby",
   "province": "BC",
-  "imageAlt": "Lit ceiling fixtures over rows of desks in a glass office tower",
   "sources": [
     {
       "href": "https://www.w3.org/WAI/tutorials/forms/",

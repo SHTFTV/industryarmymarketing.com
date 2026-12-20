@@ -6,7 +6,6 @@ export default {
   "plural": "HVAC contractors",
   "city": "Burnaby",
   "province": "BC",
-  "imageAlt": "Packaged rooftop units above the Burnaby skyline at sunrise",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/appearance/google-images",
@@ -53,7 +52,7 @@ export default {
     "A gallery of rooftop equipment can be visually impressive while telling a prospective manager little about the company’s reporting. If you have permission to show an actual service record, pair one authorized image with a sample reference and a plain explanation of where it appears in the document. A reader should be able to locate the corresponding entry within seconds.",
     "A wide photograph might establish which group of equipment appears in the example. A closer view might demonstrate what the technician uses to distinguish the item in the record. Remove private property information from public copies and consider whether the image reveals access details the building manager would prefer to keep private. Obtain approval for the actual version that will appear online.",
     "Google’s image documentation describes how context and alternative text help explain a picture. Write a description of the visible arrangement and use a caption for the relationship to the record. If a reference is essential to understanding the sample, include it in ordinary text as well. A reader working from a printed copy should have the same information as someone who can enlarge the photograph.",
-    "The illustration above introduces the setting for this discussion. A real contractor’s service documentation has a different purpose. Keeping a clear boundary between an illustration and a dated project record helps a manager judge what the company can actually provide after a visit.",
+    "A real contractor’s service documentation has a different purpose. Keeping a clear boundary between an illustration and a dated project record helps a manager judge what the company can actually provide after a visit.",
     "## Put the tenant notice beside the appointment request",
     "The lunchroom in our example serves two tenants. One manager may be able to arrange entry to the building while another handles communication with the people using that room. A request form with only one box for “site contact” can obscure that division of responsibilities.",
     "Ask who can arrange the walkthrough and whether someone else coordinates tenant notices. A simple answer such as “building manager books the appointment and our office sends the tenant notice” can be enough for an initial call. Confirm actual recipients and arrangements privately before sending any information about the building.",

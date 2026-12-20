@@ -6,7 +6,6 @@ export default {
   "plural": "excavation contractors",
   "city": "Burnaby",
   "province": "BC",
-  "imageAlt": "Cones separating a parked excavator and a delivery truck in an industrial yard",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
@@ -39,7 +38,7 @@ export default {
     "Add words beside each letter. A site drawing printed in grey or photographed from a screen may lose the colours a designer used to distinguish areas. A text description directly under the drawing can give the same context to someone who cannot enlarge the plan. Avoid hiding the meaning of the sketch in a legend that disappears on a phone.",
     "The most useful annotation on our example is a question. “C is used for the Tuesday collection. Please discuss how that activity affects the proposed work at A.” A customer can identify a relationship for review without drawing a route for the contractor or pretending to approve a way of operating the site.",
     "Give the sketch a date and an owner. A note that says “prepared by property management for discussion, tenant times still being checked” tells the reader what weight to give the information. If a later plan supersedes the sketch, the estimator can record that change and ask whether the tenant notes still apply.",
-    "An authorized project photograph might show the relationship between the building and the shared yard. Keep operating details and sensitive site information in the private project file. A simplified illustration can often demonstrate the communication problem just as well for a public audience. The illustration introducing this article is an example of that approach.",
+    "An authorized project photograph might show the relationship between the building and the shared yard. Keep operating details and sensitive site information in the private project file. A simplified illustration can often demonstrate the communication problem just as well for a public audience.",
     "## Build a delivery diary a tenant can correct",
     "Rather than asking every business for a complicated logistics document, the manager can begin with one sentence per activity. “West tenant expects a collection on Tuesday morning. Dispatch confirms the exact time the afternoon before. A manager at the west unit can answer questions about changes.” That entry contains a regular pattern and an important limit on its precision.",
     "The middle tenant has a different situation. “Small deliveries arrive on weekdays. The counter team can tell us about unusually large incoming orders once they have the weekly list.” A contractor can see that an empty space on a calendar does not establish a guaranteed opening. The property manager can decide which person to invite for the discussion.",

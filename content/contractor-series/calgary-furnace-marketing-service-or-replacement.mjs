@@ -6,7 +6,6 @@ export default {
   "plural": "HVAC contractors",
   "city": "Calgary",
   "province": "AB",
-  "imageAlt": "Technician speaking with a homeowner beside a basement furnace",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/appearance/title-link",

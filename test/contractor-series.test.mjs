@@ -48,7 +48,7 @@ for (const [i, row] of rows.entries()) test(row.slug, async t => {
     if (live) {
       for (const tag of ['rel="canonical" href="'+journalOrigin+'/blog/'+slug+'"',
         'property="og:image" content="'+journalOrigin+post.ogImage+'"',
-        'name="twitter:image" content="'+journalOrigin+post.ogImage+'"', 'Editorial illustration',
+        'name="twitter:image" content="'+journalOrigin+post.ogImage+'"',
         post.image, 'BlogPosting', published_at, '/contractor-marketing/']) assert.ok(page.body.includes(tag),tag);
     }
     for (const [handler,query] of [[listing,{}],[listing,{series:'contractor-guides', slug}],
@@ -86,27 +86,14 @@ test('homepage refresh merges released guides even during an upstream outage', a
 });
 
 import { readFileSync } from 'node:fs';
-import { createHash } from 'node:crypto';
+
 const manifest = JSON.parse(readFileSync(new URL('../docs/contractor-series.json', import.meta.url), 'utf8'));
-function jpegSize(bytes) {
-  assert.equal(bytes.readUInt16BE(0),0xffd8);
-  for(let i=2;i<bytes.length-9;i+=2+bytes.readUInt16BE(i+2)) {
-    if ([0xffc0,0xffc1,0xffc2].includes(bytes.readUInt16BE(i)))
-      return [bytes.readUInt16BE(i+7), bytes.readUInt16BE(i+5)];
-  }
-  throw new Error('No JPEG frame');
-}
-for (const [i,row] of rows.entries()) test('media and ledger '+row.slug, () => {
+for (const [i,row] of rows.entries()) test('text-only article '+row.slug, () => {
   const entry = manifest.articles[i];
-  assert.equal(entry.slug,row.slug);
-  assert.equal(entry.release,row.published_at);
-  assert.ok(entry.illustration && row.seriesPost.imageAlt);
-  for (const [path,hash,size] of [
-    [row.seriesPost.image,entry.heroGitBlob,[1600,900]],
-    [row.seriesPost.ogImage,entry.cardGitBlob,[1200,630]]]) {
-    const bytes = readFileSync(new URL('../artifacts/industry-army/public'+path,import.meta.url));
-    assert.deepEqual(jpegSize(bytes),size);
-    const actual = createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
-    assert.equal(actual,hash);
-  }
+  assert.equal(entry.slug, row.slug);
+  assert.equal(entry.release, row.published_at);
+  assert.equal(row.seriesPost.textOnly, true);
+  const html = renderJournalArticle(shell, row.seriesPost);
+  assert.doesNotMatch(html, /<img |Editorial illustration|journal\/contractors\//);
+  assert.equal(row.seriesPost.ogImage, '/og-image.jpg');
 });

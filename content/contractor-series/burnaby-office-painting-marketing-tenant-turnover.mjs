@@ -6,7 +6,6 @@ export default {
   "plural": "painters",
   "city": "Burnaby",
   "province": "BC",
-  "imageAlt": "Patched office walls and a paint tray beside large windows",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/appearance/title-link",

@@ -6,7 +6,6 @@ export default {
   "plural": "framing contractors",
   "city": "Calgary",
   "province": "AB",
-  "imageAlt": "Stacked lumber beside a partially framed Calgary house",
   "sources": [
     {
       "href": "https://developers.google.com/search/docs/appearance/title-link",
@@ -63,7 +62,7 @@ export default {
     "A Calgary builder typing “framing labour only” has already expressed a preference. Put the answer near the top of the service page if your business accepts those arrangements. A company that works exclusively with an included package can explain that plainly and give the visitor a clear idea of the minimum information needed for an estimate.",
     "Google’s title guidance encourages page-specific descriptions. A title like “Calgary framing crews and lumber package options” fits a firm offering both choices. A firm specializing in labour can name that service directly. The visible heading and first example should agree with the search promise. Avoid using a popular phrase to attract work your estimator routinely declines.",
     "The [Calgary framing marketing guide](/contractor-marketing/framing-calgary/) offers a place to connect that comparison to a request for plans. Choose one example of a detached home the company has permission to describe. State what the crew supplied and what the builder supplied. A photograph of a stack of lumber cannot tell a prospective customer who purchased it.",
-    "If you publish several project stories, give each one a clear scope sentence near the picture. A builder can then move from the general comparison to a real example and see how the arrangement worked. The illustration introducing this article provides a setting for the discussion. A project record should draw its claims from the actual work.",
+    "If you publish several project stories, give each one a clear scope sentence near the picture. A builder can then move from the general comparison to a real example and see how the arrangement worked.  A project record should draw its claims from the actual work.",
     "## Measure the opportunity against the crew calendar",
     "Track the arrangement requested at the first inquiry, the arrangement priced and the arrangement eventually accepted. Alex may ask for two prices and choose one. Count the project once when evaluating how many homes the website helped bring into the business. Keep both pricing exercises visible when planning the estimator’s workload.",
     "Then compare proposed starts with the dates the crew could actually consider. A website can generate a large number of invitations for the same busy month. Record which opportunities the company declined because of timing and which it declined because the material arrangement was unsuitable. Those are different reasons to revise the message.",
