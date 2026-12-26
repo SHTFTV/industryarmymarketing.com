@@ -8,7 +8,7 @@ import { Link2, Infinity, Building2, Target, Zap, Eye } from "lucide-react";
 import { domains } from "@/data/domains";
 
 const features = [
-  { icon: Link2, title: "100% Dofollow", body: "Full link equity passed to your site. No rel=nofollow, no rel=sponsored. Raw SEO value." },
+  { icon: Link2, title: "Right audience", body: "Your business appears on the hub built for your trade, where visitors are already looking for that kind of work." },
   { icon: Infinity, title: "Permanent Placement", body: "$10 one time. No monthly fee. No expiry. Your link stays live as long as the domain is live." },
   { icon: Building2, title: "20+ Year Domain Authority", body: "Every domain in the IAM network has been active for 20+ years. Authority money alone cannot buy quickly." },
   { icon: Target, title: "Niche Relevant", body: "We match your post to the most relevant domain — roofers.io for roofing, plumbers.ltd for plumbing." },
@@ -19,22 +19,22 @@ const features = [
 const steps = [
   { n: "01", t: "Email Us", b: "Tell us your URL, target anchor text, and which domain category fits your niche. Email colin@industryarmymarketing.com." },
   { n: "02", t: "Pay $10", b: "One flat payment of $10 CAD. No subscription, no monthly fee, no expiry. E-transfer, credit card or PayPal." },
-  { n: "03", t: "Link Goes Live", b: "Your dofollow backlink is placed within 48 hours. You receive a confirmation email with the live URL of your post." },
+  { n: "03", t: "Link Goes Live", b: "Your listing or post goes live within 48 hours. You receive a confirmation email with the live URL of your post." },
   { n: "04", t: "It Stays Forever", b: "Your link is permanent. It stays live as long as the IAM domain is active — all domains have been running 20+ years." },
 ];
 
 const Backlinks = () => (
   <Layout>
     <Seo
-      title="Backlinks | $10 Permanent Dofollow Backlinks"
-      description="One-time $10 permanent dofollow backlinks on 20+ year-old IAM domains. Niche-relevant, white-hat, 48-hour placement, no monthly fee."
+      title="$10 Hub Listings & Project Posts | Industry Army Marketing"
+      description="Put your business or a project post on the IAM industry hub for your trade for $10. Live within 48 hours."
       path="/backlinks"
     />
     <PageHeader
       eyebrow="The Three Tens · Guest Posting"
-      title="Permanent Dofollow"
+      title="$10 Hub Listings"
       highlight="Backlinks · $10"
-      description="One post. One dofollow link. Placed on a 20+ year old high-authority domain. Permanent — no expiry, no monthly fee, no catch. The most affordable white-hat backlink in Canada."
+      description="One listing or project post on the IAM hub for your trade, for $10. A simple, low-cost way to be found where people are already looking for your kind of work."
     >
       <div className="flex flex-wrap gap-3">
         <Button variant="hero" asChild><Link to="/contact">Get My Backlink — $10</Link></Button>

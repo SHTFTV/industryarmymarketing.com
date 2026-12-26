@@ -16,9 +16,11 @@ const Layout = ({ children }: { children: ReactNode }) => {
     <div className="min-h-screen bg-background flex flex-col">
       <Navbar />
       <main className="flex-1 pt-16">{children}</main>
-      <div className="container mx-auto px-4 max-w-6xl">
-        <DisambiguationNotice />
-      </div>
+      {pathname.startsWith("/weddings-ecosystem") && (
+        <div className="container mx-auto px-4 max-w-6xl">
+          <DisambiguationNotice />
+        </div>
+      )}
       <Footer />
       <MarkEttAssistant />
     </div>

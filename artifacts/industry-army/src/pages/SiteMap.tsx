@@ -47,7 +47,7 @@ const groups: SitemapGroup[] = [
       { label: "Service Professionals", to: "/service-professionals" },
       { label: "Industries", to: "/industries" },
       { label: "Backlinks", to: "/backlinks" },
-      { label: "Dofollow Backlinks", to: "/dofollow-backlinks" },
+      { label: "$10 Hub Listings", to: "/dofollow-backlinks" },
       { label: "Guest Post", to: "/guest-post" },
     ],
   },

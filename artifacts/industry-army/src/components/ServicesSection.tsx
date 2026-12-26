@@ -12,10 +12,10 @@ const services = [
   },
   {
     icon: Link,
-    title: "Dofollow Backlinks",
+    title: "$10 Hub Listings",
     description: "Build a useful presence on relevant industry directories. We focus on accurate business information, relevant placements, and qualified enquiries.",
     to: "/services/dofollow-backlinks",
-    ctaLabel: "See the Backlink Program",
+    ctaLabel: "See the $10 Hub Listing",
   },
   {
     icon: BarChart3,

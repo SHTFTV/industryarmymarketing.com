@@ -226,13 +226,13 @@ const DofollowBacklinks = () => {
   return (
     <Layout>
       <Seo
-        title="Dofollow Backlinks — $10 Forever | Industry Army Marketing"
-        description="The full IAM network of live, indexable, dofollow-friendly domains. One $10 payment places your post on any domain — permanent, no monthly fee."
+        title="$10 Hub Listings — Every IAM Industry Site | Industry Army Marketing"
+        description="Browse every IAM industry hub. List your business or share a project on the hub for your trade for $10."
         path="/dofollow-backlinks"
       />
       <PageHeader
         eyebrow={`${total} Live Domains · Permanent Placement`}
-        title="Dofollow Backlinks"
+        title="$10 Hub Listings"
         highlight="$10 Forever"
         description="Find an IAM site that covers your industry. Search by trade, audience or domain to see where your business or project fits."
       >
@@ -253,13 +253,13 @@ const DofollowBacklinks = () => {
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search by industry, topic or domain"
                 className="pl-11 h-12 font-mono bg-card border-border focus-visible:ring-primary"
-                aria-label="Filter dofollow backlink domains"
+                aria-label="Filter IAM hub sites"
               />
             </div>
             <Select value={sort} onValueChange={(v) => setSort(v as SortMode)}>
               <SelectTrigger
                 className="h-12 w-full sm:w-56 bg-card border-border uppercase tracking-widest text-xs font-semibold"
-                aria-label="Sort dofollow backlinks"
+                aria-label="Sort IAM hub sites"
               >
                 <SelectValue />
               </SelectTrigger>
@@ -477,7 +477,7 @@ const DofollowBacklinks = () => {
             </h2>
           </div>
           <p className="text-muted-foreground mb-8 max-w-3xl">
-            Hand-built static sites on premium .io / .ltd / .ca / .tv / .com TLDs. Fast, lightweight, and indexed — your post is added as a permanent dofollow placement.
+            Hand-built static sites on premium .io / .ltd / .ca / .tv / .com TLDs. Fast, lightweight, and indexed — your listing or project post lives on the hub for your trade.
           </p>
           {netlify.length > 0 ? renderGrid(netlify) : (
             <p className="text-muted-foreground text-sm italic">No static domains match "{query}".</p>
@@ -508,7 +508,7 @@ const DofollowBacklinks = () => {
       <section className="py-20">
         <div className="container mx-auto px-4 text-center max-w-2xl">
           <h2 className="font-display text-4xl md:text-5xl text-foreground">
-            Lock In Your <span className="text-primary text-glow">Dofollow Backlink</span>
+            Join the <span className="text-primary text-glow">Hub for Your Trade</span>
           </h2>
           <p className="text-muted-foreground mt-4">
             One flat $10 payment. Permanent placement. 48-hour turnaround. Email <span className="text-primary">colin@industryarmymarketing.com</span>.
