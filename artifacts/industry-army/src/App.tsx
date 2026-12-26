@@ -25,6 +25,8 @@ import Contact from "./pages/Contact.tsx";
 import CityPage from "./pages/CityPage.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import Network from "./pages/Network.tsx";
+import Brands from "./pages/Brands.tsx";
+import BrandPage from "./pages/BrandPage.tsx";
 import EyeSpyr from "./pages/EyeSpyr.tsx";
 import Builder from "./pages/Builder.tsx";
 import Blog from "./pages/Blog.tsx";
@@ -247,6 +249,8 @@ const App = ({ ssrPath }: { ssrPath?: string } = {}) => {
           <Route path="/seo-audit" element={<SeoAudit />} />
           <Route path="/seo-audit/:id" element={<SeoAuditDetail />} />
           <Route path="/network" element={<Network />} />
+          <Route path="/brands" element={<Brands />} />
+          <Route path="/brands/:slug" element={<BrandPage />} />
           <Route path="/eyespyr" element={<EyeSpyr />} />
           <Route path="/builder" element={<Builder />} />
           <Route path="/blog" element={<Blog />} />

@@ -4,10 +4,10 @@ import Seo from "@/components/Seo";
 import HeroSection from "@/components/HeroSection";
 import ArmyBand from "@/components/ArmyBand";
 import ContactSection from "@/components/ContactSection";
-import brandPortfolio from "@/data/brandPortfolio.json";
+import { brands, brandPath } from "@/data/brands";
 
 const FEATURED = ["Kong Tractors", "PlowWow™", "Weddings.io", "Roofers.io", "BuildersHaus", "Love Our Listings"];
-const featured = FEATURED.map((name) => brandPortfolio.find((brand) => brand.name === name)).filter(Boolean) as typeof brandPortfolio;
+const featured = FEATURED.map((name) => brands.find((brand) => brand.name === name)).filter((brand): brand is (typeof brands)[number] => Boolean(brand));
 
 const doors = [
   {
@@ -103,14 +103,14 @@ const Index = () => (
                 <h3 className="font-display text-2xl text-foreground">{brand.name}</h3>
                 <p className="text-muted-foreground mt-1 flex-1">{brand.topic}</p>
                 <div className="flex flex-wrap gap-4 mt-4 text-sm font-semibold">
-                  <Link to={`/blog/${brand.slug}`} className="text-primary underline">Brand story</Link>
-                  <a href={brand.url} className="text-primary underline">Visit {brand.url.replace(/^https?:\/\//, "")} ↗</a>
+                  <Link to={brandPath(brand)} className="text-primary underline">About {brand.name}</Link>
+                  <a href={brand.url} className="text-primary underline">Visit {brand.domain} ↗</a>
                 </div>
               </div>
             </article>
           ))}
         </div>
-        <Link to="/network" className="mt-8 inline-block text-primary underline font-semibold">See the whole network →</Link>
+        <div className="mt-8 flex flex-wrap gap-6"><Link to="/brands" className="text-primary underline font-semibold">All IAM brands →</Link><Link to="/network" className="text-primary underline font-semibold">See the whole network →</Link></div>
       </div>
     </section>
 

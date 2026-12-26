@@ -8,7 +8,12 @@
   "headers": [
     {
       "source": "/journal-listing-base",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ],
   "rewrites": [
@@ -67,8 +72,16 @@
     }
   },
   "redirects": [
-    { "source": "/seo-vancouver/", "destination": "/seo/vancouver", "permanent": true },
-    { "source": "/seo-vancouver", "destination": "/seo/vancouver", "permanent": true },
+    {
+      "source": "/seo-vancouver/",
+      "destination": "/seo/vancouver",
+      "permanent": true
+    },
+    {
+      "source": "/seo-vancouver",
+      "destination": "/seo/vancouver",
+      "permanent": true
+    },
     {
       "source": "/journal/electrical-contractors-seo-aeo-geo-eeat/",
       "destination": "/blog/electrical-contractors-seo-aeo-geo-eeat",
@@ -107,6 +120,131 @@
     {
       "source": "/niches/steel-stud",
       "destination": "/steel-stud-drywall-marketing",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kong-tractors-iam-brand-creation-management",
+      "destination": "/brands/kong-tractors",
+      "permanent": true
+    },
+    {
+      "source": "/blog/plowwow-iam-brand-creation-management",
+      "destination": "/brands/plowwow",
+      "permanent": true
+    },
+    {
+      "source": "/blog/love-our-listings-iam-brand-creation-management",
+      "destination": "/brands/love-our-listings",
+      "permanent": true
+    },
+    {
+      "source": "/blog/dentists-ltd-iam-brand-creation-management",
+      "destination": "/brands/dentists-ltd",
+      "permanent": true
+    },
+    {
+      "source": "/blog/roofers-io-iam-brand-creation-management",
+      "destination": "/brands/roofers-io",
+      "permanent": true
+    },
+    {
+      "source": "/blog/weddings-io-iam-brand-creation-management",
+      "destination": "/brands/weddings-io",
+      "permanent": true
+    },
+    {
+      "source": "/blog/treatments-tv-iam-brand-creation-management",
+      "destination": "/brands/treatments-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/promows-iam-brand-creation-management",
+      "destination": "/brands/promows",
+      "permanent": true
+    },
+    {
+      "source": "/blog/buildershaus-iam-brand-creation-management",
+      "destination": "/brands/buildershaus",
+      "permanent": true
+    },
+    {
+      "source": "/blog/med-bee-tate-iam-brand-creation-management",
+      "destination": "/brands/med-bee-tate",
+      "permanent": true
+    },
+    {
+      "source": "/blog/beegoods-iam-brand-creation-management",
+      "destination": "/brands/beegoods",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sparkys-tv-iam-brand-creation-management",
+      "destination": "/brands/sparkys-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/painters-tv-iam-brand-creation-management",
+      "destination": "/brands/painters-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/decorator-tv-iam-brand-creation-management",
+      "destination": "/brands/decorator-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rebar-tv-iam-brand-creation-management",
+      "destination": "/brands/rebar-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/excavators-tv-iam-brand-creation-management",
+      "destination": "/brands/excavators-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ranchers-tv-iam-brand-creation-management",
+      "destination": "/brands/ranchers-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/caterers-tv-iam-brand-creation-management",
+      "destination": "/brands/caterers-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pitchdeck-tv-iam-brand-creation-management",
+      "destination": "/brands/pitchdeck-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/eyespyr-iam-brand-creation-management",
+      "destination": "/brands/eyespyr",
+      "permanent": true
+    },
+    {
+      "source": "/blog/videographers-io-iam-brand-creation-management",
+      "destination": "/brands/videographers-io",
+      "permanent": true
+    },
+    {
+      "source": "/blog/talc-tv-iam-brand-creation-management",
+      "destination": "/brands/talc-tv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/weddingsaas-iam-brand-creation-management",
+      "destination": "/brands/weddingsaas",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errands-io-iam-brand-creation-management",
+      "destination": "/brands/errands-io",
+      "permanent": true
+    },
+    {
+      "source": "/blog/backhaul-io-iam-brand-creation-management",
+      "destination": "/brands/backhaul-io",
       "permanent": true
     }
   ]

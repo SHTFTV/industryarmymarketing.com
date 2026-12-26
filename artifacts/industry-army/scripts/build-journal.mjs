@@ -7,6 +7,10 @@ import { renderStaticPage } from './render-static-page.mjs';
 const root=process.cwd(),dist=path.join(root,'dist');
 let journal=JSON.parse(fs.readFileSync(path.join(root,'src/data/buildJournal.json'),'utf8'));
 const markets=JSON.parse(fs.readFileSync(path.join(root,'src/data/seoMarkets.json'),'utf8'));
+// Brand pages live at /brands/<name>; their old /blog/ story addresses forward there.
+const brandPortfolio=JSON.parse(fs.readFileSync(path.join(root,'src/data/brandPortfolio.json'),'utf8'));
+const brandStorySlugs=new Set(brandPortfolio.map(b=>b.slug));
+const brandRoutes=['/brands',...brandPortfolio.map(b=>'/brands/'+b.slug.replace(/-iam-brand-creation-management$/,''))];
 const template=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 fs.writeFileSync(path.join(dist,'iam-client-shell.html'), template);
 fs.writeFileSync(path.join(dist,'journal-runtime-shell.html'),
@@ -41,7 +45,8 @@ try {
   '/guest-post', '/contact', '/network', '/how-it-works', '/blog',
   '/brand-creation-management-vancouver', '/seo', '/seo/united-states',
   '/case-studies', '/weddings-ecosystem', '/sitemap', '/ai-indexing-audit', '/seo-audit',
-  ...markets.map(m => '/seo/' + m.slug), ...journal.map(p => '/blog/' + p.slug),
+  ...markets.map(m => '/seo/' + m.slug), ...journal.filter(p => !brandStorySlugs.has(p.slug)).map(p => '/blog/' + p.slug),
+  ...brandRoutes,
  ]);
  const writePage = (route, page) => {
   const target = path.join(dist, route, 'index.html');
@@ -77,7 +82,10 @@ try {
   renderStaticPage(template, render('/__iam-not-found'), null));
  if(!sitemap.includes('https://www.industryarmymarketing.com/brand-creation-management-vancouver'))sitemap=sitemap.replace('</urlset>','<url><loc>https://www.industryarmymarketing.com/brand-creation-management-vancouver</loc></url></urlset>');
  for(const route of ['/eyespyr','/contractors','/snow-removal-marketing', '/steel-stud-drywall-marketing','/mission','/dofollow-backlinks', '/guest-post','/contact','/network','/how-it-works','/seo','/seo/united-states',...markets.map(m=>'/seo/'+m.slug)]){const u='https://www.industryarmymarketing.com'+route;if(!sitemap.includes('<loc>'+u+'</loc>'))sitemap=sitemap.replace('</urlset>',`<url><loc>${u}</loc></url></urlset>`);}
+ for(const route of brandRoutes){const u='https://www.industryarmymarketing.com'+route;if(!sitemap.includes('<loc>'+u+'</loc>'))sitemap=sitemap.replace('</urlset>',`<url><loc>${u}</loc></url></urlset>`);}
+ for(const slug of brandStorySlugs){sitemap=sitemap.replace(new RegExp(`<url>\\s*<loc>https://www\\.industryarmymarketing\\.com/blog/${slug}</loc>[\\s\\S]*?</url>\\s*`,'g'),'');}
  for(const p of journal) {
+  if(brandStorySlugs.has(p.slug))continue;
   const u='https://www.industryarmymarketing.com/blog/'+p.slug;
   const lastmod=(p.updatedAt||p.publishedAt).slice(0,10);
   if(!sitemap.includes(u))sitemap=sitemap.replace('</urlset>',`<url><loc>${u}</loc><lastmod>${lastmod}</lastmod></url></urlset>`);
