@@ -5,6 +5,7 @@ const cols = [
     title: "Platform",
     links: [
       { label: "Search Architecture Playbook", to: "/seo-aeo-geo-llm-eeat-playbook", external: true },
+      { label: "SEO Vancouver", to: "/seo/vancouver" },
       { label: "SEO by city", to: "/seo" },
       { label: "Steel stud & drywall beta", to: "/steel-stud-drywall-marketing" },
       { label: "Snow removal marketing", to: "/snow-removal-marketing" },

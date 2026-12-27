@@ -78,6 +78,7 @@ const Index = () => (
           ))}
         </div>
         <p className="mt-6 text-sm text-muted-foreground">Websites, SEO packages and other services are priced separately. <Link to="/pricing" className="text-primary underline">Compare the options →</Link></p>
+        <p className="mt-2 text-sm text-muted-foreground">Based in Metro Vancouver? <Link to="/seo/vancouver" className="text-primary underline">SEO Vancouver: local SEO for trades and service businesses →</Link></p>
       </div>
     </section>
 
