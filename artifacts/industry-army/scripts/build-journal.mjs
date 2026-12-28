@@ -88,7 +88,7 @@ try {
   if(brandStorySlugs.has(p.slug))continue;
   const u='https://www.industryarmymarketing.com/blog/'+p.slug;
   const lastmod=(p.updatedAt||p.publishedAt).slice(0,10);
-  if(!sitemap.includes(u))sitemap=sitemap.replace('</urlset>',`<url><loc>${u}</loc><lastmod>${lastmod}</lastmod></url></urlset>`);
+  if(!sitemap.includes(`<loc>${u}</loc>`))sitemap=sitemap.replace('</urlset>',`<url><loc>${u}</loc><lastmod>${lastmod}</lastmod></url></urlset>`);
   else if(p.updatedAt){
    const loc=sitemap.indexOf(`<loc>${u}</loc>`);
    if(loc>=0){
@@ -121,7 +121,7 @@ try {
  fs.writeFileSync(path.join(dist,'sitemap.xml'),sitemap);
  let rss=fs.readFileSync(path.join(dist,'rss.xml'),'utf8');
  const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
- const items=journal.filter(p=>!rss.includes('/blog/'+p.slug)).map(p=>`<item><title>${esc(p.title)}</title><link>https://www.industryarmymarketing.com/blog/${p.slug}</link><guid>https://www.industryarmymarketing.com/blog/${p.slug}</guid><pubDate>${new Date(p.publishedAt).toUTCString()}</pubDate><description>${esc(p.excerpt)}</description></item>`).join('');
+ const items=journal.filter(p=>!rss.includes('/blog/'+p.slug+'</link>')).map(p=>`<item><title>${esc(p.title)}</title><link>https://www.industryarmymarketing.com/blog/${p.slug}</link><guid>https://www.industryarmymarketing.com/blog/${p.slug}</guid><pubDate>${new Date(p.publishedAt).toUTCString()}</pubDate><description>${esc(p.excerpt)}</description></item>`).join('');
  rss=rss.replace('<item>',items+'<item>');fs.writeFileSync(path.join(dist,'rss.xml'),rss);
  if(process.env.VERCEL==='1'){
   fs.renameSync(path.join(dist,'sitemap.xml'),path.join(dist,'journal-base-sitemap.xml'));
